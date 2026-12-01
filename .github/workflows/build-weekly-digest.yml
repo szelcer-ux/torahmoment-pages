@@ -3,7 +3,7 @@ name: Build Weekly Digest
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 10 * * 5"   # Fridays at 10:00 UTC
+    - cron: "23 8 * * 5"   # Fridays at 08:23 UTC (off the top of the hour, when GitHub is busiest)
 
 permissions:
   contents: write
