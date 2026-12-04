@@ -31,7 +31,7 @@ a{color:inherit;text-decoration:none}button{font-family:inherit}
 .quick{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:14px}
 .chip{border:1px solid var(--border);background:#fff;border-radius:999px;padding:7px 14px;font-size:13.5px;cursor:pointer;color:#334155;font-weight:600}.chip:hover{border-color:var(--accent);color:var(--ink)}
 .chip.on{background:var(--accent);border-color:var(--accent);color:#fff}.chip small{opacity:.7;margin-left:4px;font-weight:600}.chip.zero{opacity:.45}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}.chips[hidden]{display:none}
 h2.sec{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:30px 0 12px;font-weight:700;display:flex;justify-content:space-between;align-items:baseline}
 h2.sec a{text-transform:none;letter-spacing:0;color:var(--ink);font-size:13.5px}
 .week{background:linear-gradient(135deg,#0f766e,#0d9488 60%,#14b8a6);color:#fff;border-radius:22px;padding:26px;display:grid;grid-template-columns:1.3fr 1fr;gap:22px;box-shadow:0 10px 30px rgba(13,148,136,.25);margin-top:26px}
@@ -54,7 +54,12 @@ h2.sec a{text-transform:none;letter-spacing:0;color:var(--ink);font-size:13.5px}
 .pl{flex:none;width:38px;height:38px;border-radius:50%;border:0;background:var(--accent);color:#fff;font-size:14px;cursor:pointer;display:grid;place-items:center}.pl svg{width:19px;height:19px;fill:none;stroke:#fff;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.pl.v{background:#dc2626;border-radius:10px}.pl.v svg{fill:#fff;stroke:none}
 .it .tt{flex:1;min-width:0}.it .tt>div:first-child{font-weight:600;font-size:15px;line-height:1.3}.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:3px}.it .tt small{color:var(--muted);font-size:12.5px}
 .tag{font-size:11.5px;background:#f0fdfa;color:var(--ink);border-radius:999px;padding:3px 9px;font-weight:700;white-space:nowrap;cursor:pointer}
-.it audio{width:100%;margin-top:10px}
+.ap{display:flex;align-items:center;gap:10px;margin-top:10px;padding:8px 10px;background:#f1f5f9;border-radius:12px}
+.ap .pp{flex:none;width:34px;height:34px;border-radius:50%;border:0;background:var(--accent);cursor:pointer;display:grid;place-items:center;padding:0}.ap .pp svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:2}
+.ap .sk{flex:1;min-width:0;accent-color:var(--accent);cursor:pointer}
+.ap .tm{flex:none;font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.ap .sp{flex:none;min-width:54px;border:1px solid var(--border);background:#fff;color:var(--ink);border-radius:999px;padding:6px 10px;font-weight:700;font-size:13px;cursor:pointer}.ap .sp:hover{border-color:var(--accent)}
+@media(max-width:520px){.ap{gap:8px;padding:8px}.ap .tm{font-size:11px}}
 .sh{flex:none;width:36px;height:36px;border-radius:50%;border:1px solid var(--border);background:#fff;color:var(--muted);cursor:pointer;display:grid;place-items:center;padding:0}
 .wk-side .sh{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.35);color:#fff}.sh:hover{border-color:var(--accent);color:var(--ink)}.sh svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .adminbtn{position:fixed;right:14px;bottom:14px;z-index:30;display:inline-flex;align-items:center;gap:6px;font:600 12px system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#475569;background:rgba(255,255,255,.92);border:1px solid #d5dbe3;border-radius:999px;padding:7px 12px;text-decoration:none;box-shadow:0 2px 8px rgba(15,23,42,.08);opacity:.85}.adminbtn:hover{opacity:1;color:#0f766e;border-color:#0d9488}@media print{.adminbtn{display:none}}
@@ -203,11 +208,32 @@ $('tiles').onclick=e=>{const t=e.target.closest('.tile');if(!t)return;t.dataset.
 function quick(){$('quick').innerHTML=['Parsha','Shabbos and Yom Tov','Tefila','Hashkafa/Middos','Mishna'].filter(c=>cnt(c)).map(c=>`<button class="chip" data-c="${c}">${META[c][0]} ${c}</button>`).join('')}
 $('quick').onclick=e=>{const c=e.target.closest('.chip');if(!c)return;c.dataset.c==='Mishna'?location.href='/mishna.html':go(c.dataset.c)};
 function row(i,showCat){const v=i.k==='v';return`<div class="it"><div class="h"><button class="pl ${v?'v':''}" data-u="${esc(i.u)}" data-v="${v?1:0}" aria-label="${v?'Watch video':'Play audio'}">${v?IC_V:IC_A}</button><div class="tt"><div>${esc(i.t)}</div><div class="meta"><small>${pretty(i.d)}</small>${i.s&&i.s!=='Videos'&&showCat!==0?`<span class="tag" data-go="${esc(i.c)}|${esc(i.s)}">${esc(i.s)}</span>`:''}${showCat?`<span class="tag" data-go="${esc(i.c)}|">${esc(i.c)}</span>`:''}</div></div><button class="sh" data-share="${esc(shareUrl(i))}" title="Copy share link" aria-label="Copy share link">${SHARE_IC}</button></div></div>`}
-function wire(root){root.querySelectorAll('.pl').forEach(b=>b.onclick=()=>{const it=b.closest('.it'),a=it.querySelector('audio');
+const RATES=[0.75,1,1.25,1.5,1.75,2];
+const getRate=()=>{try{return parseFloat(localStorage.getItem('tm_rate'))||1}catch(e){return 1}};
+const saveRate=r=>{try{localStorage.setItem('tm_rate',r)}catch(e){}};
+const fmtT=t=>{if(!isFinite(t)||t<0)t=0;return Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')};
+const IC_PLAY='<svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#fff" stroke="none"/></svg>';
+function buildPlayer(it,b,url){
+ const box=document.createElement('div');box.className='ap';
+ box.innerHTML='<button class="pp" type="button" aria-label="Pause">'+IC_P+'</button><input class="sk" type="range" min="0" max="1000" value="0" aria-label="Seek"><span class="tm">0:00 / 0:00</span><button class="sp" type="button" aria-label="Playback speed"></button>';
+ const au=document.createElement('audio');au.preload='auto';au.src=url;box.appendChild(au);
+ const pp=box.querySelector('.pp'),sk=box.querySelector('.sk'),tm=box.querySelector('.tm'),sp=box.querySelector('.sp');
+ let rate=getRate();const applyRate=()=>{au.defaultPlaybackRate=rate;au.playbackRate=rate;sp.textContent=rate+'×'};applyRate();
+ const tick=()=>{const d=au.duration;if(isFinite(d)&&d>0&&document.activeElement!==sk)sk.value=Math.round(au.currentTime/d*1000);tm.textContent=fmtT(au.currentTime)+' / '+fmtT(d)};
+ au.addEventListener('loadedmetadata',()=>{applyRate();tick()});au.addEventListener('timeupdate',tick);
+ au.addEventListener('play',()=>{pp.innerHTML=IC_P;pp.setAttribute('aria-label','Pause');b.innerHTML=IC_P});
+ const stopped=()=>{pp.innerHTML=IC_PLAY;pp.setAttribute('aria-label','Play');b.innerHTML=IC_A};
+ au.addEventListener('pause',stopped);au.addEventListener('ended',()=>{stopped();sk.value=0});
+ pp.onclick=()=>{au.paused?au.play().catch(()=>{}):au.pause()};
+ sk.oninput=()=>{if(isFinite(au.duration))au.currentTime=sk.value/1000*au.duration;tick()};
+ sp.onclick=()=>{rate=RATES[(RATES.indexOf(rate)+1)%RATES.length];saveRate(rate);applyRate()};   // changing speed never pauses
+ it.appendChild(box);b.innerHTML=IC_P;au.play().catch(()=>{})}
+function wire(root){root.querySelectorAll('.pl').forEach(b=>b.onclick=()=>{const it=b.closest('.it');
  if(b.dataset.v==='1'){window.open(b.dataset.u,'_blank','noopener');return}
- if(a){a.pause();a.remove();b.innerHTML=IC_A;return}
- document.querySelectorAll('.it audio').forEach(x=>{x.pause();x.closest('.it').querySelector('.pl').innerHTML=IC_A;x.remove()});
- const au=document.createElement('audio');au.controls=true;au.autoplay=true;au.src=b.dataset.u;it.appendChild(au);b.innerHTML=IC_P});
+ const cur=it.querySelector('audio');
+ if(cur){cur.paused?cur.play().catch(()=>{}):cur.pause();return}
+ document.querySelectorAll('.it audio').forEach(x=>{x.pause();x.closest('.it').querySelector('.pl').innerHTML=IC_A;x.closest('.ap').remove()});
+ buildPlayer(it,b,b.dataset.u)});
  root.querySelectorAll('.sh').forEach(b=>b.onclick=async()=>{const u=b.dataset.share;if(await copyText(u))toast('Link copied');else prompt('Copy this link:',u)});
  root.querySelectorAll('[data-go]').forEach(t=>t.onclick=()=>{const[c,s]=t.dataset.go.split('|');go(c,s)})}
 function newest(){const nw=ITEMS.filter(i=>i.d&&!i.ov).sort((a,b)=>b.d<a.d?-1:b.d>a.d?1:0).slice(0,6);$('newest').innerHTML=nw.map(i=>row(i,1)).join('')||'<div class="empty">Nothing yet.</div>';wire($('newest'))}
@@ -256,11 +282,15 @@ function route(){const parts=curParts();if(!parts.length){$('view').hidden=true;
 const back='<button class="back" id="bk">← All topics</button>';
 function header(c,sub,note){const m=META[c]||['📁',''];return`${back}<div class="vh"><div class="ic">${m[0]}</div><div><h2>${esc(c)}${sub?' · '+esc(sub):''}</h2><p>${esc(note!=null?note:(sub?'':m[1]))}</p></div></div>`}
 function bindBack(v){const b=v.querySelector('#bk');if(b)b.onclick=goHome;}
-function topicView(c,sub){const its=(cats[c]||[]).slice().sort((a,b)=>b.d<a.d?-1:b.d>a.d?1:0);const subs={};its.forEach(i=>{if(i.s)subs[i.s]=(subs[i.s]||0)+1});const names=Object.keys(subs).sort();
+function topicView(c,sub){const its=(cats[c]||[]).slice().sort((a,b)=>b.d<a.d?-1:b.d>a.d?1:0);const subs={};its.forEach(i=>{if(i.s)subs[i.s]=(subs[i.s]||0)+1});const SUBORDER={'Shabbos and Yom Tov':['Elul/Tishrei','Sukkos','Chanukah','Purim','Pesach','Sefirah','Shavuos',"Tisha B'Av",'Shabbos']};   // the Jewish year, starting from Elul; Shabbos last
+ const so=SUBORDER[c]||[],sx=n=>so.indexOf(n)<0?999:so.indexOf(n);const names=Object.keys(subs).sort((x,y)=>sx(x)-sx(y)||(x<y?-1:x>y?1:0));
  const shown=sub?its.filter(i=>i.s===sub):its;const v=$('view');
  const mm=META[c]||['📁',''];
- v.innerHTML=(sub?`${back}<div class="vh"><div class="ic">${subIc(c,sub)}</div><div><h2>${esc(sub)}</h2><p>${esc(c)} · ${shown.length} shiurim</p></div></div>`:header(c,''))+(names.length>1?`<div class="chips"><button class="chip ${sub?'':'on'}" data-s="">All<small>${its.length}</small></button>${names.map(n=>`<button class="chip ${n===sub?'on':''}" data-s="${esc(n)}">${subIc(c,n)} ${esc(n)}<small>${subs[n]}</small></button>`).join('')}</div>`:'')+`<div class="list" style="margin-top:14px">${shown.map(i=>row(i,0)).join('')||'<div class="empty">Nothing here yet.</div>'}</div>`;
- bindBack(v);wire(v);v.querySelectorAll('.chip[data-s]').forEach(b=>b.onclick=()=>go(c,b.dataset.s))}
+ const shr=h=>h.replace(/<\/div>$/,`<button class="sh" style="margin-left:auto" data-share="${esc(topicPath(c,sub)?location.origin+topicPath(c,sub):location.href)}" title="Copy link to this page" aria-label="Copy link to this page">${SHARE_IC}</button></div>`);
+ v.innerHTML=shr(sub?`<button class="back" id="bk">← ${esc(c)}</button><div class="vh"><div class="ic">${subIc(c,sub)}</div><div><h2>${esc(sub)}</h2><p>${esc(c)} · ${shown.length} shiurim</p></div></div>`:header(c,''))+(names.length>1?(sub?`<button class="chip" id="swb" type="button" aria-expanded="false" style="margin-top:10px">⇄ Switch ▾</button>`:'')+`<div class="chips" ${sub?'id="swc" hidden':''}><button class="chip ${sub?'':'on'}" data-s="">All<small>${its.length}</small></button>${names.map(n=>`<button class="chip ${n===sub?'on':''}" data-s="${esc(n)}">${subIc(c,n)} ${esc(n)}<small>${subs[n]}</small></button>`).join('')}</div>`:'')+`<div class="list" style="margin-top:14px">${shown.map(i=>row(i,0)).join('')||'<div class="empty">Nothing here yet.</div>'}</div>`;
+ bindBack(v);if(sub)v.querySelector('#bk').onclick=()=>go(c,'');   // inside a subtopic, Back returns to its topic (where the chips are)
+ const swb=v.querySelector('#swb');if(swb)swb.onclick=()=>{const sc=v.querySelector('#swc');sc.hidden=!sc.hidden;swb.setAttribute('aria-expanded',String(!sc.hidden));swb.textContent=sc.hidden?'⇄ Switch ▾':'⇄ Switch ▴'};
+ wire(v);v.querySelectorAll('.chip[data-s]').forEach(b=>b.onclick=()=>go(c,b.dataset.s))}
 function parshaView(book,p){const its=cats['Parsha']||[],by={};its.forEach(i=>{if(i.s)by[i.s]=(by[i.s]||0)+1});
  if(p&&!book)book=bookOf(p);const v=$('view');
  const bc={};ALLP.forEach(x=>{if(by[x])bc[bookOf(x)]=(bc[bookOf(x)]||0)+by[x]});
