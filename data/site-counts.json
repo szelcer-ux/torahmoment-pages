@@ -1,10 +1,10 @@
 {
   "allShiurim": {
-    "total": 860,
+    "total": 861,
     "breakdown": {
       "parsha": {
         "audio": 43,
-        "video": 252
+        "video": 253
       },
       "tefila": {
         "video": 20
@@ -19,9 +19,17 @@
         "audio": 137
       }
     },
-    "updated": "2026-12-03"
+    "updated": "2026-12-04"
   },
   "recent": [
+    {
+      "type": "video",
+      "program": "Parsha",
+      "title": "Four words that changed everything",
+      "url": "https://www.youtube.com/watch?v=znlZGVkBYVw",
+      "date": "2026-12-04T03:13:02Z",
+      "parsha": "Vayeishev"
+    },
     {
       "type": "audio",
       "program": "One-Minute",
@@ -50,13 +58,6 @@
       "url": "https://www.youtube.com/watch?v=qb2fU5q_ZnU",
       "date": "2026-11-27T03:01:45Z",
       "parsha": "Vayishlach"
-    },
-    {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "A taste of Olam Haba",
-      "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-d03880f8.mp3",
-      "date": "2026-11-27T00:00:00.000Z"
     }
   ],
   "recentByProgram": {
@@ -228,6 +229,14 @@
       {
         "type": "video",
         "program": "Parsha",
+        "title": "Four words that changed everything",
+        "url": "https://www.youtube.com/watch?v=znlZGVkBYVw",
+        "date": "2026-12-04T03:13:02Z",
+        "parsha": "Vayeishev"
+      },
+      {
+        "type": "video",
+        "program": "Parsha",
         "title": "Promises don't expire",
         "url": "https://www.youtube.com/watch?v=qb2fU5q_ZnU",
         "date": "2026-11-27T03:01:45Z",
@@ -296,14 +305,6 @@
         "url": "https://www.youtube.com/watch?v=2mcFMZ8bQv4",
         "date": "2026-10-02T10:39:04Z",
         "parsha": "Vzos Habracha"
-      },
-      {
-        "type": "video",
-        "program": "Parsha",
-        "title": "Remember who you are",
-        "url": "https://www.youtube.com/watch?v=InwwdxrYyyo",
-        "date": "2026-09-18T02:46:11Z",
-        "parsha": "Haazinu"
       }
     ]
   }
