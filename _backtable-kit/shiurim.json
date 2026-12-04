@@ -4344,10 +4344,14 @@
    "History",
    "הלכה"
   ],
-  "runtime": "",
-  "youtube": [],
-  "video_parts": 0,
-  "audio": [],
+  "runtime": "1 hr 8 min",
+  "youtube": [
+   "https://youtu.be/pUMI0oS5te8"
+  ],
+  "video_parts": 1,
+  "audio": [
+   "shiur-124.mp3"
+  ],
   "pdf": [
    "shiur-124.pdf"
   ],
@@ -4355,8 +4359,14 @@
    "shiur-124.jpg"
   ],
   "ext_links": [],
-  "zoom_chat": [],
-  "old_url": "",
-  "pending": true
+  "zoom_chat": [
+   "21:36:23\t From SGoldburd : Gemara Shabbat 18a — one may open water into a garden on Friday close to dark, and it continues to fill all day",
+   "Shulchan Aruch, Orach Chaim 252:5 — it is permitted to open water to a garden and let it flow throughout Shabbat",
+   "Shulchan Aruch, Orach Chaim 252:1 — one may begin a melacha before Shabbat even though it is completed by itself on Shabbat",
+   "Mishnah Berurah 252:1 — even Torah-level melachot are permitted when begun on Friday and finished by themselves on Shabbat",
+   "21:38:36\t From 5 Minutes of Torah : thats not the same as starting a melacha on Shabbos itself",
+   "21:38:56\t From SGoldburd : No, all has to be programmed before"
+  ],
+  "old_url": ""
  }
 ]
