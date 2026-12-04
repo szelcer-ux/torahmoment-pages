@@ -326,7 +326,14 @@
     "parsha": "Vayishlach",
     "image": "/images/infographics/parsha/Vayishlach_Promises_Don_t_Expire.png",
     "youtube": "https://www.youtube.com/watch?v=qb2fU5q_ZnU",
-    "description": "Promises don't expire",
+    "description": "Promises don't expire"
+  },
+  "znlZGVkBYVw": {
+    "title": "Four words that changed everything",
+    "parsha": "Vayeishev",
+    "image": "/images/infographics/parsha/Vayeishev_Yosef_s_Lesson_on_Empathy.png",
+    "youtube": "https://www.youtube.com/watch?v=znlZGVkBYVw",
+    "description": "Yosefs lesson on empathy",
     "featured": true
   }
 }
