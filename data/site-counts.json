@@ -1,6 +1,6 @@
 {
   "allShiurim": {
-    "total": 861,
+    "total": 862,
     "breakdown": {
       "parsha": {
         "audio": 43,
@@ -13,7 +13,7 @@
         "totalAll": 110
       },
       "oneMinute": {
-        "audio": 298
+        "audio": 299
       },
       "mishna": {
         "audio": 137
@@ -29,6 +29,13 @@
       "url": "https://www.youtube.com/watch?v=znlZGVkBYVw",
       "date": "2026-12-04T03:13:02Z",
       "parsha": "Vayeishev"
+    },
+    {
+      "type": "audio",
+      "program": "One-Minute",
+      "title": "Lighting up Yerushalayim",
+      "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-3ea802bf.mp3",
+      "date": "2026-12-04T00:00:00.000Z"
     },
     {
       "type": "audio",
@@ -50,18 +57,17 @@
       "title": "What people say",
       "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-95957b95.mp3",
       "date": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "type": "video",
-      "program": "Parsha",
-      "title": "Promises don't expire",
-      "url": "https://www.youtube.com/watch?v=qb2fU5q_ZnU",
-      "date": "2026-11-27T03:01:45Z",
-      "parsha": "Vayishlach"
     }
   ],
   "recentByProgram": {
     "oneMinute": [
+      {
+        "type": "audio",
+        "program": "One-Minute",
+        "title": "Lighting up Yerushalayim",
+        "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-3ea802bf.mp3",
+        "date": "2026-12-04T00:00:00.000Z"
+      },
       {
         "type": "audio",
         "program": "One-Minute",
@@ -124,13 +130,6 @@
         "title": "Brother in trickery",
         "url": "https://2mishnasaday.com/wp-content/uploads/AUD-20261118-WA0057.mp3",
         "date": "2026-11-18T00:00:00.000Z"
-      },
-      {
-        "type": "audio",
-        "program": "One-Minute",
-        "title": "your face is a reshus harabim",
-        "url": "https://2mishnasaday.com/wp-content/uploads/AUD-20261116-WA0060.mp3",
-        "date": "2026-11-16T00:00:00.000Z"
       }
     ],
     "halacha": [
