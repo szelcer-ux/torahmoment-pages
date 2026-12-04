@@ -255,10 +255,12 @@ function route(){const parts=curParts();if(!parts.length){$('view').hidden=true;
 const back='<button class="back" id="bk">← All topics</button>';
 function header(c,sub,note){const m=META[c]||['📁',''];return`${back}<div class="vh"><div class="ic">${m[0]}</div><div><h2>${esc(c)}${sub?' · '+esc(sub):''}</h2><p>${esc(note!=null?note:(sub?'':m[1]))}</p></div></div>`}
 function bindBack(v){const b=v.querySelector('#bk');if(b)b.onclick=goHome;}
-function topicView(c,sub){const its=(cats[c]||[]).slice().sort((a,b)=>b.d<a.d?-1:b.d>a.d?1:0);const subs={};its.forEach(i=>{if(i.s)subs[i.s]=(subs[i.s]||0)+1});const names=Object.keys(subs).sort();
+function topicView(c,sub){const its=(cats[c]||[]).slice().sort((a,b)=>b.d<a.d?-1:b.d>a.d?1:0);const subs={};its.forEach(i=>{if(i.s)subs[i.s]=(subs[i.s]||0)+1});const SUBORDER={'Shabbos and Yom Tov':['Elul/Tishrei','Sukkos','Chanukah','Purim','Pesach','Sefirah','Shavuos',"Tisha B'Av",'Shabbos']};   // the Jewish year, starting from Elul; Shabbos last
+ const so=SUBORDER[c]||[],sx=n=>so.indexOf(n)<0?999:so.indexOf(n);const names=Object.keys(subs).sort((x,y)=>sx(x)-sx(y)||(x<y?-1:x>y?1:0));
  const shown=sub?its.filter(i=>i.s===sub):its;const v=$('view');
  const mm=META[c]||['📁',''];
- v.innerHTML=(sub?`${back}<div class="vh"><div class="ic">${subIc(c,sub)}</div><div><h2>${esc(sub)}</h2><p>${esc(c)} · ${shown.length} shiurim</p></div></div>`:header(c,''))+(names.length>1?`<div class="chips"><button class="chip ${sub?'':'on'}" data-s="">All<small>${its.length}</small></button>${names.map(n=>`<button class="chip ${n===sub?'on':''}" data-s="${esc(n)}">${subIc(c,n)} ${esc(n)}<small>${subs[n]}</small></button>`).join('')}</div>`:'')+`<div class="list" style="margin-top:14px">${shown.map(i=>row(i,0)).join('')||'<div class="empty">Nothing here yet.</div>'}</div>`;
+ const shr=h=>h.replace(/<\/div>$/,`<button class="sh" style="margin-left:auto" data-share="${esc(topicPath(c,sub)?location.origin+topicPath(c,sub):location.href)}" title="Copy link to this page" aria-label="Copy link to this page">${SHARE_IC}</button></div>`);
+ v.innerHTML=shr(sub?`${back}<div class="vh"><div class="ic">${subIc(c,sub)}</div><div><h2>${esc(sub)}</h2><p>${esc(c)} · ${shown.length} shiurim</p></div></div>`:header(c,''))+(names.length>1?`<div class="chips"><button class="chip ${sub?'':'on'}" data-s="">All<small>${its.length}</small></button>${names.map(n=>`<button class="chip ${n===sub?'on':''}" data-s="${esc(n)}">${subIc(c,n)} ${esc(n)}<small>${subs[n]}</small></button>`).join('')}</div>`:'')+`<div class="list" style="margin-top:14px">${shown.map(i=>row(i,0)).join('')||'<div class="empty">Nothing here yet.</div>'}</div>`;
  bindBack(v);wire(v);v.querySelectorAll('.chip[data-s]').forEach(b=>b.onclick=()=>go(c,b.dataset.s))}
 function parshaView(book,p){const its=cats['Parsha']||[],by={};its.forEach(i=>{if(i.s)by[i.s]=(by[i.s]||0)+1});
  if(p&&!book)book=bookOf(p);const v=$('view');
