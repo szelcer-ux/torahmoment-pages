@@ -1,15 +1,15 @@
 {
-  "rangeLabel": "November 21–27, 2026",
-  "generatedAt": "2026-11-27T19:25:02.587Z",
+  "rangeLabel": "November 28, 2026–December 4, 2026",
+  "generatedAt": "2026-12-04T17:11:24.542Z",
   "totalItems": 6,
   "featured": {
-    "id": "par-qb2fU5q_ZnU",
-    "title": "Promises don't expire",
+    "id": "par-znlZGVkBYVw",
+    "title": "Four words that changed everything",
     "program": "Parsha",
     "type": "video",
-    "date": "2026-11-27T03:01:45Z",
+    "date": "2026-12-04T03:13:02Z",
     "page": "/parsha.html",
-    "url": "https://www.youtube.com/watch?v=qb2fU5q_ZnU"
+    "url": "https://www.youtube.com/watch?v=znlZGVkBYVw"
   },
   "groups": [
     {
@@ -17,22 +17,22 @@
       "label": "Parsha",
       "items": [
         {
-          "id": "par-qb2fU5q_ZnU",
-          "title": "Promises don't expire",
+          "id": "par-znlZGVkBYVw",
+          "title": "Four words that changed everything",
           "program": "Parsha",
           "type": "video",
-          "date": "2026-11-27T03:01:45Z",
+          "date": "2026-12-04T03:13:02Z",
           "page": "/parsha.html",
-          "url": "https://www.youtube.com/watch?v=qb2fU5q_ZnU"
+          "url": "https://www.youtube.com/watch?v=znlZGVkBYVw"
         },
         {
-          "id": "ov-vayishlach",
-          "title": "Parshas Vayishlach overview",
+          "id": "ov-vayeishev",
+          "title": "Parshas Vayeishev overview",
           "program": "Parsha Overview",
           "type": "audio",
-          "date": "2026-11-26T00:00:00.000Z",
+          "date": "2026-12-03T00:00:00.000Z",
           "page": "/parsha.html",
-          "url": "https://torahmoment.com/audio/VayishlachOverview.mp3"
+          "url": "https://torahmoment.com/audio/Vayeishevoverview.mp3"
         }
       ]
     },
@@ -42,39 +42,39 @@
       "items": [
         {
           "id": "one-0",
-          "title": "A taste of Olam Haba",
+          "title": "Lighting up Yerushalayim",
           "program": "One-Minute",
           "type": "audio",
-          "date": "2026-11-27T00:00:00.000Z",
+          "date": "2026-12-04T00:00:00.000Z",
           "page": "/one-minute-audio.html",
-          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-d03880f8.mp3"
+          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-3ea802bf.mp3"
         },
         {
           "id": "one-1",
-          "title": "Holy cycle",
+          "title": "Courage to be wrong",
           "program": "One-Minute",
           "type": "audio",
-          "date": "2026-11-25T00:00:00.000Z",
+          "date": "2026-12-03T00:00:00.000Z",
           "page": "/one-minute-audio.html",
-          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-f96e012b.mp3"
+          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-0eb02019.mp3"
         },
         {
           "id": "one-2",
-          "title": "In front of his mother",
+          "title": "Hugs from Hashem",
           "program": "One-Minute",
           "type": "audio",
-          "date": "2026-11-24T00:00:00.000Z",
+          "date": "2026-12-01T00:00:00.000Z",
           "page": "/one-minute-audio.html",
-          "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-24ce6396-2d436c92.mp3"
+          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-303d63a9.mp3"
         },
         {
           "id": "one-3",
-          "title": "Two jesters",
+          "title": "What people say",
           "program": "One-Minute",
           "type": "audio",
-          "date": "2026-11-23T00:00:00.000Z",
+          "date": "2026-11-30T00:00:00.000Z",
           "page": "/one-minute-audio.html",
-          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-dc30bff1-e07ca73a.mp3"
+          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-95957b95.mp3"
         }
       ]
     }
