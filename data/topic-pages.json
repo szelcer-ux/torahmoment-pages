@@ -1,0 +1,54 @@
+{
+ "Halacha": {
+  "slug": "halacha",
+  "subs": {
+   "General halacha": "general-halacha",
+   "Tzedakah": "tzedakah"
+  }
+ },
+ "Hashkafa/Middos": {
+  "slug": "hashkafa-middos",
+  "subs": {
+   "Chinuch": "chinuch",
+   "Hashkafa": "hashkafa",
+   "Middos": "middos"
+  }
+ },
+ "Israel": {
+  "slug": "israel",
+  "subs": {}
+ },
+ "Jewish Timeline": {
+  "slug": "jewish-timeline",
+  "subs": {}
+ },
+ "Shabbos and Yom Tov": {
+  "slug": "shabbos-and-yom-tov",
+  "subs": {
+   "Chanukah": "chanukah",
+   "Elul/Tishrei": "elul-tishrei",
+   "Pesach": "pesach",
+   "Purim": "purim",
+   "Sefirah": "sefirah",
+   "Shabbos": "shabbos",
+   "Shavuos": "shavuos",
+   "Sukkos": "sukkos",
+   "Tisha B'Av": "tisha-b-av"
+  }
+ },
+ "Talmud Torah": {
+  "slug": "talmud-torah",
+  "subs": {}
+ },
+ "Tefila": {
+  "slug": "tefila",
+  "subs": {
+   "General": "general",
+   "Krias Hatorah": "krias-hatorah",
+   "Other Tefilos": "other-tefilos",
+   "Shema/Shmoneh Esrei": "shema-shmoneh-esrei",
+   "Talis/Tefilin": "talis-tefilin",
+   "Videos": "videos"
+  }
+ }
+}
