@@ -1,6 +1,6 @@
 {
   "allShiurim": {
-    "total": 863,
+    "total": 864,
     "breakdown": {
       "parsha": {
         "audio": 43,
@@ -13,15 +13,22 @@
         "totalAll": 110
       },
       "oneMinute": {
-        "audio": 300
+        "audio": 301
       },
       "mishna": {
         "audio": 137
       }
     },
-    "updated": "2026-12-06"
+    "updated": "2026-12-07"
   },
   "recent": [
+    {
+      "type": "audio",
+      "program": "One-Minute",
+      "title": "Mitzvos they couldn't take away",
+      "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-e2ad179a.mp3",
+      "date": "2026-12-07T00:00:00.000Z"
+    },
     {
       "type": "audio",
       "program": "One-Minute",
@@ -50,17 +57,17 @@
       "title": "Courage to be wrong",
       "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-0eb02019.mp3",
       "date": "2026-12-03T00:00:00.000Z"
-    },
-    {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "Hugs from Hashem",
-      "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-303d63a9.mp3",
-      "date": "2026-12-01T00:00:00.000Z"
     }
   ],
   "recentByProgram": {
     "oneMinute": [
+      {
+        "type": "audio",
+        "program": "One-Minute",
+        "title": "Mitzvos they couldn't take away",
+        "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-e2ad179a.mp3",
+        "date": "2026-12-07T00:00:00.000Z"
+      },
       {
         "type": "audio",
         "program": "One-Minute",
@@ -123,13 +130,6 @@
         "title": "Two jesters",
         "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-dc30bff1-e07ca73a.mp3",
         "date": "2026-11-23T00:00:00.000Z"
-      },
-      {
-        "type": "audio",
-        "program": "One-Minute",
-        "title": "He went back",
-        "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-a382eb49.mp3",
-        "date": "2026-11-19T00:00:00.000Z"
       }
     ],
     "halacha": [
