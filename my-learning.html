@@ -323,6 +323,11 @@ body.bk-on{overflow:hidden}
 .pos{margin:10px 0 2px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
 .pos .en{font-family:var(--serif);font-size:34px;font-weight:600;line-height:1.05}
 .card.main .pos .en{font-size:46px}
+.pos .sef{align-self:center;margin-left:auto;font-size:12px;font-weight:600;color:var(--c,#3b4a6b);text-decoration:none;border:1px solid currentColor;border-radius:999px;padding:3px 10px;opacity:.85;white-space:nowrap}
+.pos .sef:hover{opacity:1}
+.note .nl .sef{margin-left:auto;font-size:11.5px;font-weight:600;color:#3b4a6b;text-decoration:none;opacity:.8}
+.note .nl .sef:hover{opacity:1;text-decoration:underline}
+@media print{.sef{display:none!important}}
 .pos .he{font-family:var(--heb);font-size:20px;color:var(--ink2);direction:rtl}
 .card.main .pos .he{font-size:26px}
 .done-today{position:absolute;top:16px;right:16px;font-size:11px;font-weight:700;color:var(--c);display:none}
@@ -1029,6 +1034,30 @@ function eta(l){
   return 'At pace, finish ≈ <b>'+d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:(d.getFullYear()!==new Date().getFullYear()?'numeric':undefined)})+'</b>';
 }
 
+
+/* ───────────── Sefaria links (titles checked against Sefaria's index, Dec 2026) ───────────── */
+var SEF_BAVLI=["Berakhot", "Shabbat", "Eruvin", "Pesachim", null, "Yoma", "Sukkah", "Beitzah", "Rosh Hashanah", "Taanit", "Megillah", "Moed Katan", "Chagigah", "Yevamot", "Ketubot", "Nedarim", "Nazir", "Sotah", "Gittin", "Kiddushin", "Bava Kamma", "Bava Metzia", "Bava Batra", "Sanhedrin", "Makkot", "Shevuot", "Avodah Zarah", "Horayot", "Zevachim", "Menachot", "Chullin", "Bekhorot", "Arakhin", "Temurah", "Keritot", "Meilah", "Niddah"];
+var SEF_MISHNA=["Mishnah Berakhot", "Mishnah Peah", "Mishnah Demai", "Mishnah Kilayim", "Mishnah Sheviit", "Mishnah Terumot", "Mishnah Maasrot", "Mishnah Maaser Sheni", "Mishnah Challah", "Mishnah Orlah", "Mishnah Bikkurim", "Mishnah Shabbat", "Mishnah Eruvin", "Mishnah Pesachim", "Mishnah Shekalim", "Mishnah Yoma", "Mishnah Sukkah", "Mishnah Beitzah", "Mishnah Rosh Hashanah", "Mishnah Taanit", "Mishnah Megillah", "Mishnah Moed Katan", "Mishnah Chagigah", "Mishnah Yevamot", "Mishnah Ketubot", "Mishnah Nedarim", "Mishnah Nazir", "Mishnah Sotah", "Mishnah Gittin", "Mishnah Kiddushin", "Mishnah Bava Kamma", "Mishnah Bava Metzia", "Mishnah Bava Batra", "Mishnah Sanhedrin", "Mishnah Makkot", "Mishnah Shevuot", "Mishnah Eduyot", "Mishnah Avodah Zarah", "Pirkei Avot", "Mishnah Horayot", "Mishnah Zevachim", "Mishnah Menachot", "Mishnah Chullin", "Mishnah Bekhorot", "Mishnah Arakhin", "Mishnah Temurah", "Mishnah Keritot", "Mishnah Meilah", "Mishnah Tamid", "Mishnah Middot", "Mishnah Kinnim", "Mishnah Kelim", "Mishnah Oholot", "Mishnah Negaim", "Mishnah Parah", "Mishnah Tahorot", "Mishnah Mikvaot", "Mishnah Niddah", "Mishnah Makhshirin", "Mishnah Zavim", "Mishnah Tevul Yom", "Mishnah Yadayim", "Mishnah Oktzin"];
+var SEF_NACH=["Joshua", "Judges", "I Samuel", "II Samuel", "I Kings", "II Kings", "Isaiah", "Jeremiah", "Ezekiel", "Hosea", "Joel", "Amos", "Obadiah", "Jonah", "Micah", "Nahum", "Habakkuk", "Zephaniah", "Haggai", "Zechariah", "Malachi", "Psalms", "Proverbs", "Job", "Song of Songs", "Ruth", "Lamentations", "Ecclesiastes", "Esther", "Daniel", "Ezra", "Nehemiah", "I Chronicles", "II Chronicles"];
+var SEF_KET=["Avot D'Rabbi Natan", "Tractate Soferim", "Tractate Semachot", "Tractate Kallah", "Tractate Kallah Rabbati", "Tractate Derekh Eretz Rabbah", "Tractate Derekh Eretz Zuta", "Tractate Derekh Eretz Zuta, Section on Peace", "Tractate Sefer Torah", "Tractate Mezuzah", "Tractate Tefillin", "Tractate Tzitzit", "Tractate Avadim", "Tractate Gerim", "Tractate Kutim"];
+var SEF_RMB=["Foundations of the Torah", "Human Dispositions", "Torah Study", "Foreign Worship and Customs of the Nations", "Repentance", "Reading the Shema", "Prayer and the Priestly Blessing", "Tefillin, Mezuzah and the Torah Scroll", "Fringes", "Blessings", "Circumcision", "Sabbath", "Eruvin", "Rest on the Tenth of Tishrei", "Rest on a Holiday", "Leavened and Unleavened Bread", "Shofar, Sukkah and Lulav", "Sheqel Dues", "Sanctification of the New Month", "Fasts", "Scroll of Esther and Hanukkah", "Marriage", "Divorce", "Levirate Marriage and Release", "Virgin Maiden", "Woman Suspected of Infidelity", "Forbidden Intercourse", "Forbidden Foods", "Ritual Slaughter", "Oaths", "Vows", "Nazariteship", "Appraisals and Devoted Property", "Diverse Species", "Gifts to the Poor", "Heave Offerings", "Tithes", "Second Tithes and Fourth Year's Fruit", "First Fruits and other Gifts to Priests Outside the Sanctuary", "Sabbatical Year and the Jubilee", "The Chosen Temple", "Vessels of the Sanctuary and Those who Serve Therein", "Admission into the Sanctuary", "Things Forbidden on the Altar", "Sacrificial Procedure", "Daily Offerings and Additional Offerings", "Sacrifices Rendered Unfit", "Service on the Day of Atonement", "Trespass", "Paschal Offering", "Festival Offering", "Firstlings", "Offerings for Unintentional Transgressions", "Offerings for Those with Incomplete Atonement", "Substitution", "Defilement by a Corpse", "Red Heifer", "Defilement by Leprosy", "Those Who Defile Bed or Seat", "Other Sources of Defilement", "Defilement of Foods", "Vessels", "Immersion Pools", "Damages to Property", "Theft", "Robbery and Lost Property", "One Who Injures a Person or Property", "Murderer and the Preservation of Life", "Sales", "Ownerless Property and Gifts", "Neighbors", "Agents and Partners", "Slaves", "Hiring", "Borrowing and Deposit", "Creditor and Debtor", "Plaintiff and Defendant", "Inheritances", "The Sanhedrin and the Penalties within their Jurisdiction", "Testimony", "Rebels", "Mourning", "Kings and Wars"];
+function sefUrl(title, a, b){ if(!title) return null; return 'https://www.sefaria.org/'+encodeURIComponent(title.replace(/ /g,'_')).replace(/%2C/g,',')+'.'+a+(b!=null?'.'+b:'')+'?lang=bi'; }
+function sefIdx(list, name){ for(var k=0;k<list.length;k++) if(list[k][0]===name) return k; return -1; }
+function sefariaFor(l){ var p=l.pos, k;
+  try{
+    if(l.kind==='gemara'){ if(p.i>=KIND.gemara.total(p)) return null; k=sefIdx(BAVLI,p.sefer); return k<0?null:sefUrl(SEF_BAVLI[k], (Math.floor(p.i/2)+2)+(p.i%2?'b':'a')); }
+    if(l.kind==='mishna'){ k=sefIdx(MISHNA,p.sefer); return k<0?null:sefUrl(SEF_MISHNA[k], p.major, p.minor); }
+    if(l.kind==='nach'){ if(p.i>=KIND.nach.total(p)) return null; k=sefIdx(NACH,p.sefer); return k<0?null:sefUrl(SEF_NACH[k], p.i+1); }
+    if(l.kind==='ksa') return sefUrl('Kitzur Shulchan Arukh', p.major, p.minor);
+    if(l.kind==='rambam'){ var h=RMB_FLAT[p.g]; if(!h) return null; var ord=0; for(var s2=0;s2<h.si;s2++) ord+=RAMBAM[s2][2].length; return sefUrl('Mishneh Torah, '+SEF_RMB[ord+h.hi], h.perek); }
+  }catch(e){}
+  return null;
+}
+function sefariaForNote(n){
+  if(isKet(n.sefer)){ var k=sefIdx(KETANOS,n.sefer); if(k<0) return null; return /Section on Peace/.test(SEF_KET[k]||'') ? sefUrl(SEF_KET[k], n.u%1000) : sefUrl(SEF_KET[k], Math.floor(n.u/1000), n.u%1000); }
+  var j=sefIdx(BAVLI,n.sefer); return j<0?null:sefUrl(SEF_BAVLI[j], (Math.floor(n.u/2)+2)+(n.u%2?'b':'a'));
+}
+function sefLink(url, cls){ return url?'<a class="'+cls+'" href="'+url+'" target="_blank" rel="noopener" title="Open on Sefaria">Sefaria ↗</a>':''; }
 function cardHTML(l){
   var K=KIND[l.kind], pr=progress(l), done=activeOn(l.id,logDate);
   var btns='';
@@ -1052,7 +1081,7 @@ function cardHTML(l){
     '<span class="done-today">✓ '+(logDate===todayStr()?'today':fmtShort(logDate))+'</span>'+
     '<div class="hd"><div><div class="label">'+esc(l.name)+(l.main?'<span class="badge">IKKAR</span>':'')+'</div><div class="hebl">'+esc(l.heb||'')+'</div></div>'+
     '<button class="kebab" data-a="edit" title="Change position or sefer">⋯</button></div>'+
-    '<div class="pos"><span class="en">'+esc(posEn(l))+'</span><span class="he">'+esc(posHe(l))+'</span></div>'+
+    '<div class="pos"><span class="en">'+esc(posEn(l))+'</span><span class="he">'+esc(posHe(l))+'</span>'+sefLink(sefariaFor(l),'sef')+'</div>'+
     '<div class="bar"><i style="width:'+(pr.frac*100).toFixed(1)+'%"></i></div>'+
     '<div class="meta"><span><b>'+(pr.frac>=1?100:Math.floor(pr.frac*100))+'%</b> · '+(K.tiered&&!K.counts(l.pos)?pr.label:pr.done+' '+pr.label)+'</span><span>'+e+'</span></div>'+
     paceBlock(l)+ (l.kind==='gemara' ? notesHere(l)+quickNote(l) : '')+
@@ -1670,7 +1699,7 @@ function renderNotes(){
     return '<button class="fchip'+(f.sefer===sf?' on':'')+'" data-s="'+esc(sf)+'">'+esc(sf)+' · '+counts[sf]+'</button>'; }).join('');
   var open=S.notes.filter(isOpen).length;
   function item(n, showSefer){
-    return '<article class="note'+(isOpen(n)?' q':'')+(isQ(n)&&n.done?' ans':'')+'"><div class="nl"><b>'+esc(showSefer?amudLabel(n.sefer,n.u):amudLabel(n.sefer,n.u).replace(n.sefer+' ',''))+'</b><span class="he">'+esc(amudHe(n.sefer,n.u))+'</span></div>'+
+    return '<article class="note'+(isOpen(n)?' q':'')+(isQ(n)&&n.done?' ans':'')+'"><div class="nl"><b>'+esc(showSefer?amudLabel(n.sefer,n.u):amudLabel(n.sefer,n.u).replace(n.sefer+' ',''))+'</b><span class="he">'+esc(amudHe(n.sefer,n.u))+'</span>'+sefLink(sefariaForNote(n),'sef sm')+'</div>'+
       '<div class="ntext" dir="auto">'+esc(n.text).replace(/\n/g,'<br>')+'</div>'+
       '<div class="nmeta"><span>'+(isQ(n)?(n.done?'✓ Answered · ':'❓ Open question · '):'')+esc(noteDateLabel(n))+'</span>'+
       '<span>'+(isOpen(n)?'<button class="lnk" data-ans="'+n.id+'">Mark answered</button>':'')+'<button class="lnk" data-edit="'+n.id+'">Edit</button></span></div></article>';
@@ -1981,7 +2010,7 @@ function periodText(title, cols, st){
     var parts=S.limudim.map(function(l){ var x=unitsFor(st.ents,l.id,c.from,c.to); if(!x.s) return null; return (SHORT[l.id]||l.name)+' '+(x.u?cellAmt(l,x.u,true)+(l.kind==='gemara'?' daf':''):'✓'); }).filter(Boolean);
     out.push(c.plain+': '+(parts.length?parts.join(' · '):'—')); });
   out.push('','Totals:');
-  S.limudim.forEach(function(l){ var x=unitsFor(st.ents,l.id,st.from,st.end); out.push('• '+l.name+': '+(x.u?cellAmt(l,x.u,true)+' '+unitWord(l):x.s?'learned':'—')); });
+  S.limudim.forEach(function(l){ var x=unitsFor(st.ents,l.id,st.from,st.end); out.push('• '+l.name+': '+(x.u?cellAmt(l,x.u,true)+' '+(x.u===1&&l.kind!=='gemara'?({mishna:'mishna',ksa:'halacha',hs:'shiur'}[l.kind]||'perek'):unitWord(l)):x.s?'learned':'—')); });
   if(st.fins.length){ out.push('','Finished:'); st.fins.forEach(function(f){ out.push('• '+finLabel(f)); }); }
   if(st.siyumim.length){ out.push('','Siyumim:'); st.siyumim.forEach(function(s3){ out.push('• '+s3.title); }); }
   out.push('', st.days+' days of learning'+(st.notes.length?' · '+st.notes.length+' notes':''));
