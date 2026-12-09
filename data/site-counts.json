@@ -1,6 +1,6 @@
 {
   "allShiurim": {
-    "total": 865,
+    "total": 866,
     "breakdown": {
       "parsha": {
         "audio": 43,
@@ -13,15 +13,22 @@
         "totalAll": 110
       },
       "oneMinute": {
-        "audio": 302
+        "audio": 303
       },
       "mishna": {
         "audio": 137
       }
     },
-    "updated": "2026-12-08"
+    "updated": "2026-12-09"
   },
   "recent": [
+    {
+      "type": "audio",
+      "program": "One-Minute",
+      "title": "Recognizing our berachos",
+      "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-23630ae3.mp3",
+      "date": "2026-12-09T00:00:00.000Z"
+    },
     {
       "type": "audio",
       "program": "One-Minute",
@@ -44,22 +51,23 @@
       "date": "2026-12-06T00:00:00.000Z"
     },
     {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "Lighting up Yerushalayim",
-      "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-3ea802bf.mp3",
-      "date": "2026-12-04T00:00:00.000Z"
-    },
-    {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "Courage to be wrong",
-      "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-0eb02019.mp3",
-      "date": "2026-12-03T00:00:00.000Z"
+      "type": "video",
+      "program": "Parsha",
+      "title": "Four words that changed everything",
+      "url": "https://www.youtube.com/watch?v=znlZGVkBYVw",
+      "date": "2026-12-04T03:13:02Z",
+      "parsha": "Vayeishev"
     }
   ],
   "recentByProgram": {
     "oneMinute": [
+      {
+        "type": "audio",
+        "program": "One-Minute",
+        "title": "Recognizing our berachos",
+        "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-23630ae3.mp3",
+        "date": "2026-12-09T00:00:00.000Z"
+      },
       {
         "type": "audio",
         "program": "One-Minute",
@@ -122,13 +130,6 @@
         "title": "Holy cycle",
         "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-f96e012b.mp3",
         "date": "2026-11-25T00:00:00.000Z"
-      },
-      {
-        "type": "audio",
-        "program": "One-Minute",
-        "title": "In front of his mother",
-        "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-24ce6396-2d436c92.mp3",
-        "date": "2026-11-24T00:00:00.000Z"
       }
     ],
     "halacha": [
