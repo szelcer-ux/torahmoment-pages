@@ -333,7 +333,14 @@
     "parsha": "Vayeishev",
     "image": "/images/infographics/parsha/Vayeishev_Yosef_s_Lesson_on_Empathy.png",
     "youtube": "https://www.youtube.com/watch?v=znlZGVkBYVw",
-    "description": "Yosefs lesson on empathy",
+    "description": "Yosefs lesson on empathy"
+  },
+  "LiRvFQYPgFo": {
+    "title": "Being right isnt enough",
+    "parsha": "Mekeitz",
+    "image": "/images/infographics/parsha/Mekeitz_Listening_Before_Explaining_Infographic.png",
+    "youtube": "https://www.youtube.com/watch?v=LiRvFQYPgFo",
+    "description": "Listening before explaining",
     "featured": true
   }
 }
