@@ -1,6 +1,6 @@
 {
   "allShiurim": {
-    "total": 867,
+    "total": 868,
     "breakdown": {
       "parsha": {
         "audio": 44,
@@ -13,15 +13,22 @@
         "totalAll": 110
       },
       "oneMinute": {
-        "audio": 303
+        "audio": 304
       },
       "mishna": {
         "audio": 137
       }
     },
-    "updated": "2026-12-09"
+    "updated": "2026-12-10"
   },
   "recent": [
+    {
+      "type": "audio",
+      "program": "One-Minute",
+      "title": "Another person's flame",
+      "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-46d7df10.mp3",
+      "date": "2026-12-10T00:00:00.000Z"
+    },
     {
       "type": "audio",
       "program": "One-Minute",
@@ -49,18 +56,17 @@
       "title": "Make chanukah a habit",
       "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-dde933e3.mp3",
       "date": "2026-12-06T00:00:00.000Z"
-    },
-    {
-      "type": "video",
-      "program": "Parsha",
-      "title": "Four words that changed everything",
-      "url": "https://www.youtube.com/watch?v=znlZGVkBYVw",
-      "date": "2026-12-04T03:13:02Z",
-      "parsha": "Vayeishev"
     }
   ],
   "recentByProgram": {
     "oneMinute": [
+      {
+        "type": "audio",
+        "program": "One-Minute",
+        "title": "Another person's flame",
+        "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-46d7df10.mp3",
+        "date": "2026-12-10T00:00:00.000Z"
+      },
       {
         "type": "audio",
         "program": "One-Minute",
@@ -123,13 +129,6 @@
         "title": "A taste of Olam Haba",
         "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-d03880f8.mp3",
         "date": "2026-11-27T00:00:00.000Z"
-      },
-      {
-        "type": "audio",
-        "program": "One-Minute",
-        "title": "Holy cycle",
-        "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-f96e012b.mp3",
-        "date": "2026-11-25T00:00:00.000Z"
       }
     ],
     "halacha": [
