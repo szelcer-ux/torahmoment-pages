@@ -1,10 +1,10 @@
 {
   "allShiurim": {
-    "total": 868,
+    "total": 869,
     "breakdown": {
       "parsha": {
         "audio": 44,
-        "video": 253
+        "video": 254
       },
       "tefila": {
         "video": 20
@@ -19,9 +19,17 @@
         "audio": 137
       }
     },
-    "updated": "2026-12-10"
+    "updated": "2026-12-11"
   },
   "recent": [
+    {
+      "type": "video",
+      "program": "Parsha",
+      "title": "Being right isn't enough",
+      "url": "https://www.youtube.com/watch?v=LiRvFQYPgFo",
+      "date": "2026-12-11T03:46:42Z",
+      "parsha": "Mekeitz"
+    },
     {
       "type": "audio",
       "program": "One-Minute",
@@ -49,13 +57,6 @@
       "title": "Mitzvos they couldn't take away",
       "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-e2ad179a.mp3",
       "date": "2026-12-07T00:00:00.000Z"
-    },
-    {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "Make chanukah a habit",
-      "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-dde933e3.mp3",
-      "date": "2026-12-06T00:00:00.000Z"
     }
   ],
   "recentByProgram": {
@@ -227,6 +228,14 @@
       {
         "type": "video",
         "program": "Parsha",
+        "title": "Being right isn't enough",
+        "url": "https://www.youtube.com/watch?v=LiRvFQYPgFo",
+        "date": "2026-12-11T03:46:42Z",
+        "parsha": "Mekeitz"
+      },
+      {
+        "type": "video",
+        "program": "Parsha",
         "title": "Four words that changed everything",
         "url": "https://www.youtube.com/watch?v=znlZGVkBYVw",
         "date": "2026-12-04T03:13:02Z",
@@ -295,14 +304,6 @@
         "url": "https://www.youtube.com/watch?v=ZqiQBiaRh1s",
         "date": "2026-10-09T01:54:08Z",
         "parsha": "Bereishis"
-      },
-      {
-        "type": "video",
-        "program": "Parsha",
-        "title": "What is the Torah really all about?",
-        "url": "https://www.youtube.com/watch?v=2mcFMZ8bQv4",
-        "date": "2026-10-02T10:39:04Z",
-        "parsha": "Vzos Habracha"
       }
     ]
   }
