@@ -231,12 +231,14 @@ body.bk-on{overflow:hidden}
 .rseg{display:flex;gap:4px;background:var(--paper2);border-radius:999px;padding:4px;width:max-content;margin:0 auto 14px}
 .rseg button{border:0;background:none;font-size:13px;font-weight:600;color:var(--ink2);padding:7px 16px;border-radius:999px}
 .rseg button.on{background:var(--ink);color:#f3ecdf}
+@media (max-width:560px){.rseg{width:auto;max-width:100%;overflow-x:auto;scrollbar-width:none}.rseg::-webkit-scrollbar{display:none}.rseg button{padding:7px 11px;flex:0 0 auto}}
 .report.wide{max-width:860px}
 .rtab{overflow-x:auto;margin-top:6px;position:relative;z-index:1}
 .rtab table{width:100%;border-collapse:collapse;font-size:13px;min-width:560px}
 .rtab th{font-size:11px;font-weight:700;color:var(--ink2);padding:6px 4px;text-align:center;border-bottom:1px solid var(--line)}
 .rtab th small{display:block;font-weight:500;color:var(--muted)}
 .rtab th.fut,.rtab td.fut{opacity:.35}
+.rtab th.cur,.rtab td.cur{background:rgba(176,138,62,.07)}
 .rtab td{text-align:center;padding:7px 4px;border-bottom:1px dashed var(--line);color:var(--muted)}
 .rtab td.on{color:var(--ink);font-weight:600;font-family:var(--serif);font-size:16px}
 .rtab td.ln{text-align:left;white-space:nowrap;color:var(--ink);font-weight:600;font-size:12.5px}
@@ -1185,6 +1187,8 @@ function renderReport(){
   yv.hidden=true;
   if(reportMode==='week'){ renderWeekReport(el); return; }
   if(reportMode==='month'){ renderMonthReport(el); return; }
+  if(reportMode==='weeks'){ renderWeeksReport(el); return; }
+  if(reportMode==='months'){ renderMonthsReport(el); return; }
   var date=logDate, d=parse(date), items=dayItems(date), done=items.filter(function(x){return x.en;}).length, t=todayStr();
   var rows=items.map(function(x){
     var l=x.l;
@@ -1209,6 +1213,8 @@ function renderReport(){
 document.getElementById('viewReport').addEventListener('click', function(ev){
   var b=ev.target.closest('button'); if(!b||b.disabled) return;
   if(b.dataset.mode){ reportMode=b.dataset.mode; repAnchor=null; setView('report'); return; }
+  if(b.dataset.mos){ var r1=hebMonthRange(repAnchor?parse(repAnchor):parse(logDate)); repAnchor=ymd(+b.dataset.mos<0?addDays(r1[0],-1):addDays(r1[1],1)); renderReport(); return; }
+  if(b.dataset.wks){ repAnchor=ymd(addDays(repAnchor?parse(repAnchor):parse(logDate), 7*(+b.dataset.wks))); renderReport(); return; }
   if(b.dataset.wk){ repAnchor=ymd(addDays(repAnchor?parse(repAnchor):parse(logDate), 7*(+b.dataset.wk))); renderReport(); return; }
   if(b.dataset.mo){ var r0=hebMonthRange(repAnchor?parse(repAnchor):parse(logDate)); repAnchor=ymd(+b.dataset.mo<0?addDays(r0[0],-1):addDays(r0[1],1)); renderReport(); return; }
   if(b.id==='copyPeriod'){ var tx=document.getElementById('viewReport').dataset.text; (navigator.clipboard?navigator.clipboard.writeText(tx):Promise.reject()).then(function(){ toast('Copied, ready to paste'); }).catch(function(){ prompt('Copy this:',tx); }); return; }
@@ -1970,7 +1976,7 @@ function periodStats(from, to){
 function unitsFor(ents, id, from, to){ var u=0, s=false; ents.forEach(function(e){ if(e.id===id && e.date>=from && e.date<=to){ u+=e.units||0; s=true; } }); return {u:u, s:s}; }
 function repSeg(){
   var hy=hebYearOf(new Date());
-  return '<div class="rseg">'+[['day','Day'],['week','Week'],['month','Month'],['year',''+hy]].map(function(m){
+  return '<div class="rseg">'+[['day','Day'],['week','Week'],['weeks','Weeks'],['month','Month'],['months','Months'],['year',''+hy]].map(function(m){
     return '<button data-mode="'+m[0]+'" class="'+(reportMode===m[0]?'on':'')+'">'+m[1]+'</button>'; }).join('')+'</div>';
 }
 function weekRange(d){ var s=weekStart(d); return [s, addDays(s,6)]; }
@@ -1980,20 +1986,21 @@ function hebMonthRange(d){
   while(hebMonthYear(ymd(addDays(e,1)))===key) e=addDays(e,1);
   return [s,e,key];
 }
-function tableHTML(cols, st){ // cols: [{label, sub, from, to, fut}]
-  var head='<tr><th></th>'+cols.map(function(c){ return '<th class="'+(c.fut?'fut':'')+'">'+c.label+(c.sub?'<small>'+c.sub+'</small>':'')+'</th>'; }).join('')+'<th class="tot">Total</th></tr>';
+function tableHTML(cols, st, avgN){ // cols: [{label, sub, from, to, fut}]; avgN: show a per-week average instead of the total
+  var head='<tr><th></th>'+cols.map(function(c){ return '<th class="'+(c.fut?'fut':'')+(c.cur?' cur':'')+'">'+c.label+(c.sub?'<small>'+c.sub+'</small>':'')+'</th>'; }).join('')+'<th class="tot">'+(avgN?(reportMode==='months'?'Avg / month':'Avg / week'):'Total')+'</th></tr>';
   var rows=S.limudim.map(function(l){
     var tot=unitsFor(st.ents, l.id, st.from, st.end);
+    if(avgN){ tot={u:0,s:false}; cols.forEach(function(c){ if(c.fut||c.cur) return; var x=unitsFor(st.ents,l.id,c.from,c.to); tot.u+=x.u; tot.s=tot.s||x.s; }); tot.u=Math.round(tot.u/avgN); }
     return '<tr style="--c:'+l.color+'"><td class="ln"><i></i>'+esc(SHORT[l.id]||l.name)+'<small>'+unitWord(l)+'</small></td>'+cols.map(function(c){
       if(c.fut) return '<td class="fut"></td>';
       var x=unitsFor(st.ents, l.id, c.from, c.to), v=cellAmt(l,x.u,x.s);
-      return '<td class="'+(v?'on':'')+'">'+v+'</td>'; }).join('')+
+      return '<td class="'+(v?'on':'')+(c.cur?' cur':'')+'">'+v+'</td>'; }).join('')+
       '<td class="tot">'+(tot.u?cellAmt(l,tot.u,true):tot.s?'✓':'–')+'</td></tr>';
   }).join('');
   var dayRow='<tr class="dl"><td class="ln">Days learned</td>'+cols.map(function(c){
     if(c.fut) return '<td class="fut"></td>';
     var n=periodStats(c.from,c.to).days, span=Math.round((parse(c.to<st.end?c.to:st.end)-parse(c.from))/864e5)+1;
-    return '<td>'+(span>1?n+'/'+span:(n?'●':''))+'</td>'; }).join('')+'<td class="tot">'+st.days+'</td></tr>';
+    return '<td class="'+(c.cur?'cur':'')+'">'+(span>1?n+'/'+span:(n?'●':''))+'</td>'; }).join('')+'<td class="tot">'+(avgN?(Math.round(cols.filter(function(c){return !c.fut&&!c.cur;}).reduce(function(n,c){return n+periodStats(c.from,c.to).days;},0)/avgN*10)/10):st.days)+'</td></tr>';
   return '<div class="rtab"><table>'+head+rows+dayRow+'</table></div>'+
     '<p class="hint" style="margin-top:6px">Gemara in dafim (½ = one amud) · ✓ = learned, didn’t finish a unit</p>';
 }
@@ -2027,6 +2034,39 @@ function renderWeekReport(el){
     tableHTML(cols, st)+extrasHTML(st)+
     '<div class="rfoot"><span class="sum"><b>'+st.days+'</b> of '+Math.min(7,Math.round((parse(st.end)-parse(from))/864e5)+1)+' days</span><button class="mbtn" id="copyPeriod">Copy as text</button></div></div>';
   el.dataset.text=periodText('My learning · week of '+fmtShort(from)+' – '+fmtShort(to)+' · '+heb, cols, st);
+}
+function renderWeeksReport(el){ // the last 8 Sunday–Shabbos weeks side by side
+  var a=repAnchor?parse(repAnchor):parse(logDate), last=weekStart(a), t=todayStr(), N=8, cols=[];
+  for(var k=N-1;k>=0;k--){ var ws=addDays(last,-7*k), we=addDays(ws,6), f=ymd(ws), to=ymd(we), cur=f<=t&&t<=to;
+    var pre=S.started&&to<S.started, part=S.started&&f<S.started&&S.started<=to;
+    cols.push({label:fmtShort(f), sub:cur?'so far':pre?'not tracked':part?'from '+fmtShort(S.started):hebDate(ws).replace(/ 57\d\d$/,''), from:f, to:to, fut:f>t||pre, cur:cur||part, plain:'Week of '+fmtShort(f)+(cur?' (so far)':part?' (from '+fmtShort(S.started)+')':'')}); }
+  var lastCol=cols[cols.length-1]; cols=cols.filter(function(c){ return c.sub!=='not tracked'; }); if(!cols.length) cols=[lastCol]; N=cols.length;
+  var from=cols[0].from, to=cols[N-1].to, st=periodStats(from,to);
+  var full=cols.filter(function(c){ return !c.fut && !c.cur; }).length || 1;
+  el.innerHTML=repSeg()+'<div class="report wide"><div class="rtop"><button class="rnav" data-wks="-1">‹</button>'+
+    '<div class="rhead"><div class="k">Week by week</div><h2>'+fmtShort(from)+' – '+fmtShort(to)+'</h2><div class="hd">'+esc(hebDate(parse(from))+' – '+hebDate(parse(to)))+'</div></div>'+
+    '<button class="rnav" data-wks="1" '+(to>=t?'disabled':'')+'>›</button></div><div class="rrule"></div>'+
+    tableHTML(cols, st, full)+
+    '<p class="hint">Each column is one Sunday–Shabbos week'+(N<8?'; weeks before you started tracking aren’t shown':'')+'. The average counts only full weeks, not a week that’s still going or started partway.</p>'+
+    '<div class="rfoot"><span class="sum"><b>'+st.days+'</b> days of learning in '+N+' weeks</span><button class="mbtn" id="copyPeriod">Copy as text</button></div></div>';
+  el.dataset.text=periodText('My learning · week by week · '+fmtShort(from)+' – '+fmtShort(to), cols, st);
+}
+function renderMonthsReport(el){ // the last 6 Hebrew months side by side
+  var a=repAnchor?parse(repAnchor):parse(logDate), t=todayStr(), N=6, ranges=[], r=hebMonthRange(a);
+  ranges.unshift(r); while(ranges.length<N){ r=hebMonthRange(addDays(r[0],-1)); ranges.unshift(r); }
+  var cols=ranges.map(function(m){ var f=ymd(m[0]), to=ymd(m[1]), cur=f<=t&&t<=to, pre=S.started&&to<S.started, part=S.started&&f<S.started&&S.started<=to, nm=m[2].replace(/ 57\d\d$/,'');
+    return {label:nm, sub:cur?'so far':pre?'not tracked':part?'from '+fmtShort(S.started):fmtShort(f).replace(/ \d+$/,''), from:f, to:to, fut:f>t||pre, cur:cur||part, plain:m[2]+(cur?' (so far)':part?' (from '+fmtShort(S.started)+')':'')}; });
+  var keep=cols.map(function(c){ return c.sub!=='not tracked'; }); if(keep.indexOf(true)<0) keep[N-1]=true;
+  cols=cols.filter(function(c,i){ return keep[i]; }); ranges=ranges.filter(function(r2,i){ return keep[i]; }); N=cols.length;
+  var from=cols[0].from, to=cols[N-1].to, st=periodStats(from,to);
+  var full=cols.filter(function(c){ return !c.fut && !c.cur; }).length;
+  el.innerHTML=repSeg()+'<div class="report wide"><div class="rtop"><button class="rnav" data-mos="-1">‹</button>'+
+    '<div class="rhead"><div class="k">Month by month</div><h2>'+esc(N>1?cols[0].label+' – '+ranges[N-1][2]:ranges[0][2])+'</h2><div class="hd">'+fmtShort(from)+' – '+fmtShort(to)+'</div></div>'+
+    '<button class="rnav" data-mos="1" '+(to>=t?'disabled':'')+'>›</button></div><div class="rrule"></div>'+
+    tableHTML(cols, st, full||null)+
+    '<p class="hint">Each column is one Hebrew month'+(N<6?'; months before you started tracking aren’t shown':'')+'. '+(full?'The average counts only full months, not one that’s still going or started partway.':'The Avg / month column appears once you have a full month tracked.')+'</p>'+
+    '<div class="rfoot"><span class="sum"><b>'+st.days+'</b> days of learning in these months</span><button class="mbtn" id="copyPeriod">Copy as text</button></div></div>';
+  el.dataset.text=periodText('My learning · month by month · '+cols[0].label+' – '+ranges[N-1][2], cols, st);
 }
 function renderMonthReport(el){
   var a=repAnchor?parse(repAnchor):parse(logDate), r=hebMonthRange(a), from=ymd(r[0]), to=ymd(r[1]), t=todayStr(), st=periodStats(from,to);
