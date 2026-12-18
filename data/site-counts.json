@@ -1,10 +1,10 @@
 {
   "allShiurim": {
-    "total": 873,
+    "total": 874,
     "breakdown": {
       "parsha": {
         "audio": 45,
-        "video": 254
+        "video": 255
       },
       "tefila": {
         "video": 20
@@ -19,9 +19,17 @@
         "audio": 137
       }
     },
-    "updated": "2026-12-17"
+    "updated": "2026-12-18"
   },
   "recent": [
+    {
+      "type": "video",
+      "program": "Parsha",
+      "title": "The miracle the Torah never mentions",
+      "url": "https://www.youtube.com/watch?v=80EojjcEmyE",
+      "date": "2026-12-18T02:56:00Z",
+      "parsha": "Vayigash"
+    },
     {
       "type": "audio",
       "program": "One-Minute",
@@ -50,13 +58,6 @@
       "title": "When the candles go out",
       "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-a35adf1c.mp3",
       "date": "2026-12-11T00:00:00.000Z"
-    },
-    {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "Another person's flame",
-      "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-46d7df10.mp3",
-      "date": "2026-12-10T00:00:00.000Z"
     }
   ],
   "recentByProgram": {
@@ -228,6 +229,14 @@
       {
         "type": "video",
         "program": "Parsha",
+        "title": "The miracle the Torah never mentions",
+        "url": "https://www.youtube.com/watch?v=80EojjcEmyE",
+        "date": "2026-12-18T02:56:00Z",
+        "parsha": "Vayigash"
+      },
+      {
+        "type": "video",
+        "program": "Parsha",
         "title": "Being right isn't enough",
         "url": "https://www.youtube.com/watch?v=LiRvFQYPgFo",
         "date": "2026-12-11T03:46:42Z",
@@ -296,14 +305,6 @@
         "url": "https://www.youtube.com/watch?v=N2CZKVfrdb8",
         "date": "2026-10-16T00:21:08Z",
         "parsha": "Noach"
-      },
-      {
-        "type": "video",
-        "program": "Parsha",
-        "title": "Even in Gan Eden",
-        "url": "https://www.youtube.com/watch?v=ZqiQBiaRh1s",
-        "date": "2026-10-09T01:54:08Z",
-        "parsha": "Bereishis"
       }
     ]
   }
