@@ -1,15 +1,15 @@
 {
-  "rangeLabel": "December 6–12, 2026",
-  "generatedAt": "2026-12-12T01:42:00.662Z",
-  "totalItems": 8,
+  "rangeLabel": "December 12–18, 2026",
+  "generatedAt": "2026-12-18T15:09:04.940Z",
+  "totalItems": 4,
   "featured": {
-    "id": "par-LiRvFQYPgFo",
-    "title": "Being right isn't enough",
+    "id": "par-80EojjcEmyE",
+    "title": "The miracle the Torah never mentions",
     "program": "Parsha",
     "type": "video",
-    "date": "2026-12-11T03:46:42Z",
+    "date": "2026-12-18T02:56:00Z",
     "page": "/parsha.html",
-    "url": "https://www.youtube.com/watch?v=LiRvFQYPgFo"
+    "url": "https://www.youtube.com/watch?v=80EojjcEmyE"
   },
   "groups": [
     {
@@ -17,22 +17,22 @@
       "label": "Parsha",
       "items": [
         {
-          "id": "par-LiRvFQYPgFo",
-          "title": "Being right isn't enough",
+          "id": "par-80EojjcEmyE",
+          "title": "The miracle the Torah never mentions",
           "program": "Parsha",
           "type": "video",
-          "date": "2026-12-11T03:46:42Z",
+          "date": "2026-12-18T02:56:00Z",
           "page": "/parsha.html",
-          "url": "https://www.youtube.com/watch?v=LiRvFQYPgFo"
+          "url": "https://www.youtube.com/watch?v=80EojjcEmyE"
         },
         {
-          "id": "ov-mekeitz",
-          "title": "Parshas Mekeitz overview",
+          "id": "ov-vayigash",
+          "title": "Parshas Vayigash overview",
           "program": "Parsha Overview",
           "type": "audio",
-          "date": "2026-12-10T00:00:00.000Z",
+          "date": "2026-12-17T00:00:00.000Z",
           "page": "/parsha.html",
-          "url": "https://torahmoment.com/audio/MekeitzOverview.mp3"
+          "url": "https://torahmoment.com/audio/VayigashOverview.mp3"
         }
       ]
     },
@@ -42,57 +42,21 @@
       "items": [
         {
           "id": "one-0",
-          "title": "When the candles go out",
+          "title": "Dont judge the chapter",
           "program": "One-Minute",
           "type": "audio",
-          "date": "2026-12-11T00:00:00.000Z",
+          "date": "2026-12-15T00:00:00.000Z",
           "page": "/one-minute-audio.html",
-          "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-a35adf1c.mp3"
+          "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-0535c2b7.mp3"
         },
         {
           "id": "one-1",
-          "title": "Another person's flame",
+          "title": "Clear the room",
           "program": "One-Minute",
           "type": "audio",
-          "date": "2026-12-10T00:00:00.000Z",
+          "date": "2026-12-14T00:00:00.000Z",
           "page": "/one-minute-audio.html",
-          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-46d7df10.mp3"
-        },
-        {
-          "id": "one-2",
-          "title": "Recognizing our berachos",
-          "program": "One-Minute",
-          "type": "audio",
-          "date": "2026-12-09T00:00:00.000Z",
-          "page": "/one-minute-audio.html",
-          "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-23630ae3.mp3"
-        },
-        {
-          "id": "one-3",
-          "title": "Our effort, his miracle",
-          "program": "One-Minute",
-          "type": "audio",
-          "date": "2026-12-08T00:00:00.000Z",
-          "page": "/one-minute-audio.html",
-          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-2c171c31.mp3"
-        },
-        {
-          "id": "one-4",
-          "title": "Mitzvos they couldn't take away",
-          "program": "One-Minute",
-          "type": "audio",
-          "date": "2026-12-07T00:00:00.000Z",
-          "page": "/one-minute-audio.html",
-          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-e2ad179a.mp3"
-        },
-        {
-          "id": "one-5",
-          "title": "Make chanukah a habit",
-          "program": "One-Minute",
-          "type": "audio",
-          "date": "2026-12-06T00:00:00.000Z",
-          "page": "/one-minute-audio.html",
-          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-dde933e3.mp3"
+          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-3d1c368a.mp3"
         }
       ]
     }
