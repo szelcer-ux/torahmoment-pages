@@ -269,6 +269,12 @@ body.bk-on{overflow:hidden}
 .chip.fin::before{content:"✓ "}
 .chip.part{border-color:var(--gold2)}
 .chip.ro{cursor:default}
+.kpanel{border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin:12px 0 4px;background:rgba(255,255,255,.45)}
+.kph{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;font-size:14px}.kph .he{color:var(--muted);font-size:14px}.kph em{margin-left:auto;font-style:normal;font-size:12px;color:var(--muted);font-weight:600}
+.kpg{display:grid;grid-template-columns:repeat(auto-fill,minmax(30px,1fr));gap:5px;margin:10px 0 8px}
+.kp{height:30px;border:1px solid var(--line);border-radius:6px;background:transparent;font-size:12px;font-weight:600;color:var(--muted);cursor:pointer;padding:0}
+.kp:hover{border-color:#6b5a3b;color:#6b5a3b}.kp.on{background:#6b5a3b;border-color:#6b5a3b;color:#f3ecdf}
+.kpf{font-size:12px;color:var(--muted)}.kpf .lnk{border:0;background:none;padding:0;font:inherit;color:#6b5a3b;text-decoration:underline;cursor:pointer}
 .yer{color:var(--red);font-weight:700;margin-left:1px}
 .chip.fin .yer{color:var(--gold2)}
 
@@ -636,6 +642,7 @@ var MISHNA_SEDER=[[0,10],[11,22],[23,29],[30,39],[40,50],[51,62]];
 var KETANOS=[['Avos D’Rabbi Nosson','אבות דרבי נתן'],['Sofrim','סופרים'],['Evel Rabbasi','אבל רבתי'],['Kallah','כלה'],['Kallah Rabbasi','כלה רבתי'],
  ['Derech Eretz Rabbah','דרך ארץ רבה'],['Derech Eretz Zuta','דרך ארץ זוטא'],['Perek HaShalom','פרק השלום'],['Sefer Torah','ספר תורה'],['Mezuzah','מזוזה'],
  ['Tefillin','תפילין'],['Tzitzis','ציצית'],['Avadim','עבדים'],['Gerim','גרים'],['Kusim','כותים']];
+var KET_PEREK=[41,21,14,1,10,11,10,1,5,2,1,1,3,4,2]; // perakim per masechta (Sefaria; Kallah and Perek HaShalom as one perek)
 // Hilchos Shabbos curriculum (your shasproject sheet): [topic, hebrew, shiurim, part]
 var HS=[['Bishul','בישול',16,0],['Shehiya, Chazara & Hatmana','שהייה חזרה והטמנה',13,0],['Maaseh Shabbos','מעשה שבת',11,0],['Amira L’Akum','אמירה לעכו״ם',11,0],['Amira L’Yisrael','אמירה לישראל',6,0],
  ['Kavana U’Maaseh','כוונה ומעשה',13,1],['Borer','בורר',8,1],['Tochein','טוחן',6,1],['Dash','דש',8,1],['Melabein','מלבן',4,1],['Losh','לש',6,1],['Me’abed','מעבד',3,1],
@@ -756,7 +763,7 @@ function defaults(){
        pos:{g:0}, goal:{per:'week', min:4, max:5}},
       HS_LIMUD()
     ],
-    log:[], siyumim:[], hsV2:true, rmb:rmbStart(), fin:{gemara:{}, mishna:{'Bava Kamma':'before'}, tanach:{'Koheles':'before'}, ketanos:{'Avos D’Rabbi Nosson':'before'}, yerushalmi:JSON.parse(JSON.stringify(YER_START))}, notes:importedNotes()
+    log:[], siyumim:[], hsV2:true, ketP:{}, rmb:rmbStart(), fin:{gemara:{}, mishna:{'Bava Kamma':'before'}, tanach:{'Koheles':'before'}, ketanos:{'Avos D’Rabbi Nosson':'before'}, yerushalmi:JSON.parse(JSON.stringify(YER_START))}, notes:importedNotes()
   };
 }
 
@@ -786,6 +793,8 @@ function migrate(){
   S.limudim.forEach(function(l){ if(!l.sess && SESS[l.id]) l.sess=JSON.parse(JSON.stringify(SESS[l.id])); if(l.id==='hs' && !l.goal) l.goal={per:'week', min:2, max:2}; });
   if(!S.seedKet1){ S.fin.ketanos=S.fin.ketanos||{}; S.fin.ketanos['Tefillin']='2026-11-23'; S.fin.ketanos['Tzitzis']='2026-11-23'; S.fin.ketanos['Mezuzah']='2026-11-24'; S.seedKet1=true; }
   if(!S.fin.ketanos) S.fin.ketanos={'Avos D’Rabbi Nosson':'before'};
+  S.ketP=S.ketP||{}; // perakim finished in Mesechtos Ketanos: {masechta:{perek:date}}
+  if(!S.seedKetSof){ if(!S.fin.ketanos['Sofrim']){ S.ketP['Sofrim']=S.ketP['Sofrim']||{}; if(!S.ketP['Sofrim'][1]) S.ketP['Sofrim'][1]='2026-12-19'; } S.seedKetSof=true; }
   if(!S.rmb){ S.rmb=rmbStart(); var r=S.limudim.find(function(l){return l.id==='rambam';}); if(r) r.pos={g:0};
     S.log.forEach(function(e){ if(e.id==='rambam'){ e.from={g:0}; e.to={g:0}; e.keys=e.keys||[]; } }); }
   var n=S.limudim.find(function(l){return l.id==='nach';});
@@ -1293,15 +1302,26 @@ function goalCard(o){
     var gf=g.items.every(function(x){return x.fin;});
     return '<div class="gg"><div class="ggh">'+esc(g.name)+(g.he?' <span>'+esc(g.he)+'</span>':'')+(gf?' <em>✓ complete</em>':'')+'</div><div class="chips">'+g.items.map(function(x){
       var part=!x.fin && x.done>0;
-      return '<button class="chip'+(x.fin?' fin':'')+(part?' part':'')+'" data-t="'+x.type+'" data-k="'+esc(x.key)+'" title="'+esc(x.key)+(x.fin?' · finished'+((S.fin[x.type]||{})[x.key] && S.fin[x.type][x.key]!=='before'?' '+fmtShort(S.fin[x.type][x.key]):''):part?' · in progress':' · tap if you’ve already finished it')+'" style="--p:'+(x.done/x.total*100)+'%">'+
+      return '<button class="chip'+(x.fin?' fin':'')+(part?' part':'')+'" data-t="'+x.type+'" data-k="'+esc(x.key)+'" title="'+esc(x.key)+(x.fin?' · finished'+((S.fin[x.type]||{})[x.key] && S.fin[x.type][x.key]!=='before'?' '+fmtShort(S.fin[x.type][x.key]):''):part?' · in progress':(x.tip||' · tap if you’ve already finished it'))+'" style="--p:'+(x.done/x.total*100)+'%">'+
         esc(x.key)+(x.type==='gemara'&&x.key==='Shekalim'?'<sup class="yer" title="Talmud Yerushalmi">*</sup>':'')+(part?' <small>'+Math.round(x.done/x.total*100)+'%</small>':'')+'</button>';
     }).join('')+'</div></div>';
   }).join('');
   return '<section class="goal'+(o.wide?' wide':'')+'"><div class="gh"><div><div class="label" style="color:'+o.color+'">'+esc(o.kicker)+'</div><h3>'+esc(o.title)+'</h3><div class="hebl">'+esc(o.he)+'</div></div>'+
     '<div class="gp"><b>'+(pct>=1?'100':pct<0.1?(Math.floor(pct*1000)/10).toFixed(1):Math.floor(pct*100))+'%</b><span>'+nf+' of '+all.length+' '+o.unitName+'</span></div></div>'+
-    '<div class="bar" style="--c:'+o.color+'"><i style="width:'+(pct*100)+'%"></i></div>'+(o.note?'<p class="hint" style="margin-top:8px">'+o.note+'</p>':'')+groups+'</section>';
+    '<div class="bar" style="--c:'+o.color+'"><i style="width:'+(pct*100)+'%"></i></div>'+(o.extra||'')+(o.note?'<p class="hint" style="margin-top:8px">'+o.note+'</p>':'')+groups+'</section>';
 }
-var finOpen=null;
+var finOpen=null, ketOpen=null;
+function ketCount(k){ return Object.keys((S.ketP||{})[k]||{}).length; }
+function ketPanels(){
+  return KETANOS.map(function(m,i){
+    var k=m[0], P=KET_PEREK[i], got=(S.ketP||{})[k]||{}, n=ketCount(k);
+    if(P<2 || S.fin.ketanos[k] || (!n && ketOpen!==k)) return '';
+    var last=Object.keys(got).sort(function(a,b){ return got[a]<got[b]?-1:got[a]>got[b]?1:a-b; }).pop();
+    var sq=''; for(var p=1;p<=P;p++) sq+='<button class="kp'+(got[p]?' on':'')+'" data-kp="'+esc(k)+'" data-p="'+p+'" title="Perek '+p+(got[p]?' · finished '+fmtShort(got[p])+' (tap to undo)':' · tap when you finish it')+'">'+p+'</button>';
+    return '<div class="kpanel"><div class="kph"><b>'+esc(k)+'</b> <span class="he">'+esc(m[1])+'</span><em>'+n+' of '+P+' perakim</em></div>'+
+      '<div class="kpg">'+sq+'</div><div class="kpf">'+(n?'Perek '+last+' finished '+fmtShort(got[last])+' · tap a perek when you finish it':'Tap a perek when you finish it, or <button class="lnk" data-kfb="'+esc(k)+'">mark the whole masechta finished</button> · <button class="lnk" data-kclose="1">close</button>')+'</div></div>';
+  }).join('');
+}
 function finishedLists(){
   var f=S.fin, pick=function(list,type){ return list.filter(function(m){ return (f[type]||{})[m[0]]; }).map(function(m){ return m[0]; }); };
   var rmbSef=RAMBAM.filter(function(sf,si){ return rmbSeferDone(si); }).map(function(sf){ return sf[0]; });
@@ -1349,7 +1369,9 @@ function renderGoals(){
       .filter(function(g){ return g.items.length; }),
     note:'Counted by masechta. When this becomes a real limud, it can track by perek and halacha, which is the same in every edition.'});
   var ket=goalCard({kicker:'Long-term goal', title:'Mesechtos Ketanos', he:'מסכתות קטנות', color:'#6b5a3b', unitName:'masechtos', wide:true,
-    groups:[{name:'Masechtos', items:KETANOS.map(function(m){ var f=S.fin.ketanos[m[0]]; return {type:'ketanos',key:m[0],he:m[1],total:1,done:f?1:0,fin:!!f}; })}]});
+    extra:ketPanels(),
+    groups:[{name:'Masechtos', items:KETANOS.map(function(m,i){ var f=S.fin.ketanos[m[0]], n=ketCount(m[0]), P=KET_PEREK[i];
+      return {type:'ketanos',key:m[0],he:m[1],total:1,done:f?1:n/P,fin:!!f, tip:P>1?' · tap to track it perek by perek':null}; })}]});
   var shas=goalCard({kicker:'Maybe someday', title:'All of Shas', he:'ש״ס בבלי', color:'#3b4a6b', unitName:'masechtos', wide:true,
     groups:SEDARIM.map(function(sd,k){ return {name:'Seder '+sd[0], he:sd[1], items:goalItems('gemara',BAVLI,BAVLI_SEDER[k][0],BAVLI_SEDER[k][1],gemTotal)}; }),
     note:'<span class="yer">*</span> Shekalim is Talmud Yerushalmi, included as in the Vilna Shas and the Daf Yomi cycle.'});
@@ -1361,8 +1383,19 @@ function renderGoals(){
   $('gMap').onclick=function(){ setView('rambam'); };
 }
 document.getElementById('viewGoals').addEventListener('click', function(ev){
+  var q=ev.target.closest('button[data-kp],button[data-kfb],button[data-kclose]');
+  if(q){
+    if(q.dataset.kclose){ ketOpen=null; renderGoals(); return; }
+    if(q.dataset.kfb){ S.fin.ketanos[q.dataset.kfb]=todayStr(); ketOpen=null; save(); renderAll(); toast(q.dataset.kfb+' marked as finished'); return; }
+    var mk=q.dataset.kp, pn=+q.dataset.p, P=KET_PEREK[KETANOS.findIndex(function(m){ return m[0]===mk; })], g=S.ketP[mk]=S.ketP[mk]||{};
+    if(g[pn]){ delete g[pn]; if(S.fin.ketanos[mk] && S.fin.ketanos[mk]!=='before') delete S.fin.ketanos[mk]; save(); renderAll(); toast('Perek '+pn+' unmarked'); return; }
+    g[pn]=logDate;
+    if(ketCount(mk)>=P){ S.fin.ketanos[mk]=logDate; ketOpen=null; save(); renderAll(); toast('Mazel tov! Maseches '+mk+' finished'); return; }
+    ketOpen=mk; save(); renderAll(); toast(mk+' perek '+pn+' finished'+(logDate===todayStr()?'':' · '+fmtShort(logDate))); return;
+  }
   var b=ev.target.closest('button.chip'); if(!b) return;
   var t=b.dataset.t, k=b.dataset.k; if(t==='hsro'){ toast('Hilchos Shabbos follows the card on Overview'); return; }
+  if(t==='ketanos' && !S.fin.ketanos[k] && KET_PEREK[KETANOS.findIndex(function(m){ return m[0]===k; })]>1){ ketOpen=k; renderGoals(); var pn2=document.querySelector('#viewGoals .kpanel'); if(pn2) pn2.scrollIntoView({block:'nearest',behavior:'smooth'}); return; }
   if(S.fin[t][k]) delete S.fin[t][k]; else S.fin[t][k]=todayStr();
   save(); renderAll(); toast(S.fin[t][k]?k+' marked as finished':k+' unmarked');
 });
@@ -1954,9 +1987,11 @@ function finishedOn(from, to){ // goals marked finished between two dates (inclu
   var out=[];
   Object.keys(S.fin||{}).forEach(function(t){ var m=S.fin[t]||{};
     Object.keys(m).forEach(function(k){ var d=m[k]; if(d && d!=='before' && d>=from && d<=to) out.push({type:t, key:k, date:d}); }); });
+  Object.keys(S.ketP||{}).forEach(function(k){ var g=S.ketP[k], P=KET_PEREK[KETANOS.findIndex(function(m){ return m[0]===k; })];
+    Object.keys(g).forEach(function(p){ var d=g[p]; if(d>=from && d<=to && !(+p===P && (S.fin.ketanos||{})[k]===d)) out.push({type:'ketp', key:k, perek:+p, date:d}); }); });
   return out.sort(function(a,b){ return a.date<b.date?-1:1; });
 }
-function finLabel(f){ return (f.type==='tanach'?'Sefer ':f.type==='mishna'?'Mishnayos ':f.type==='yerushalmi'?'Yerushalmi ':'Maseches ')+f.key; }
+function finLabel(f){ if(f.type==='ketp') return 'Maseches '+f.key+' · perek '+f.perek; return (f.type==='tanach'?'Sefer ':f.type==='mishna'?'Mishnayos ':f.type==='yerushalmi'?'Yerushalmi ':'Maseches ')+f.key; }
 function unitWord(l){ return l.kind==='gemara'?'daf':l.kind==='mishna'?'mishnayos':l.kind==='ksa'?'halachos':l.kind==='hs'?'shiurim':'perakim'; }
 function fracDaf(n){ var w=Math.floor(n/2), h=n%2; return (w?w:'')+(h?'½':'')||'0'; }
 function cellAmt(l, units, sess){
