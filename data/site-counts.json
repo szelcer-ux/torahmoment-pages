@@ -19,9 +19,17 @@
         "audio": 137
       }
     },
-    "updated": "2026-12-19"
+    "updated": "2026-12-20"
   },
   "recent": [
+    {
+      "type": "video",
+      "program": "Parsha",
+      "title": "The miracle the Torah never mentions",
+      "url": "https://www.youtube.com/watch?v=80EojjcEmyE",
+      "date": "2026-12-18T02:56:00Z",
+      "parsha": "Vayigash"
+    },
     {
       "type": "audio",
       "program": "One-Minute",
@@ -37,25 +45,19 @@
       "date": "2026-12-14T00:00:00.000Z"
     },
     {
+      "type": "video",
+      "program": "Parsha",
+      "title": "Being right isn't enough",
+      "url": "https://www.youtube.com/watch?v=LiRvFQYPgFo",
+      "date": "2026-12-11T03:46:42Z",
+      "parsha": "Mekeitz"
+    },
+    {
       "type": "audio",
       "program": "One-Minute",
       "title": "When the candles go out",
       "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-a35adf1c.mp3",
       "date": "2026-12-11T00:00:00.000Z"
-    },
-    {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "Another person's flame",
-      "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-46d7df10.mp3",
-      "date": "2026-12-10T00:00:00.000Z"
-    },
-    {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "Recognizing our berachos",
-      "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-23630ae3.mp3",
-      "date": "2026-12-09T00:00:00.000Z"
     }
   ],
   "recentByProgram": {
