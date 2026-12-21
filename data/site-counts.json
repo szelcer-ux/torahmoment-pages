@@ -1,6 +1,6 @@
 {
   "allShiurim": {
-    "total": 874,
+    "total": 875,
     "breakdown": {
       "parsha": {
         "audio": 45,
@@ -13,7 +13,7 @@
         "totalAll": 110
       },
       "oneMinute": {
-        "audio": 307
+        "audio": 308
       },
       "mishna": {
         "audio": 137
@@ -22,6 +22,13 @@
     "updated": "2026-12-21"
   },
   "recent": [
+    {
+      "type": "audio",
+      "program": "One-Minute",
+      "title": "Ten candles",
+      "url": "https://2mishnasaday.com/wp-content/uploads/audio-68db8ae2.mp3",
+      "date": "2026-12-21T00:00:00.000Z"
+    },
     {
       "type": "video",
       "program": "Parsha",
@@ -51,17 +58,17 @@
       "url": "https://www.youtube.com/watch?v=LiRvFQYPgFo",
       "date": "2026-12-11T03:46:42Z",
       "parsha": "Mekeitz"
-    },
-    {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "When the candles go out",
-      "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-a35adf1c.mp3",
-      "date": "2026-12-11T00:00:00.000Z"
     }
   ],
   "recentByProgram": {
     "oneMinute": [
+      {
+        "type": "audio",
+        "program": "One-Minute",
+        "title": "Ten candles",
+        "url": "https://2mishnasaday.com/wp-content/uploads/audio-68db8ae2.mp3",
+        "date": "2026-12-21T00:00:00.000Z"
+      },
       {
         "type": "audio",
         "program": "One-Minute",
@@ -124,13 +131,6 @@
         "title": "Lighting up Yerushalayim",
         "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-3ea802bf.mp3",
         "date": "2026-12-04T00:00:00.000Z"
-      },
-      {
-        "type": "audio",
-        "program": "One-Minute",
-        "title": "Courage to be wrong",
-        "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-0eb02019.mp3",
-        "date": "2026-12-03T00:00:00.000Z"
       }
     ],
     "halacha": [
