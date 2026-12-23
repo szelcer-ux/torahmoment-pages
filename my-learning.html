@@ -1630,7 +1630,7 @@ function renderComing(){
 }
 
 /* ───────────── Gemara notes ───────────── */
-var notesFilter={sefer:'', q:'', open:false}, notesOrder='daf', notesNewest=true;
+var notesFilter={sefer:'', q:'', open:false}, notesOrder='written', notesNewest=true;
 function writtenSorted(list){ var l=list.slice().sort(writtenOrder); return notesNewest?l.reverse():l; }
 function isKet(sefer){ return KETANOS.some(function(m){ return m[0]===sefer; }); }
 function amudLabel(sefer,u){ if(isKet(sefer)) return sefer+' '+Math.floor(u/1000)+':'+(u%1000); return sefer+' '+(Math.floor(u/2)+2)+(u%2?'b':'a'); }
