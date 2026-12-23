@@ -8170,5 +8170,15 @@
     "date": "2026-12-17T00:00:00.000Z",
     "page": "/parsha.html",
     "title_lc": "parshas vayigash overview"
+  },
+  {
+    "id": "ov-vayichi",
+    "program": "Parsha Overview",
+    "type": "audio",
+    "title": "Parshas Vayichi overview",
+    "url": "https://torahmoment.com/audio/VayechiOverview.mp3",
+    "date": "2026-12-24T00:00:00.000Z",
+    "page": "/parsha.html",
+    "title_lc": "parshas vayichi overview"
   }
 ]
