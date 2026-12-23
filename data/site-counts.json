@@ -1,6 +1,6 @@
 {
   "allShiurim": {
-    "total": 876,
+    "total": 877,
     "breakdown": {
       "parsha": {
         "audio": 46,
@@ -13,7 +13,7 @@
         "totalAll": 110
       },
       "oneMinute": {
-        "audio": 308
+        "audio": 309
       },
       "mishna": {
         "audio": 137
@@ -22,6 +22,13 @@
     "updated": "2026-12-23"
   },
   "recent": [
+    {
+      "type": "audio",
+      "program": "One-Minute",
+      "title": "Sit up",
+      "url": "https://2mishnasaday.com/wp-content/uploads/audio-b3912b96.mp3",
+      "date": "2026-12-23T00:00:00.000Z"
+    },
     {
       "type": "audio",
       "program": "One-Minute",
@@ -50,18 +57,17 @@
       "title": "Clear the room",
       "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-3d1c368a.mp3",
       "date": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "type": "video",
-      "program": "Parsha",
-      "title": "Being right isn't enough",
-      "url": "https://www.youtube.com/watch?v=LiRvFQYPgFo",
-      "date": "2026-12-11T03:46:42Z",
-      "parsha": "Mekeitz"
     }
   ],
   "recentByProgram": {
     "oneMinute": [
+      {
+        "type": "audio",
+        "program": "One-Minute",
+        "title": "Sit up",
+        "url": "https://2mishnasaday.com/wp-content/uploads/audio-b3912b96.mp3",
+        "date": "2026-12-23T00:00:00.000Z"
+      },
       {
         "type": "audio",
         "program": "One-Minute",
@@ -124,13 +130,6 @@
         "title": "Make chanukah a habit",
         "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-dde933e3.mp3",
         "date": "2026-12-06T00:00:00.000Z"
-      },
-      {
-        "type": "audio",
-        "program": "One-Minute",
-        "title": "Lighting up Yerushalayim",
-        "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-3ea802bf.mp3",
-        "date": "2026-12-04T00:00:00.000Z"
       }
     ],
     "halacha": [
