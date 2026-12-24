@@ -1,6 +1,6 @@
 {
   "allShiurim": {
-    "total": 877,
+    "total": 878,
     "breakdown": {
       "parsha": {
         "audio": 46,
@@ -13,7 +13,7 @@
         "totalAll": 110
       },
       "oneMinute": {
-        "audio": 309
+        "audio": 310
       },
       "mishna": {
         "audio": 137
@@ -22,6 +22,13 @@
     "updated": "2026-12-24"
   },
   "recent": [
+    {
+      "type": "audio",
+      "program": "One-Minute",
+      "title": "Chazak at the coffin",
+      "url": "https://2mishnasaday.com/wp-content/uploads/audio-3f1f0c3b.mp3",
+      "date": "2026-12-24T00:00:00.000Z"
+    },
     {
       "type": "audio",
       "program": "One-Minute",
@@ -50,17 +57,17 @@
       "title": "Dont judge the chapter",
       "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-0535c2b7.mp3",
       "date": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "Clear the room",
-      "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-3d1c368a.mp3",
-      "date": "2026-12-14T00:00:00.000Z"
     }
   ],
   "recentByProgram": {
     "oneMinute": [
+      {
+        "type": "audio",
+        "program": "One-Minute",
+        "title": "Chazak at the coffin",
+        "url": "https://2mishnasaday.com/wp-content/uploads/audio-3f1f0c3b.mp3",
+        "date": "2026-12-24T00:00:00.000Z"
+      },
       {
         "type": "audio",
         "program": "One-Minute",
@@ -123,13 +130,6 @@
         "title": "Mitzvos they couldn't take away",
         "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-e2ad179a.mp3",
         "date": "2026-12-07T00:00:00.000Z"
-      },
-      {
-        "type": "audio",
-        "program": "One-Minute",
-        "title": "Make chanukah a habit",
-        "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-dde933e3.mp3",
-        "date": "2026-12-06T00:00:00.000Z"
       }
     ],
     "halacha": [
