@@ -1,10 +1,10 @@
 {
   "allShiurim": {
-    "total": 878,
+    "total": 879,
     "breakdown": {
       "parsha": {
         "audio": 46,
-        "video": 255
+        "video": 256
       },
       "tefila": {
         "video": 20
@@ -19,9 +19,17 @@
         "audio": 137
       }
     },
-    "updated": "2026-12-24"
+    "updated": "2026-12-25"
   },
   "recent": [
+    {
+      "type": "video",
+      "program": "Parsha",
+      "title": "Your story isn't finished",
+      "url": "https://www.youtube.com/watch?v=IhS42hT_mL0",
+      "date": "2026-12-25T03:06:54Z",
+      "parsha": "Vayichi"
+    },
     {
       "type": "audio",
       "program": "One-Minute",
@@ -50,13 +58,6 @@
       "url": "https://www.youtube.com/watch?v=80EojjcEmyE",
       "date": "2026-12-18T02:56:00Z",
       "parsha": "Vayigash"
-    },
-    {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "Dont judge the chapter",
-      "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-0535c2b7.mp3",
-      "date": "2026-12-15T00:00:00.000Z"
     }
   ],
   "recentByProgram": {
@@ -228,6 +229,14 @@
       {
         "type": "video",
         "program": "Parsha",
+        "title": "Your story isn't finished",
+        "url": "https://www.youtube.com/watch?v=IhS42hT_mL0",
+        "date": "2026-12-25T03:06:54Z",
+        "parsha": "Vayichi"
+      },
+      {
+        "type": "video",
+        "program": "Parsha",
         "title": "The miracle the Torah never mentions",
         "url": "https://www.youtube.com/watch?v=80EojjcEmyE",
         "date": "2026-12-18T02:56:00Z",
@@ -296,14 +305,6 @@
         "url": "https://www.youtube.com/watch?v=XzMZC-rWQiI",
         "date": "2026-10-23T02:30:00Z",
         "parsha": "Lech Licha"
-      },
-      {
-        "type": "video",
-        "program": "Parsha",
-        "title": "The problem wasn't the wine",
-        "url": "https://www.youtube.com/watch?v=N2CZKVfrdb8",
-        "date": "2026-10-16T00:21:08Z",
-        "parsha": "Noach"
       }
     ]
   }
