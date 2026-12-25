@@ -1,15 +1,15 @@
 {
-  "rangeLabel": "December 12–18, 2026",
-  "generatedAt": "2026-12-18T15:09:04.940Z",
-  "totalItems": 4,
+  "rangeLabel": "December 19–25, 2026",
+  "generatedAt": "2026-12-25T14:46:23.585Z",
+  "totalItems": 5,
   "featured": {
-    "id": "par-80EojjcEmyE",
-    "title": "The miracle the Torah never mentions",
+    "id": "par-IhS42hT_mL0",
+    "title": "Your story isn't finished",
     "program": "Parsha",
     "type": "video",
-    "date": "2026-12-18T02:56:00Z",
+    "date": "2026-12-25T03:06:54Z",
     "page": "/parsha.html",
-    "url": "https://www.youtube.com/watch?v=80EojjcEmyE"
+    "url": "https://www.youtube.com/watch?v=IhS42hT_mL0"
   },
   "groups": [
     {
@@ -17,22 +17,22 @@
       "label": "Parsha",
       "items": [
         {
-          "id": "par-80EojjcEmyE",
-          "title": "The miracle the Torah never mentions",
+          "id": "par-IhS42hT_mL0",
+          "title": "Your story isn't finished",
           "program": "Parsha",
           "type": "video",
-          "date": "2026-12-18T02:56:00Z",
+          "date": "2026-12-25T03:06:54Z",
           "page": "/parsha.html",
-          "url": "https://www.youtube.com/watch?v=80EojjcEmyE"
+          "url": "https://www.youtube.com/watch?v=IhS42hT_mL0"
         },
         {
-          "id": "ov-vayigash",
-          "title": "Parshas Vayigash overview",
+          "id": "ov-vayichi",
+          "title": "Parshas Vayichi overview",
           "program": "Parsha Overview",
           "type": "audio",
-          "date": "2026-12-17T00:00:00.000Z",
+          "date": "2026-12-24T00:00:00.000Z",
           "page": "/parsha.html",
-          "url": "https://torahmoment.com/audio/VayigashOverview.mp3"
+          "url": "https://torahmoment.com/audio/VayechiOverview.mp3"
         }
       ]
     },
@@ -42,21 +42,30 @@
       "items": [
         {
           "id": "one-0",
-          "title": "Dont judge the chapter",
+          "title": "Chazak at the coffin",
           "program": "One-Minute",
           "type": "audio",
-          "date": "2026-12-15T00:00:00.000Z",
+          "date": "2026-12-24T00:00:00.000Z",
           "page": "/one-minute-audio.html",
-          "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-0535c2b7.mp3"
+          "url": "https://2mishnasaday.com/wp-content/uploads/audio-3f1f0c3b.mp3"
         },
         {
           "id": "one-1",
-          "title": "Clear the room",
+          "title": "Sit up",
           "program": "One-Minute",
           "type": "audio",
-          "date": "2026-12-14T00:00:00.000Z",
+          "date": "2026-12-23T00:00:00.000Z",
           "page": "/one-minute-audio.html",
-          "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-3d1c368a.mp3"
+          "url": "https://2mishnasaday.com/wp-content/uploads/audio-b3912b96.mp3"
+        },
+        {
+          "id": "one-2",
+          "title": "Ten candles",
+          "program": "One-Minute",
+          "type": "audio",
+          "date": "2026-12-21T00:00:00.000Z",
+          "page": "/one-minute-audio.html",
+          "url": "https://2mishnasaday.com/wp-content/uploads/audio-68db8ae2.mp3"
         }
       ]
     }
