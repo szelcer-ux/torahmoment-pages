@@ -1,6 +1,6 @@
 {
   "allShiurim": {
-    "total": 879,
+    "total": 880,
     "breakdown": {
       "parsha": {
         "audio": 46,
@@ -13,7 +13,7 @@
         "totalAll": 110
       },
       "oneMinute": {
-        "audio": 310
+        "audio": 311
       },
       "mishna": {
         "audio": 137
@@ -22,6 +22,13 @@
     "updated": "2026-12-28"
   },
   "recent": [
+    {
+      "type": "audio",
+      "program": "One-Minute",
+      "title": "You should notice",
+      "url": "https://2mishnasaday.com/wp-content/uploads/audio-2c514765.mp3",
+      "date": "2026-12-28T00:00:00.000Z"
+    },
     {
       "type": "video",
       "program": "Parsha",
@@ -50,18 +57,17 @@
       "title": "Ten candles",
       "url": "https://2mishnasaday.com/wp-content/uploads/audio-68db8ae2.mp3",
       "date": "2026-12-21T00:00:00.000Z"
-    },
-    {
-      "type": "video",
-      "program": "Parsha",
-      "title": "The miracle the Torah never mentions",
-      "url": "https://www.youtube.com/watch?v=80EojjcEmyE",
-      "date": "2026-12-18T02:56:00Z",
-      "parsha": "Vayigash"
     }
   ],
   "recentByProgram": {
     "oneMinute": [
+      {
+        "type": "audio",
+        "program": "One-Minute",
+        "title": "You should notice",
+        "url": "https://2mishnasaday.com/wp-content/uploads/audio-2c514765.mp3",
+        "date": "2026-12-28T00:00:00.000Z"
+      },
       {
         "type": "audio",
         "program": "One-Minute",
@@ -124,13 +130,6 @@
         "title": "Our effort, his miracle",
         "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-2c171c31.mp3",
         "date": "2026-12-08T00:00:00.000Z"
-      },
-      {
-        "type": "audio",
-        "program": "One-Minute",
-        "title": "Mitzvos they couldn't take away",
-        "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-e2ad179a.mp3",
-        "date": "2026-12-07T00:00:00.000Z"
       }
     ],
     "halacha": [
