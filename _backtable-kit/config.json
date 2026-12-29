@@ -6,5 +6,8 @@
   "whatsapp_group_url": "",
   "media_folder": "BackTable",
   "output_dir": "../backtable",
-  "rclone_remote": "b2:backtable-audio"
+  "rclone_remote": "b2:backtable-audio",
+  "wrapped": [
+    "2026"
+  ]
 }

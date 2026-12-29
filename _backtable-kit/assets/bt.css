@@ -148,3 +148,6 @@ div.bt-pdf.bt-pending{color:var(--bt-muted);height:220px}
 .bt-yt-link a{color:var(--bt-muted)}
 .bt-note{margin:0;padding:14px 16px;border-radius:10px;background:var(--bt-amber-bg);color:#5c3a05;font-size:15px}
 .bt-soon{padding:2px 8px;border-radius:999px;background:var(--bt-amber-bg);color:#7a4b05;font-weight:600;font-size:12px}
+.bt-btn-wrapped{margin-top:8px;display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:8px;border:1px solid #8fa6c2;color:#fff;font-weight:600;text-decoration:none}
+.bt-btn-wrapped:hover{color:#fff;background:rgba(255,255,255,.08)}
+.bt-hero .bt-row-tight{align-items:center}

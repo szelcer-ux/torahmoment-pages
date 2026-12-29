@@ -15,6 +15,7 @@ Only needs Python 3.8+ (no extra packages).
 import argparse, collections, hashlib, html, json, os, re, shutil, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
 E = lambda s: html.escape(str(s or ""), quote=True)
 
 
@@ -214,12 +215,21 @@ def build_archive(cfg, S, extras=()):
         extras_html = (f'<section class="bt-extras" aria-labelledby="bt-ex-h"><h2 id="bt-ex-h">Also in the archive</h2>'
                        f'<p class="bt-muted">Recordings outside the numbered series, kept for the record.</p><ul>{li}</ul></section>')
 
+    import datetime
+    today = datetime.date.today().isoformat()
+    wrapped_btn = "".join(
+        f'<a class="bt-btn-wrapped" href="wrapped-{E(y)}/{"index.html" if cfg["_local"] else ""}">{E(y)} Wrapped</a>'
+        for y in cfg.get("wrapped", []) if today <= f"{int(y) + 1}-01-31")
+
     body = f"""{header(cfg, 0)}
 <section class="bt-hero"><div class="bt-wrap">
 <p class="bt-kicker">A Zoom chaburah · <span lang="he" dir="rtl">ליל ששי לחיים בזום</span></p>
 <h1>Back Table Torah</h1>
 <p class="bt-lede">{len([s for s in S if s['num']])} shiurim since {nice_date(S[-1]['date']).split(' ')[-1]} on history, halacha, hashkafa and the parsha. Each one has the recording and, where there is one, the source sheet.</p>
+<div class="bt-row-tight">
 <a class="bt-btn-gold" href="{link(newest)}">{ICON['play'].replace('28', '16')} Latest: Shiur {newest['num']}</a>
+{wrapped_btn}
+</div>
 </div></section>
 <main class="bt-wrap bt-main">
 <div class="bt-controls">
@@ -428,6 +438,27 @@ def main():
         pages[os.path.join(s["slug"], "index.html")] = build_shiur(cfg, s, older, newer)
     for s in extras:
         pages[os.path.join(s["slug"], "index.html")] = build_shiur(cfg, s, None, None)
+
+    if cfg.get("wrapped"):
+        import make_wrapped
+        sha, djb = pw_hashes(cfg["password"])
+        g = E(cfg.get("ga_id", ""))
+        gate = (f'<script>window.BT_GATE={{sha:"{sha}",djb:"{djb}"}};</script>\n'
+                '<script src="../assets/bt.js" defer></script>\n'
+                '<style>.bt-locked .bt-page{display:none}.bt-gate{min-height:100vh;display:flex;align-items:center;'
+                'justify-content:center;padding:24px;background:#1f3a5f;font-family:Inter,system-ui,sans-serif}'
+                '.bt-gate form{background:#fff;border-radius:14px;padding:32px 28px;width:100%;max-width:400px;'
+                'display:flex;flex-direction:column;gap:14px}.bt-gate h1{margin:0;font-family:"Source Serif 4",Georgia,serif;'
+                'font-size:30px;color:#1c2430}.bt-gate p{margin:0;color:#4a5566}.bt-gate label{font-size:13px;font-weight:600;'
+                'color:#4a5566}.bt-gate input{min-height:46px;padding:0 14px;border:1px solid #c3ccd8;border-radius:8px;'
+                'font-size:16px}.bt-gate .bt-err{color:#a1261b}.bt-gate .bt-btn{min-height:46px;border-radius:8px;border:0;'
+                'background:#1f3a5f;color:#fff;font-weight:600;font-size:16px;cursor:pointer}</style>')
+        if g:
+            gate += (f'\n<script async src="https://www.googletagmanager.com/gtag/js?id={g}"></script>'
+                     f"<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}"
+                     f"gtag('js',new Date());gtag('config','{g}');</script>")
+        for y in cfg["wrapped"]:
+            pages[os.path.join(f"wrapped-{y}", "index.html")] = make_wrapped.build(S, str(y), gate)
 
     bad = [p for p, h in pages.items() if "thebacktable.org" in h]
     if bad:

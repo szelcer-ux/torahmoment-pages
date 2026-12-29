@@ -1,0 +1,215 @@
+<!doctype html>
+    <html lang="en" class="bt-locked">
+    <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Back Table Torah · 2026 Wrapped</title>
+    <meta property="og:title" content="Back Table Torah · 2026 Wrapped">
+    <meta property="og:description" content="23 shiurim, 21½ hours, every month of the year.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600;700&family=Frank+Ruhl+Libre:wght@500&display=swap">
+    <style>
+    /* Story cards in the Back Table palette; meaning never rides on color alone (labels and numbers on every mark) */
+    :root{--navy:#1f3a5f;--navy-d:#132740;--gold:#f2b84b;--gold-d:#d89a26;--ink:#141a22;--paper:#f4f6f9;--white:#fff;
+    --muted-l:#c9d6e6;--muted-d:#3d4a5c;--serif:'Source Serif 4',Georgia,serif;--sans:Inter,system-ui,-apple-system,'Segoe UI',sans-serif;--he:'Frank Ruhl Libre','Times New Roman',serif}
+    *{box-sizing:border-box}
+    html,body,.bt-page{margin:0;height:100%;background:var(--ink);font-family:var(--sans);-webkit-tap-highlight-color:transparent}
+    a{color:inherit}
+    .stage{position:relative;height:100%;max-width:520px;margin:0 auto;overflow:hidden;user-select:none}
+    @media (min-width:700px){.stage{height:min(100%,920px);top:50%;transform:translateY(-50%);border-radius:18px;box-shadow:0 20px 60px rgba(0,0,0,.45)}}
+    .progress{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;gap:4px;padding:calc(12px + env(safe-area-inset-top,0px)) 14px 0}
+    .progress span{flex:1;height:3px;border-radius:2px;background:rgba(255,255,255,.35);overflow:hidden}
+    .progress i{display:block;height:100%;width:0;background:#fff;transition:width .3s}
+    .progress span.done i{width:100%}
+    .card{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;
+    padding:64px max(26px,env(safe-area-inset-left,0px)) calc(70px + env(safe-area-inset-bottom,0px)) max(26px,env(safe-area-inset-right,0px));animation:in .45s ease}
+    @keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+    .inner{display:flex;flex-direction:column;gap:14px}
+    .t-navy{background:var(--navy);color:var(--white)} .t-ink{background:var(--ink);color:var(--white)}
+    .t-gold{background:var(--gold);color:var(--ink)} .t-paper{background:var(--paper);color:var(--ink)}
+    .t-gold .progress-fix,.t-paper .progress-fix{}
+    .kicker{margin:0;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+    h1,h2{margin:0;font-family:var(--serif);font-weight:700;line-height:1.05;text-wrap:balance}
+    .giant{font-size:clamp(52px,15vw,84px)}
+    h2{font-size:clamp(32px,8.5vw,42px)}
+    .mega{margin:0;font-family:var(--serif);font-weight:700;font-size:clamp(110px,34vw,170px);line-height:.9;font-variant-numeric:tabular-nums}
+    .big{margin:0;font-family:var(--serif);font-weight:600;font-size:clamp(30px,8vw,40px);line-height:1}
+    .gold{color:var(--gold)} .t-gold .gold{color:var(--navy)}
+    .lede{margin:0;font-size:17px;line-height:1.5;max-width:34ch;opacity:.92}
+    .hint{margin:18px 0 0;font-size:14px;opacity:.75}
+    .callout{border-radius:14px;padding:16px 18px;background:rgba(255,255,255,.08);display:flex;flex-direction:column;gap:4px}
+    .t-gold .callout,.t-paper .callout{background:rgba(20,26,34,.07)}
+    .callout p{margin:0;font-size:15px;opacity:.9}
+    .small-caps{font-size:12px!important;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .title-link{font-family:var(--serif);font-weight:700;font-size:22px;line-height:1.2;text-decoration:none;unicode-bidi:plaintext}
+    .title-link:hover{text-decoration:underline}
+    .years{list-style:none;margin:8px 0 4px;padding:0;display:flex;align-items:flex-end;gap:8px;height:220px}
+    .years li{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px}
+    .years .bar{width:100%;border-radius:6px 6px 2px 2px;background:#5b6f8a;min-height:4px}
+    .years .is-now .bar{background:var(--gold)}
+    .bar-n{font-weight:700;font-size:15px;font-variant-numeric:tabular-nums}
+    .bar-y{font-size:12px;opacity:.75;font-variant-numeric:tabular-nums}
+    .years .is-now .bar-y,.years .is-now .bar-n{opacity:1;color:var(--gold);font-weight:700}
+    .months{list-style:none;margin:6px 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+    .months li{border-radius:12px;padding:10px 8px;background:#e3e8ef;display:flex;flex-direction:column;align-items:center;gap:2px}
+    .months li.has{background:var(--navy);color:#fff}
+    .months li.top{background:var(--gold);color:var(--ink);outline:2px solid var(--ink);outline-offset:-2px}
+    .months .m{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+    .months .c{font-family:var(--serif);font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}
+    .hbars{list-style:none;margin:6px 0;padding:0;display:flex;flex-direction:column;gap:10px}
+    .hbars li{display:grid;grid-template-columns:minmax(0,10.5em) 1fr 2ch;gap:10px;align-items:center;font-size:15px}
+    .who{font-weight:600;text-align:left;line-height:1.25}
+    .who bdi{font-family:var(--he),var(--sans)}
+    .t-ink .who[dir=auto],.hbars .who{font-family:var(--sans)}
+    .track{height:14px;border-radius:7px;background:rgba(127,127,127,.25);overflow:hidden}
+    .track span{display:block;height:100%;border-radius:7px;background:currentColor;opacity:.9}
+    .t-ink .track span{background:var(--gold);opacity:1}
+    .cnt{font-weight:700;text-align:end;font-variant-numeric:tabular-nums}
+    .stack{list-style:none;margin:4px 0;padding:0;display:flex;flex-direction:column;gap:12px}
+    .stack li{border-radius:14px;padding:14px 16px;background:#fff;border:1px solid #dde3ea}
+    .stack p{margin:4px 0 0;font-size:14px;color:var(--muted-d)}
+    .facts{list-style:none;margin:4px 0;padding:0;display:flex;flex-direction:column;gap:10px;font-size:18px}
+    .facts span{display:inline-block;min-width:2.6ch;font-family:var(--serif);font-weight:700;font-size:34px;margin-inline-end:8px;font-variant-numeric:tabular-nums}
+    .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+    .btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;font:inherit;font-weight:600;font-size:16px;text-decoration:none;cursor:pointer}
+    .gold-btn{background:var(--gold);color:var(--ink);border:none}
+    .ghost-btn{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+    [dir=auto]{unicode-bidi:plaintext}
+    .stage{cursor:pointer}
+    .pager{position:absolute;z-index:3;bottom:calc(10px + env(safe-area-inset-bottom,0px));left:0;right:0;display:flex;align-items:center;justify-content:center;gap:18px;color:rgba(255,255,255,.75)}
+    .pg{width:44px;height:44px;border-radius:50%;border:1px solid currentColor;background:transparent;color:inherit;font-size:24px;line-height:1;cursor:pointer}
+    .pg:focus-visible,.btn:focus-visible,.title-link:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    .counter{margin:0;min-width:5ch;text-align:center;font-size:13px;letter-spacing:.08em;font-variant-numeric:tabular-nums}
+    .stage.light .pager{color:rgba(20,26,34,.7)}
+    .stage.light .progress span{background:rgba(20,26,34,.2)} .stage.light .progress i{background:var(--ink)}
+    [hidden]{display:none!important}
+    @media (prefers-reduced-motion:reduce){.card{animation:none}.progress i{transition:none}}
+    </style>
+    <script>window.BT_GATE={sha:"df2d8c983729e7de9da8922f95d5b51183c9e113240f19fe969e3189862dd553",djb:"b0dded90"};</script>
+<script src="../assets/bt.js" defer></script>
+<style>.bt-locked .bt-page{display:none}.bt-gate{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:#1f3a5f;font-family:Inter,system-ui,sans-serif}.bt-gate form{background:#fff;border-radius:14px;padding:32px 28px;width:100%;max-width:400px;display:flex;flex-direction:column;gap:14px}.bt-gate h1{margin:0;font-family:"Source Serif 4",Georgia,serif;font-size:30px;color:#1c2430}.bt-gate p{margin:0;color:#4a5566}.bt-gate label{font-size:13px;font-weight:600;color:#4a5566}.bt-gate input{min-height:46px;padding:0 14px;border:1px solid #c3ccd8;border-radius:8px;font-size:16px}.bt-gate .bt-err{color:#a1261b}.bt-gate .bt-btn{min-height:46px;border-radius:8px;border:0;background:#1f3a5f;color:#fff;font-weight:600;font-size:16px;cursor:pointer}</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEKR855EWG"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XEKR855EWG');</script>
+    </head>
+    <body>
+    <div class="bt-page">
+    <main class="stage" id="stage">
+    <div class="progress" aria-hidden="true"><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span></div>
+    <section class="card t-navy" aria-roledescription="slide" aria-label="1 of 12"><div class="inner">
+    <p class="kicker">Back Table Torah</p>
+    <h1 class="giant">2026<br><span class="gold">Wrapped</span></h1>
+    <p class="lede">A year at the back table, in numbers.</p>
+    <p class="hint">Tap, swipe or press → to start</p></div></section>
+<section class="card t-gold" aria-roledescription="slide" aria-label="2 of 12" hidden><div class="inner">
+    <p class="kicker">This year we met</p>
+    <p class="mega">23</p>
+    <p class="big">times.</p>
+    <p class="lede">From Shiur 103 on January 8 to Shiur 125 on December 24.</p></div></section>
+<section class="card t-ink" aria-roledescription="slide" aria-label="3 of 12" hidden><div class="inner">
+    <p class="kicker">The comeback</p>
+    <h2>The Back Table is back.</h2>
+    <ol class="years" aria-label="Shiurim per year"><li class=""><span class="bar-n">30</span><span class="bar" style="height:100%"></span><span class="bar-y">2020</span></li><li class=""><span class="bar-n">27</span><span class="bar" style="height:90%"></span><span class="bar-y">2021</span></li><li class=""><span class="bar-n">24</span><span class="bar" style="height:80%"></span><span class="bar-y">2022</span></li><li class=""><span class="bar-n">13</span><span class="bar" style="height:43%"></span><span class="bar-y">2023</span></li><li class=""><span class="bar-n">3</span><span class="bar" style="height:10%"></span><span class="bar-y">2024</span></li><li class=""><span class="bar-n">5</span><span class="bar" style="height:17%"></span><span class="bar-y">2025</span></li><li class="is-now"><span class="bar-n">23</span><span class="bar" style="height:77%"></span><span class="bar-y">2026</span></li></ol>
+    <p class="lede">Up from 5 shiurim in 2025 to 23 in 2026. Our busiest year since 2022.</p></div></section>
+<section class="card t-navy" aria-roledescription="slide" aria-label="4 of 12" hidden><div class="inner">
+    <p class="kicker">Together we learned for</p>
+    <p class="mega gold">21½</p>
+    <p class="big">hours.</p>
+    <div class="callout">
+    <p class="small-caps">Longest shiur of the year</p>
+    <a class="title-link" href="../shiur-114/">Five Women, One Prayer</a>
+    <p>Shloimy Zelcer · May 28 · 1 hr 16 min</p>
+    </div></div></section>
+<section class="card t-paper" aria-roledescription="slide" aria-label="5 of 12" hidden><div class="inner">
+    <p class="kicker">Not one month missed</p>
+    <h2>Every single month.</h2>
+    <ol class="months" aria-label="Shiurim per month"><li class="has top"><span class="m">Jan</span><span class="c">4</span></li><li class="has"><span class="m">Feb</span><span class="c">2</span></li><li class="has"><span class="m">Mar</span><span class="c">2</span></li><li class="has"><span class="m">Apr</span><span class="c">2</span></li><li class="has"><span class="m">May</span><span class="c">2</span></li><li class="has"><span class="m">Jun</span><span class="c">1</span></li><li class="has"><span class="m">Jul</span><span class="c">1</span></li><li class="has"><span class="m">Aug</span><span class="c">2</span></li><li class="has"><span class="m">Sep</span><span class="c">2</span></li><li class="has"><span class="m">Oct</span><span class="c">2</span></li><li class="has"><span class="m">Nov</span><span class="c">1</span></li><li class="has"><span class="m">Dec</span><span class="c">2</span></li></ol>
+    <p class="lede">January led the way with 4.</p></div></section>
+<section class="card t-gold" aria-roledescription="slide" aria-label="6 of 12" hidden><div class="inner">
+    <p class="kicker">At the head of the table</p>
+    <h2>A tie at the top.</h2>
+    <ul class="hbars"><li><span class="who">Shimi Berger</span><span class="track"><span style="width:100%"></span></span><span class="cnt">8</span></li><li><span class="who">Shloimy Zelcer</span><span class="track"><span style="width:100%"></span></span><span class="cnt">8</span></li><li><span class="who">Doc Sok</span><span class="track"><span style="width:50%"></span></span><span class="cnt">4</span></li><li><span class="who">Yehudah Zelmanovitz</span><span class="track"><span style="width:25%"></span></span><span class="cnt">2</span></li><li><span class="who">Shmuli Goldburd</span><span class="track"><span style="width:12%"></span></span><span class="cnt">1</span></li></ul>
+    <p class="lede">5 maggidei shiur this year · Shimi Berger and Shloimy Zelcer gave 8 each.</p></div></section>
+<section class="card t-ink" aria-roledescription="slide" aria-label="7 of 12" hidden><div class="inner">
+    <p class="kicker">What we learned</p>
+    <h2>History and halacha, neck and neck.</h2>
+    <ul class="hbars"><li><span class="who"><bdi>History</bdi></span><span class="track"><span style="width:100%"></span></span><span class="cnt">8</span></li><li><span class="who"><bdi>הלכה</bdi></span><span class="track"><span style="width:100%"></span></span><span class="cnt">8</span></li><li><span class="who"><bdi>השקפה</bdi></span><span class="track"><span style="width:62%"></span></span><span class="cnt">5</span></li><li><span class="who"><bdi>מועדים</bdi></span><span class="track"><span style="width:50%"></span></span><span class="cnt">4</span></li><li><span class="who"><bdi>פרשת השבוע</bdi></span><span class="track"><span style="width:38%"></span></span><span class="cnt">3</span></li><li><span class="who"><bdi>מנהג</bdi></span><span class="track"><span style="width:25%"></span></span><span class="cnt">2</span></li><li><span class="who"><bdi>פשוטו של מקרא</bdi></span><span class="track"><span style="width:12%"></span></span><span class="cnt">1</span></li><li><span class="who"><bdi>Philosophy</bdi></span><span class="track"><span style="width:12%"></span></span><span class="cnt">1</span></li></ul></div></section>
+<section class="card t-paper" aria-roledescription="slide" aria-label="8 of 12" hidden><div class="inner">
+    <p class="kicker">To be continued…</p>
+    <h2>Two-parters.</h2>
+    <ul class="stack"><li><a class="title-link" href="../shiur-107/" dir="auto">Shabbos observance in America</a><p>Doc Sok · January 8 and February 5</p></li><li><a class="title-link" href="../shiur-124/" dir="auto">The Life and Legacy of the Maharshag</a><p>Shimi Berger · November 5 and December 3</p></li></ul>
+    <p class="lede">Some topics needed a second Thursday.</p></div></section>
+<section class="card t-navy" aria-roledescription="slide" aria-label="9 of 12" hidden><div class="inner">
+    <p class="kicker">Bookends</p>
+    <div class="callout">
+    <p class="small-caps">First of the year · January 8</p>
+    <a class="title-link" href="../shiur-103/" dir="auto">Shabbos observance in America (1650 - 1920)</a>
+    <p>Shiur 103 · Doc Sok</p>
+    </div>
+    <div class="callout">
+    <p class="small-caps">Last of the year · December 24</p>
+    <a class="title-link" href="../shiur-125/" dir="auto">Cannibalism - is a human being kosher?</a>
+    <p>Shiur 125 · Shmuli Goldburd</p>
+    </div>
+    <p class="lede">The year went out with a question nobody saw coming.</p></div></section>
+<section class="card t-gold" aria-roledescription="slide" aria-label="10 of 12" hidden><div class="inner">
+        <p class="kicker">October</p>
+        <h2>The archive got a new home.</h2>
+        <ul class="facts">
+        <li><span>6</span> years of shiurim moved over, searchable by topic and speaker</li>
+        <li><span>124</span> videos</li>
+        <li><span>92</span> source sheets</li>
+        </ul>
+        <p class="lede">All of it at torahmoment.com/backtable.</p></div></section>
+<section class="card t-ink" aria-roledescription="slide" aria-label="11 of 12" hidden><div class="inner">
+    <p class="kicker">Since March 19, 2020</p>
+    <p class="mega gold">125</p>
+    <p class="big">shiurim.</p>
+    <p class="lede">6 years and about 126 hours of Torah, starting with Shiur 1: Parshas Vayakhel.</p></div></section>
+<section class="card t-navy" aria-roledescription="slide" aria-label="12 of 12" hidden><div class="inner">
+    <p class="kicker">2026 · Back Table Torah</p>
+    <h1 class="giant">See you<br><span class="gold">Thursday night.</span></h1>
+    <div class="actions">
+    <a class="btn gold-btn" href="../">Open the archive</a>
+    <button type="button" class="btn ghost-btn" id="restart">Watch again</button>
+    </div></div></section>
+    <div class="pager"><button type="button" class="pg back" aria-label="Previous">‹</button><p class="counter" id="counter" aria-live="polite"></p><button type="button" class="pg fwd" aria-label="Next">›</button></div>
+    </main>
+    <script>
+    (function () {
+      var cards = [].slice.call(document.querySelectorAll('.card'));
+      var segs = [].slice.call(document.querySelectorAll('.progress span'));
+      var stage = document.getElementById('stage'), counter = document.getElementById('counter');
+      var i = 0;
+      function show(n) {
+        i = Math.max(0, Math.min(cards.length - 1, n));
+        cards.forEach(function (c, k) { c.hidden = k !== i; });
+        segs.forEach(function (s, k) { s.classList.toggle('done', k <= i); });
+        var light = cards[i].classList.contains('t-gold') || cards[i].classList.contains('t-paper');
+        stage.classList.toggle('light', light);
+        counter.textContent = (i + 1) + ' / ' + cards.length;
+      }
+      document.querySelector('.pg.fwd').addEventListener('click', function (e) { e.stopPropagation(); show(i + 1); });
+      document.querySelector('.pg.back').addEventListener('click', function (e) { e.stopPropagation(); show(i - 1); });
+      stage.addEventListener('click', function (e) {
+        if (e.target.closest('a, button')) return;
+        var r = stage.getBoundingClientRect();
+        show(i + (e.clientX - r.left < r.width * 0.3 ? -1 : 1));
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown') { e.preventDefault(); show(i + 1); }
+        if (e.key === 'ArrowLeft' || e.key === 'PageUp') { e.preventDefault(); show(i - 1); }
+      });
+      var x0 = null;
+      stage.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
+      stage.addEventListener('touchend', function (e) {
+        if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
+        if (Math.abs(dx) > 50) show(i + (dx < 0 ? 1 : -1));
+      });
+      var r = document.getElementById('restart'); if (r) r.addEventListener('click', function () { show(0); });
+      show(0);
+    })();
+    </script>
+    </div>
+    </body>
+    </html>
+    

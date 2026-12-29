@@ -206,6 +206,12 @@ def main():
         print(f"  {mp3}  ({os.path.getsize(mp3) / 1e6:.1f} MB)")
         entry["audio"] = [key + ".mp3"]
         entry["runtime"] = duration_text(audio_src)
+        try:
+            secs = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", mp3],
+                                  capture_output=True, text=True, check=True).stdout.strip()
+            entry["minutes"] = round(float(secs) / 60)
+        except Exception:
+            pass
         if video:
             yt_file = os.path.join(media, "youtube", safe_name(f"Shiur {num:03d} - {title}") + ".mp4")
             print("Copying the video for YouTube...")
