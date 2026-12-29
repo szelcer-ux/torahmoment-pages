@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en"><head>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XEKR855EWG"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XEKR855EWG');</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TorahMoment Wrapped — Shloimy Zelcer</title>
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0d9488">
+<link rel="canonical" href="https://torahmoment.com/wrapped.html">
+<meta name="description" content="A year of shiurim by Shloimy Zelcer, by the numbers.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TorahMoment">
+<meta property="og:title" content="TorahMoment Wrapped — a year of Torah by the numbers">
+<meta property="og:description" content="A year of shiurim by Shloimy Zelcer, by the numbers.">
+<meta property="og:url" content="https://torahmoment.com/wrapped.html">
+<style>
+:root{--bg:#f7f7f8;--ink:#111827;--muted:#5b6472;--border:#e7e7ee;--accent:#0d9488;--deep:#134e4a;--teal:#0f766e;--amber:#f59e0b;--amberbg:#fff4d6}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink);min-height:100vh}
+.tm-topbar{width:100%;background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:1000;box-shadow:0 1px 4px rgba(0,0,0,0.05)}
+.tm-topbar-inner{max-width:900px;margin:0 auto;padding:0 20px;display:flex;align-items:center;flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;height:46px;position:relative}
+.tm-topbar-inner::-webkit-scrollbar{display:none}
+.tm-topbar-inner::after{content:"";position:sticky;right:0;top:0;width:26px;height:100%;pointer-events:none;background:linear-gradient(to right,rgba(255,255,255,0),rgba(255,255,255,1));margin-left:auto}
+.home-link{display:flex;align-items:center;justify-content:center;padding:0 12px 0 0;border-right:1px solid var(--border);margin-right:6px;color:var(--muted);flex-shrink:0}
+.home-link svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.tm-topbar a,.tm-topbar a:visited{text-decoration:none;color:var(--muted);font-size:13.5px;font-weight:500;white-space:nowrap;padding:0 11px;height:46px;display:inline-flex;align-items:center;border-bottom:2px solid transparent;transition:color .15s}
+.tm-topbar a:hover{color:var(--ink)}
+.tm-topbar a+a{border-left:1px solid rgba(0,0,0,0.06);margin-left:4px;padding-left:11px}
+@media(max-width:520px){.tm-topbar-inner{padding:0 12px}.tm-topbar a,.tm-topbar a:visited{font-size:13px;padding:0 9px}.tm-topbar a+a{margin-left:3px;padding-left:9px}.tm-topbar a[href$="/one-minute-audio.html"]{font-size:0}.tm-topbar a[href$="/one-minute-audio.html"]::before{content:"One-Min";font-size:13px}}
+
+.stage{display:flex;flex-direction:column;align-items:center;padding:18px 12px 28px}
+.story{position:relative;width:100%;max-width:440px;height:min(78vh,720px);min-height:520px;border-radius:22px;overflow:hidden;box-shadow:0 12px 40px rgba(15,23,42,.18);background:var(--teal)}
+.prog{position:absolute;top:10px;left:12px;right:12px;display:flex;gap:5px;z-index:5}
+.prog i{flex:1;height:4px;border-radius:3px;background:rgba(127,127,127,.35);overflow:hidden}
+.prog i b{display:block;height:100%;width:0;background:currentColor}
+.prog i.done b{width:100%}.prog i.cur b{width:100%}
+.slide{position:absolute;inset:0;display:none;flex-direction:column;justify-content:center;padding:54px 28px 66px}
+.slide.on{display:flex;animation:in .45s ease}
+@keyframes in{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.t-teal{background:linear-gradient(160deg,#0f766e,#134e4a);color:#fff}
+.t-sand{background:var(--bg);color:var(--ink)}
+.t-deep{background:linear-gradient(160deg,#134e4a,#0b2f2c);color:#fff}
+.t-amber{background:var(--amberbg);color:var(--ink)}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;opacity:.85;margin-bottom:14px}
+.t-sand .eyebrow,.t-amber .eyebrow{color:var(--teal);opacity:1}
+h1{font-size:clamp(2rem,9vw,2.8rem);line-height:1.08;letter-spacing:-.02em;font-weight:800}
+h2{font-size:clamp(1.35rem,6vw,1.7rem);line-height:1.2;letter-spacing:-.01em;font-weight:800;margin-bottom:10px}
+.big{font-size:clamp(4.6rem,25vw,7rem);line-height:1;font-weight:900;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.t-sand .big,.t-amber .big{color:var(--teal)}
+p.sub{font-size:1.05rem;line-height:1.45;opacity:.92;margin-top:12px}
+.chip{display:inline-block;margin-top:14px;padding:7px 14px;border-radius:999px;font-weight:800;font-size:.95rem;background:rgba(255,255,255,.18);border:1.5px solid rgba(255,255,255,.55)}
+.t-sand .chip,.t-amber .chip{background:#fff;border-color:var(--teal);color:var(--teal)}
+
+.bars{display:flex;align-items:flex-end;gap:7px;height:210px;margin-top:20px}
+.bars .col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:100%;min-width:0}
+.bars .v{font-size:12px;font-weight:800;margin-bottom:4px;font-variant-numeric:tabular-nums}
+.bars .bar{width:100%;border-radius:7px 7px 2px 2px;background:var(--teal);min-height:3px}
+.bars .col.max .bar{background:var(--amber);outline:2px solid var(--ink);outline-offset:1px}
+.bars .l{font-size:11px;font-weight:700;margin-top:6px;color:var(--muted)}
+.bars.years{height:230px}.bars.years .bar{background:rgba(255,255,255,.55)}.bars.years .col.max .bar{background:#fff;outline:0}.bars.years .l{color:rgba(255,255,255,.85);font-size:13px}.bars.years .v{font-size:15px}
+.rows{display:flex;flex-direction:column;gap:13px;margin-top:20px}
+.row .top{display:flex;justify-content:space-between;font-weight:800;font-size:1rem;margin-bottom:5px}
+.row .track{height:16px;border-radius:9px;background:rgba(127,127,127,.22);overflow:hidden}
+.row .fill{height:100%;border-radius:9px;background:var(--amber)}
+.t-sand .row .fill,.t-amber .row .fill{background:var(--teal)}
+.row.first .fill{background:#fff}.t-sand .row.first .fill{background:var(--amber);box-shadow:inset 0 0 0 2px var(--ink)}
+.quote{margin-top:16px;padding:14px 16px;border-radius:14px;background:#fff;border:1.5px solid var(--border);color:var(--ink)}
+.quote small{display:block;font-size:12px;font-weight:800;color:var(--teal);letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
+.quote b{display:block;font-size:1.12rem;line-height:1.3}.quote span{font-size:.9rem;color:var(--muted)}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{appearance:none;border:2px solid #fff;background:#fff;color:var(--deep);font:inherit;font-weight:800;font-size:.95rem;padding:11px 18px;border-radius:999px;cursor:pointer;text-decoration:none}
+.btn.ghost{background:transparent;color:#fff}
+.btn:focus-visible,.nav button:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+
+.tap{position:absolute;top:30px;bottom:56px;width:34%;z-index:4;border:0;background:transparent;cursor:pointer}
+.tap.l{left:0}.tap.r{right:0;width:66%}
+.nav{position:absolute;left:0;right:0;bottom:0;height:56px;z-index:6;display:flex;align-items:center;justify-content:space-between;padding:0 14px}
+.nav button{appearance:none;border:1.5px solid currentColor;background:rgba(255,255,255,.12);color:inherit;border-radius:999px;font:inherit;font-weight:800;padding:8px 16px;cursor:pointer}
+.nav button[disabled]{opacity:.35;cursor:default}
+.nav .cnt{font-size:12px;font-weight:700;opacity:.8;font-variant-numeric:tabular-nums}
+.yr{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.yr button{appearance:none;border:1px solid var(--border);background:#fff;border-radius:999px;padding:7px 14px;font-weight:700;font-size:13px;color:var(--muted);cursor:pointer}
+.yr button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.fine{max-width:440px;text-align:center;font-size:12px;color:var(--muted);margin-top:12px;line-height:1.5}
+@media(prefers-reduced-motion:reduce){.slide.on{animation:none}}
+</style></head><body>
+<div class="tm-topbar">
+  <div class="tm-topbar-inner">
+    <a href="https://torahmoment.com" aria-label="Home" class="home-link">
+      <svg viewBox="0 0 24 24"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 10v10h14V10"/></svg>
+    </a>
+    <a href="https://torahmoment.com/parsha.html">Parsha</a>
+    <a href="https://torahmoment.com/halacha.html">Halacha</a>
+    <a href="https://torahmoment.com/one-minute-audio.html">One Minute</a>
+    <a href="https://torahmoment.com/Practical_Cases_Index.html">Hilchos Shabbos</a>
+    <a href="https://torahmoment.com/about.html">About</a>
+  </div>
+</div>
+
+<div class="stage">
+  <div class="story" id="story" role="region" aria-label="TorahMoment Wrapped" aria-live="polite">
+    <div class="prog" id="prog" aria-hidden="true"></div>
+    <div id="slides"><div class="slide on t-teal"><div class="eyebrow">TorahMoment</div><h1>Loading your year…</h1></div></div>
+    <button class="tap l" id="tl" aria-label="Previous"></button>
+    <button class="tap r" id="tr" aria-label="Next"></button>
+    <div class="nav" id="nav"><button id="bp" type="button">‹ Back</button><span class="cnt" id="cnt"></span><button id="bn" type="button">Next ›</button></div>
+  </div>
+  <div class="yr" id="yr"></div>
+  <p class="fine">Counts come from the shiurim on this site, by the date each was published. Tap the right side, use the Next button, or press the arrow keys.</p>
+</div>
+
+<script>
+(function(){
+var MONTHS=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+var FULLM=['January','February','March','April','May','June','July','August','September','October','November','December'];
+var FIX={chinuch:'Chinuch',Tefilah:'Tefila','Yomim Tovim':'Shabbos and Yom Tov',Shabbos:'Shabbos and Yom Tov'};
+var HM=['Hashkafa','Middos','Chinuch'];
+var PROG_LABEL={'One-Minute':'One-Minute shiurim','Parsha':'Parsha videos','Halacha':'Halacha','Parsha Overview':'Parsha Overviews','Mishna':'Mishna','Tefila':'Tefila'};
+var items=[],catByUrl={},years=[],Y=null,idx=0,slides=[];
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function $(i){return document.getElementById(i)}
+function esc(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function dayOf(x){return String(x.date||'').slice(0,10)}
+function fmtDay(iso){var d=new Date(iso+'T12:00:00Z');return MONTHS[d.getUTCMonth()]+' '+d.getUTCDate()}
+function topCat(c){c=FIX[c]||c;if(HM.indexOf(c)>-1)return 'Hashkafa/Middos';if(c==='Tzedakah')return 'Halacha';return c}
+
+function stats(year){
+  var mine=items.filter(function(x){return dayOf(x).slice(0,4)===String(year)});
+  var prev=items.filter(function(x){return dayOf(x).slice(0,4)===String(year-1)});
+  var days={};mine.forEach(function(x){days[dayOf(x)]=(days[dayOf(x)]||0)+1});
+  var dl=Object.keys(days).sort();
+  var best=dl.length?1:0,cur=1,bs=dl[0],be=dl[0],s=dl[0];
+  for(var i=1;i<dl.length;i++){var gap=(Date.parse(dl[i])-Date.parse(dl[i-1]))/864e5;if(gap===1){cur++}else{cur=1;s=dl[i]}if(cur>best){best=cur;bs=s;be=dl[i]}}
+  var months=[];for(var m=0;m<12;m++)months.push(0);
+  mine.forEach(function(x){months[+dayOf(x).slice(5,7)-1]++});
+  var prog={};mine.forEach(function(x){var p=x.program||'Other';prog[p]=(prog[p]||0)+1});
+  var tc={},tn=0;mine.forEach(function(x){var c=catByUrl[x.url];if(!c||!c[0]||c[0]==='More One-Minute')return;var k=topCat(c[0]);tc[k]=(tc[k]||0)+1;tn++});
+  var sorted=mine.slice().sort(function(a,b){return String(a.date)<String(b.date)?-1:1});
+  var now=new Date(),isCur=now.getUTCFullYear()===year;
+  var elapsed=isCur?Math.floor((Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),now.getUTCDate())-Date.UTC(year,0,1))/864e5)+1:((year%4===0&&year%100!==0)||year%400===0?366:365);
+  var byYear={};items.forEach(function(x){var y=dayOf(x).slice(0,4);if(y)byYear[y]=(byYear[y]||0)+1});
+  return {year:year,total:mine.length,prev:prev.length,days:dl.length,elapsed:elapsed,isCur:isCur,streak:best,bs:bs,be:be,months:months,prog:prog,tc:tc,tn:tn,first:sorted[0],last:sorted[sorted.length-1],byYear:byYear};
+}
+function bars(vals,labels,cls){
+  var mx=Math.max.apply(null,vals),mi=vals.indexOf(mx);
+  return '<div class="bars '+(cls||'')+'">'+vals.map(function(v,i){var h=mx?Math.max(2,Math.round(v/mx*100)):2;
+    return '<div class="col'+(i===mi?' max':'')+'"><div class="v">'+v+'</div><div class="bar" style="height:'+h+'%"></div><div class="l">'+labels[i]+'</div></div>'}).join('')+'</div>';
+}
+function rows(list,theme){
+  var mx=list.length?list[0][1]:1;
+  return '<div class="rows">'+list.map(function(r,i){return '<div class="row'+(i===0?' first':'')+'"><div class="top"><span>'+esc(r[0])+'</span><span>'+r[1]+'</span></div><div class="track"><div class="fill" style="width:'+Math.max(4,Math.round(r[1]/mx*100))+'%"></div></div></div>'}).join('')+'</div>';
+}
+function build(st){
+  var S=[],y=st.year;
+  S.push({t:'teal',h:'<div class="eyebrow">TorahMoment Wrapped</div><h1>'+y+',<br>one shiur at a time.</h1><p class="sub">A look back at a year of Torah from Shloimy Zelcer. Tap to start.</p>'});
+  var diff=st.total-st.prev,pct=st.prev?Math.round(diff/st.prev*100):0;
+  S.push({t:'sand',count:st.total,h:'<div class="eyebrow">This year</div><div class="big" id="cnum">'+st.total+'</div><h2>shiurim in '+y+'</h2>'+(st.prev?'<span class="chip">'+(diff>=0?'▲ ':'▼ ')+Math.abs(diff)+' '+(diff>=0?'more':'fewer')+' than '+(y-1)+' ('+(pct>=0?'+':'')+pct+'%)</span>':'')+(st.isCur?'<p class="sub" style="color:var(--muted)">So far, and counting.</p>':'')});
+  var yl=[],vl=[];for(var k=y-3;k<=y;k++){if(st.byYear[k]!=null){yl.push(String(k));vl.push(st.byYear[k])}}
+  if(vl.length>=2)S.push({t:'deep',h:'<div class="eyebrow">How it grew</div><h2>From '+vl[0]+' in '+yl[0]+' to '+vl[vl.length-1]+' in '+yl[yl.length-1]+'.</h2>'+bars(vl,yl,'years')});
+  S.push({t:'amber',h:'<div class="eyebrow">Showing up</div><div class="big">'+st.days+'</div><h2>different days with a new shiur</h2><p class="sub">That is '+Math.round(st.days/st.elapsed*100)+'% of the '+(st.isCur?'days so far this year':'days in the year')+'.</p>'+(st.streak>1?'<span class="chip">Longest streak: '+st.streak+' days in a row ('+fmtDay(st.bs)+' to '+fmtDay(st.be)+')</span>':'')});
+  var mx=Math.max.apply(null,st.months),mi=st.months.indexOf(mx);
+  S.push({t:'sand',h:'<div class="eyebrow">Month by month</div><h2>'+FULLM[mi]+' was the busiest, with '+mx+' shiurim.</h2>'+bars(st.months,MONTHS.map(function(m){return m.charAt(0)+m.slice(1,3)}))});
+  var pl=Object.keys(st.prog).map(function(p){return [PROG_LABEL[p]||p,st.prog[p]]}).sort(function(a,b){return b[1]-a[1]});
+  S.push({t:'teal',h:'<div class="eyebrow">What you made</div><h2>The mix: mostly '+esc(pl[0][0].toLowerCase())+'.</h2>'+rows(pl)});
+  var tl=Object.keys(st.tc).map(function(k){return [k,st.tc[k]]}).sort(function(a,b){return b[1]-a[1]||(a[0]<b[0]?-1:1)}).slice(0,5);
+  if(tl.length)S.push({t:'sand',h:'<div class="eyebrow">Top topics</div><h2>What came up most: '+esc(tl[0][0])+'.</h2>'+rows(tl)+'<p class="sub" style="color:var(--muted);font-size:.85rem">Counts the '+st.tn+' one-minute and halacha shiurim that have a topic.</p>'});
+  if(st.first&&st.last)S.push({t:'amber',h:'<div class="eyebrow">Bookends</div><h2>How '+y+' started, and where it stands.</h2><div class="quote"><small>First shiur · '+fmtDay(dayOf(st.first))+'</small><b>'+esc(st.first.title)+'</b></div><div class="quote"><small>'+(st.isCur?'Latest':'Last')+' shiur · '+fmtDay(dayOf(st.last))+'</small><b>'+esc(st.last.title)+'</b></div>'});
+  S.push({t:'teal',h:'<div class="eyebrow">Thank you</div><h1>Thanks for learning along.</h1><p class="sub">Here is to more Torah in '+(y+1)+'.</p><div class="btns"><button class="btn" id="shareb" type="button">Share this</button><a class="btn ghost" href="/">Browse all shiurim</a><button class="btn ghost" id="replay" type="button">Watch again</button></div>'});
+  return S;
+}
+function show(i){
+  idx=Math.max(0,Math.min(slides.length-1,i));
+  var el=$('slides');el.innerHTML='';
+  var s=slides[idx],d=document.createElement('div');d.className='slide on t-'+s.t;d.innerHTML=s.h;el.appendChild(d);
+  $('story').style.color=(s.t==='teal'||s.t==='deep')?'#fff':'#111827';
+  var p=$('prog');p.innerHTML=slides.map(function(_,k){return '<i class="'+(k<idx?'done':k===idx?'cur':'')+'"><b></b></i>'}).join('');
+  $('cnt').textContent=(idx+1)+' / '+slides.length;
+  $('bp').disabled=idx===0;$('bn').disabled=idx===slides.length-1;
+  if(s.count&&!reduce){var n=$('cnum'),t0=performance.now(),dur=900;(function f(t){var k=Math.min(1,(t-t0)/dur);n.textContent=Math.round(s.count*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(t0)}
+  var sb=$('shareb');if(sb)sb.onclick=function(){var url=location.origin+'/wrapped.html?year='+Y;var data={title:'TorahMoment Wrapped '+Y,text:slides[1]?'A year of shiurim by Shloimy Zelcer, by the numbers.':'',url:url};
+    if(navigator.share){navigator.share(data).catch(function(){})}else if(navigator.clipboard){navigator.clipboard.writeText(url).then(function(){sb.textContent='Link copied'})}else{sb.textContent=url}};
+  var rp=$('replay');if(rp)rp.onclick=function(){show(0)};
+}
+function load(y){
+  Y=y;var st=stats(y);slides=build(st);show(0);
+  var b=$('yr').querySelectorAll('button');for(var i=0;i<b.length;i++)b[i].classList.toggle('on',+b[i].dataset.y===y);
+  document.title='TorahMoment Wrapped '+y+' — Shloimy Zelcer';
+  try{history.replaceState(null,'','?year='+y)}catch(e){}
+}
+$('tr').onclick=$('bn').onclick=function(){show(idx+1)};
+$('tl').onclick=$('bp').onclick=function(){show(idx-1)};
+document.addEventListener('keydown',function(e){if(e.key==='ArrowRight')show(idx+1);else if(e.key==='ArrowLeft')show(idx-1)});
+var sx=null;$('story').addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+$('story').addEventListener('touchend',function(e){if(sx==null)return;var dx=e.changedTouches[0].clientX-sx;sx=null;if(Math.abs(dx)>60)show(idx+(dx<0?1:-1))});
+
+function getJ(u){return fetch(u,{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()})}
+Promise.all([getJ('/data/search-index.json'),getJ('/data.json').catch(function(){return[]}),getJ('/data/halacha.json').catch(function(){return[]})]).then(function(r){
+  items=(r[0]||[]).filter(function(x){return x&&x.date&&x.type!=='note'});
+  (r[1]||[]).forEach(function(x){if(x.url)catByUrl[x.url]=[x.category,x.categoryDetail]});
+  (r[2]||[]).forEach(function(sec){function walk(sub,its){(its||[]).forEach(function(it){if(it.url)catByUrl[it.url]=[it.category||sec.category,it.categoryDetail||sub]})}walk('',sec.items);(sec.subcategories||[]).forEach(function(sb){walk(sb.name||sb.title||'',sb.items)})});
+  var cnt={};items.forEach(function(x){var y=dayOf(x).slice(0,4);cnt[y]=(cnt[y]||0)+1});
+  years=Object.keys(cnt).map(Number).filter(function(y){return cnt[y]>=10}).sort();
+  var want=+(new URLSearchParams(location.search).get('year'))||new Date().getUTCFullYear();
+  if(years.indexOf(want)<0)want=years[years.length-1];
+  $('yr').innerHTML=years.slice(-4).map(function(y){return '<button type="button" data-y="'+y+'">'+y+'</button>'}).join('');
+  $('yr').onclick=function(e){var b=e.target.closest('button[data-y]');if(b)load(+b.dataset.y)};
+  load(want);
+}).catch(function(){$('slides').innerHTML='<div class="slide on t-teal"><h2>Could not load the numbers.</h2><p class="sub">Please refresh and try again.</p></div>'});
+})();
+</script>
+</body></html>
