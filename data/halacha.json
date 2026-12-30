@@ -244,6 +244,13 @@
         "items": [
           {
             "type": "audio",
+            "title": "Eishes Chayil",
+            "url": "https://www.buzzsprout.com/1899789/episodes/20342503-12-30-2026-shloimy-zelcer-eishes-chayil.mp3",
+            "note": "12/30/2026",
+            "category": "Shabbos"
+          },
+          {
+            "type": "audio",
             "title": "Should the woman make kiddush Friday night?",
             "url": "https://www.buzzsprout.com/1899789/episodes/19312518-6-8-2026-shloimy-zelcer-should-the-woman-make-kiddush-friday-night.mp3",
             "note": "6/8/2026",
