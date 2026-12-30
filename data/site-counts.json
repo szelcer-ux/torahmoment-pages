@@ -1,6 +1,6 @@
 {
   "allShiurim": {
-    "total": 882,
+    "total": 884,
     "breakdown": {
       "parsha": {
         "audio": 47,
@@ -10,10 +10,10 @@
         "video": 20
       },
       "halacha": {
-        "totalAll": 110
+        "totalAll": 111
       },
       "oneMinute": {
-        "audio": 312
+        "audio": 313
       },
       "mishna": {
         "audio": 137
@@ -22,6 +22,22 @@
     "updated": "2026-12-30"
   },
   "recent": [
+    {
+      "type": "audio",
+      "program": "Halacha",
+      "title": "Eishes Chayil",
+      "url": "https://www.buzzsprout.com/1899789/episodes/20342503-12-30-2026-shloimy-zelcer-eishes-chayil.mp3",
+      "date": "2026-12-30T00:00:00.000Z",
+      "category": "Shabbos",
+      "categoryDetail": null
+    },
+    {
+      "type": "audio",
+      "program": "One-Minute",
+      "title": "Hashem is truly everywhere",
+      "url": "https://2mishnasaday.com/wp-content/uploads/audio-acaec3ce.mp3",
+      "date": "2026-12-30T00:00:00.000Z"
+    },
     {
       "type": "audio",
       "program": "One-Minute",
@@ -43,24 +59,17 @@
       "url": "https://www.youtube.com/watch?v=IhS42hT_mL0",
       "date": "2026-12-25T03:06:54Z",
       "parsha": "Vayichi"
-    },
-    {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "Chazak at the coffin",
-      "url": "https://2mishnasaday.com/wp-content/uploads/audio-3f1f0c3b.mp3",
-      "date": "2026-12-24T00:00:00.000Z"
-    },
-    {
-      "type": "audio",
-      "program": "One-Minute",
-      "title": "Sit up",
-      "url": "https://2mishnasaday.com/wp-content/uploads/audio-b3912b96.mp3",
-      "date": "2026-12-23T00:00:00.000Z"
     }
   ],
   "recentByProgram": {
     "oneMinute": [
+      {
+        "type": "audio",
+        "program": "One-Minute",
+        "title": "Hashem is truly everywhere",
+        "url": "https://2mishnasaday.com/wp-content/uploads/audio-acaec3ce.mp3",
+        "date": "2026-12-30T00:00:00.000Z"
+      },
       {
         "type": "audio",
         "program": "One-Minute",
@@ -123,16 +132,18 @@
         "title": "Another person's flame",
         "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-46d7df10.mp3",
         "date": "2026-12-10T00:00:00.000Z"
-      },
-      {
-        "type": "audio",
-        "program": "One-Minute",
-        "title": "Recognizing our berachos",
-        "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-23630ae3.mp3",
-        "date": "2026-12-09T00:00:00.000Z"
       }
     ],
     "halacha": [
+      {
+        "type": "audio",
+        "program": "Halacha",
+        "title": "Eishes Chayil",
+        "url": "https://www.buzzsprout.com/1899789/episodes/20342503-12-30-2026-shloimy-zelcer-eishes-chayil.mp3",
+        "date": "2026-12-30T00:00:00.000Z",
+        "category": "Shabbos",
+        "categoryDetail": null
+      },
       {
         "type": "audio",
         "program": "Halacha",
@@ -211,15 +222,6 @@
         "title": "Forgiveness in halacha",
         "url": "https://2mishnasaday.com/wp-content/uploads/120_forgivnessinhalacha.mp3",
         "date": "2026-09-17T00:00:00.000Z",
-        "category": "Yomim Tovim",
-        "categoryDetail": "Elul/Tishrei"
-      },
-      {
-        "type": "audio",
-        "program": "Halacha",
-        "title": "Is it SO BAD for Rosh Hashana to fall out on Shabbos?",
-        "url": "https://www.buzzsprout.com/1899789/episodes/19785608-9-10-2026-shloimy-zelcer-is-it-so-bad-for-rosh-hashana-to-fall-out-on-shabbos.mp3",
-        "date": "2026-09-10T00:00:00.000Z",
         "category": "Yomim Tovim",
         "categoryDetail": "Elul/Tishrei"
       }

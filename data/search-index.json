@@ -3,6 +3,17 @@
     "id": "one-0",
     "program": "One-Minute",
     "type": "audio",
+    "title": "Hashem is truly everywhere",
+    "url": "https://2mishnasaday.com/wp-content/uploads/audio-acaec3ce.mp3",
+    "date": "2026-12-30T00:00:00.000Z",
+    "page": "/one-minute-audio.html",
+    "title_lc": "hashem is truly everywhere",
+    "cat_lc": "parsha shemos"
+  },
+  {
+    "id": "one-1",
+    "program": "One-Minute",
+    "type": "audio",
     "title": "The goal is to live",
     "url": "https://2mishnasaday.com/audio-27867d00/",
     "date": "2026-12-29T00:00:00.000Z",
@@ -11,7 +22,7 @@
     "cat_lc": "parsha shemos"
   },
   {
-    "id": "one-1",
+    "id": "one-2",
     "program": "One-Minute",
     "type": "audio",
     "title": "You should notice",
@@ -22,7 +33,7 @@
     "cat_lc": "parsha shemos"
   },
   {
-    "id": "one-2",
+    "id": "one-3",
     "program": "One-Minute",
     "type": "audio",
     "title": "Chazak at the coffin",
@@ -33,7 +44,7 @@
     "cat_lc": "parsha vayechi"
   },
   {
-    "id": "one-3",
+    "id": "one-4",
     "program": "One-Minute",
     "type": "audio",
     "title": "Sit up",
@@ -44,7 +55,7 @@
     "cat_lc": "parsha vayechi"
   },
   {
-    "id": "one-4",
+    "id": "one-5",
     "program": "One-Minute",
     "type": "audio",
     "title": "Ten candles",
@@ -55,7 +66,7 @@
     "cat_lc": "parsha vayechi"
   },
   {
-    "id": "one-5",
+    "id": "one-6",
     "program": "One-Minute",
     "type": "audio",
     "title": "Dont judge the chapter",
@@ -66,7 +77,7 @@
     "cat_lc": "parsha vayigash"
   },
   {
-    "id": "one-6",
+    "id": "one-7",
     "program": "One-Minute",
     "type": "audio",
     "title": "Clear the room",
@@ -77,7 +88,7 @@
     "cat_lc": "parsha vayigash"
   },
   {
-    "id": "one-7",
+    "id": "one-8",
     "program": "One-Minute",
     "type": "audio",
     "title": "When the candles go out",
@@ -88,7 +99,7 @@
     "cat_lc": "yomim tovim chanukah"
   },
   {
-    "id": "one-8",
+    "id": "one-9",
     "program": "One-Minute",
     "type": "audio",
     "title": "Another person's flame",
@@ -99,7 +110,7 @@
     "cat_lc": "yomim tovim chanukah"
   },
   {
-    "id": "one-9",
+    "id": "one-10",
     "program": "One-Minute",
     "type": "audio",
     "title": "Recognizing our berachos",
@@ -110,7 +121,7 @@
     "cat_lc": "yomim tovim chanukah"
   },
   {
-    "id": "one-10",
+    "id": "one-11",
     "program": "One-Minute",
     "type": "audio",
     "title": "Our effort, his miracle",
@@ -121,7 +132,7 @@
     "cat_lc": "yomim tovim chanukah"
   },
   {
-    "id": "one-11",
+    "id": "one-12",
     "program": "One-Minute",
     "type": "audio",
     "title": "Mitzvos they couldn't take away",
@@ -132,7 +143,7 @@
     "cat_lc": "yomim tovim chanukah"
   },
   {
-    "id": "one-12",
+    "id": "one-13",
     "program": "One-Minute",
     "type": "audio",
     "title": "Make chanukah a habit",
@@ -143,7 +154,7 @@
     "cat_lc": "yomim tovim chanukah"
   },
   {
-    "id": "one-13",
+    "id": "one-14",
     "program": "One-Minute",
     "type": "audio",
     "title": "Lighting up Yerushalayim",
@@ -154,7 +165,7 @@
     "cat_lc": "yomim tovim chanukah"
   },
   {
-    "id": "one-14",
+    "id": "one-15",
     "program": "One-Minute",
     "type": "audio",
     "title": "Courage to be wrong",
@@ -165,7 +176,7 @@
     "cat_lc": "parsha vayeishev"
   },
   {
-    "id": "one-15",
+    "id": "one-16",
     "program": "One-Minute",
     "type": "audio",
     "title": "Hugs from Hashem",
@@ -176,7 +187,7 @@
     "cat_lc": "parsha vayeishev"
   },
   {
-    "id": "one-16",
+    "id": "one-17",
     "program": "One-Minute",
     "type": "audio",
     "title": "What people say",
@@ -187,7 +198,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "one-17",
+    "id": "one-18",
     "program": "One-Minute",
     "type": "audio",
     "title": "A taste of Olam Haba",
@@ -198,7 +209,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "one-18",
+    "id": "one-19",
     "program": "One-Minute",
     "type": "audio",
     "title": "Holy cycle",
@@ -209,7 +220,7 @@
     "cat_lc": "parsha vayishlach"
   },
   {
-    "id": "one-19",
+    "id": "one-20",
     "program": "One-Minute",
     "type": "audio",
     "title": "In front of his mother",
@@ -220,7 +231,7 @@
     "cat_lc": "parsha vayishlach"
   },
   {
-    "id": "one-20",
+    "id": "one-21",
     "program": "One-Minute",
     "type": "audio",
     "title": "Two jesters",
@@ -231,7 +242,7 @@
     "cat_lc": "middos"
   },
   {
-    "id": "one-21",
+    "id": "one-22",
     "program": "One-Minute",
     "type": "audio",
     "title": "He went back",
@@ -242,7 +253,7 @@
     "cat_lc": "parsha vayeitzei"
   },
   {
-    "id": "one-22",
+    "id": "one-23",
     "program": "One-Minute",
     "type": "audio",
     "title": "Brother in trickery",
@@ -253,7 +264,7 @@
     "cat_lc": "parsha vayeitzei"
   },
   {
-    "id": "one-23",
+    "id": "one-24",
     "program": "One-Minute",
     "type": "audio",
     "title": "your face is a reshus harabim",
@@ -264,7 +275,7 @@
     "cat_lc": "middos"
   },
   {
-    "id": "one-24",
+    "id": "one-25",
     "program": "One-Minute",
     "type": "audio",
     "title": "Words can give you away",
@@ -275,7 +286,7 @@
     "cat_lc": "parsha toldos"
   },
   {
-    "id": "one-25",
+    "id": "one-26",
     "program": "One-Minute",
     "type": "audio",
     "title": "Long enough",
@@ -286,7 +297,7 @@
     "cat_lc": "parsha toldos"
   },
   {
-    "id": "one-26",
+    "id": "one-27",
     "program": "One-Minute",
     "type": "audio",
     "title": "Counted for Maaser",
@@ -297,7 +308,7 @@
     "cat_lc": "parsha toldos"
   },
   {
-    "id": "one-27",
+    "id": "one-28",
     "program": "One-Minute",
     "type": "audio",
     "title": "Sara's lasting legacy",
@@ -308,7 +319,7 @@
     "cat_lc": "parsha chayei sara"
   },
   {
-    "id": "one-28",
+    "id": "one-29",
     "program": "One-Minute",
     "type": "audio",
     "title": "The essence of marriage",
@@ -319,7 +330,7 @@
     "cat_lc": "parsha chayei sara"
   },
   {
-    "id": "one-29",
+    "id": "one-30",
     "program": "One-Minute",
     "type": "audio",
     "title": "The first question",
@@ -330,7 +341,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "one-30",
+    "id": "one-31",
     "program": "One-Minute",
     "type": "audio",
     "title": "The quiet mitzvah",
@@ -341,7 +352,7 @@
     "cat_lc": "middos"
   },
   {
-    "id": "one-31",
+    "id": "one-32",
     "program": "One-Minute",
     "type": "audio",
     "title": "Just 5 minutes",
@@ -352,7 +363,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "one-32",
+    "id": "one-33",
     "program": "One-Minute",
     "type": "audio",
     "title": "Afraid of the wrong one",
@@ -363,7 +374,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "one-33",
+    "id": "one-34",
     "program": "One-Minute",
     "type": "audio",
     "title": "Time's up?",
@@ -374,7 +385,7 @@
     "cat_lc": "parsha lech lecha"
   },
   {
-    "id": "one-34",
+    "id": "one-35",
     "program": "One-Minute",
     "type": "audio",
     "title": "Be like Avrohom - just do it!",
@@ -385,7 +396,7 @@
     "cat_lc": "parsha lech lecha"
   },
   {
-    "id": "one-35",
+    "id": "one-36",
     "program": "One-Minute",
     "type": "audio",
     "title": "Say hello!",
@@ -396,7 +407,7 @@
     "cat_lc": "middos"
   },
   {
-    "id": "one-36",
+    "id": "one-37",
     "program": "One-Minute",
     "type": "audio",
     "title": "The company we keep",
@@ -407,7 +418,7 @@
     "cat_lc": "parsha lech lecha"
   },
   {
-    "id": "one-37",
+    "id": "one-38",
     "program": "One-Minute",
     "type": "audio",
     "title": "The last guy",
@@ -418,7 +429,7 @@
     "cat_lc": "middos"
   },
   {
-    "id": "one-38",
+    "id": "one-39",
     "program": "One-Minute",
     "type": "audio",
     "title": "Doing right because it's right",
@@ -429,7 +440,7 @@
     "cat_lc": "parsha noach"
   },
   {
-    "id": "one-39",
+    "id": "one-40",
     "program": "One-Minute",
     "type": "audio",
     "title": "Believing - but not quite",
@@ -440,7 +451,7 @@
     "cat_lc": "parsha noach"
   },
   {
-    "id": "one-40",
+    "id": "one-41",
     "program": "One-Minute",
     "type": "audio",
     "title": "Do your best",
@@ -451,7 +462,7 @@
     "cat_lc": "parsha bereishis"
   },
   {
-    "id": "one-41",
+    "id": "one-42",
     "program": "One-Minute",
     "type": "audio",
     "title": "Form good habits",
@@ -462,7 +473,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "one-42",
+    "id": "one-43",
     "program": "One-Minute",
     "type": "audio",
     "title": "We need protecting",
@@ -473,7 +484,7 @@
     "cat_lc": "parsha bereishis"
   },
   {
-    "id": "one-43",
+    "id": "one-44",
     "program": "One-Minute",
     "type": "audio",
     "title": "Step out",
@@ -484,7 +495,7 @@
     "cat_lc": "yomim tovim sukkos"
   },
   {
-    "id": "one-44",
+    "id": "one-45",
     "program": "One-Minute",
     "type": "audio",
     "title": "Gott's Nomen",
@@ -495,7 +506,7 @@
     "cat_lc": "yomim tovim yom kippur"
   },
   {
-    "id": "one-45",
+    "id": "one-46",
     "program": "One-Minute",
     "type": "audio",
     "title": "An honest heart",
@@ -506,7 +517,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "one-46",
+    "id": "one-47",
     "program": "One-Minute",
     "type": "audio",
     "title": "Where are you?",
@@ -517,7 +528,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "one-47",
+    "id": "one-48",
     "program": "One-Minute",
     "type": "audio",
     "title": "The right Ana Hashem",
@@ -528,7 +539,7 @@
     "cat_lc": "tefila"
   },
   {
-    "id": "one-48",
+    "id": "one-49",
     "program": "One-Minute",
     "type": "audio",
     "title": "Wake up",
@@ -539,7 +550,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "one-49",
+    "id": "one-50",
     "program": "One-Minute",
     "type": "audio",
     "title": "Mitzvah momentum",
@@ -550,7 +561,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "one-50",
+    "id": "one-51",
     "program": "One-Minute",
     "type": "audio",
     "title": "In memory of my rebbi on his 2nd yahrtzeit",
@@ -561,7 +572,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "one-51",
+    "id": "one-52",
     "program": "One-Minute",
     "type": "audio",
     "title": "Clean slate",
@@ -572,7 +583,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "one-52",
+    "id": "one-53",
     "program": "One-Minute",
     "type": "audio",
     "title": "The small things add up",
@@ -583,7 +594,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "one-53",
+    "id": "one-54",
     "program": "One-Minute",
     "type": "audio",
     "title": "The shofar is not magic",
@@ -594,7 +605,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "one-54",
+    "id": "one-55",
     "program": "One-Minute",
     "type": "audio",
     "title": "Acknowledge the good people",
@@ -605,7 +616,7 @@
     "cat_lc": "middos"
   },
   {
-    "id": "one-55",
+    "id": "one-56",
     "program": "One-Minute",
     "type": "audio",
     "title": "Secret curses",
@@ -616,7 +627,7 @@
     "cat_lc": "parsha ki savo"
   },
   {
-    "id": "one-56",
+    "id": "one-57",
     "program": "One-Minute",
     "type": "audio",
     "title": "Helping is good for everyone",
@@ -3762,6 +3773,17 @@
     "id": "hal-30",
     "program": "Halacha",
     "type": "audio",
+    "title": "Eishes Chayil",
+    "url": "https://www.buzzsprout.com/1899789/episodes/20342503-12-30-2026-shloimy-zelcer-eishes-chayil.mp3",
+    "date": "2026-12-30T00:00:00.000Z",
+    "page": "/halacha.html",
+    "title_lc": "eishes chayil",
+    "cat_lc": "shabbos"
+  },
+  {
+    "id": "hal-31",
+    "program": "Halacha",
+    "type": "audio",
     "title": "Should the woman make kiddush Friday night?",
     "url": "https://www.buzzsprout.com/1899789/episodes/19312518-6-8-2026-shloimy-zelcer-should-the-woman-make-kiddush-friday-night.mp3",
     "date": "2026-06-08T00:00:00.000Z",
@@ -3770,7 +3792,7 @@
     "cat_lc": "shabbos"
   },
   {
-    "id": "hal-31",
+    "id": "hal-32",
     "program": "Halacha",
     "type": "audio",
     "title": "Covering challah during kiddush Part 2",
@@ -3781,7 +3803,7 @@
     "cat_lc": "shabbos"
   },
   {
-    "id": "hal-32",
+    "id": "hal-33",
     "program": "Halacha",
     "type": "audio",
     "title": "Covering challah during kiddush",
@@ -3792,7 +3814,7 @@
     "cat_lc": "shabbos"
   },
   {
-    "id": "hal-33",
+    "id": "hal-34",
     "program": "Halacha",
     "type": "audio",
     "title": "Is it SO BAD for Rosh Hashana to fall out on Shabbos?",
@@ -3803,7 +3825,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "hal-34",
+    "id": "hal-35",
     "program": "Halacha",
     "type": "audio",
     "title": "Parshas Nitzavim / Erev Rosh Hashana",
@@ -3814,7 +3836,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "hal-35",
+    "id": "hal-36",
     "program": "Halacha",
     "type": "audio",
     "title": "Teshuva - returning home",
@@ -3825,7 +3847,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "hal-36",
+    "id": "hal-37",
     "program": "Halacha",
     "type": "audio",
     "title": "Teshuva like snow and laundry",
@@ -3836,7 +3858,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "hal-37",
+    "id": "hal-38",
     "program": "Halacha",
     "type": "audio",
     "title": "Simanim of Rosh Hashana",
@@ -3847,7 +3869,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "hal-38",
+    "id": "hal-39",
     "program": "Halacha",
     "type": "audio",
     "title": "Forgiveness in halacha",
@@ -3858,7 +3880,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "hal-39",
+    "id": "hal-40",
     "program": "Halacha",
     "type": "audio",
     "title": "Yom Kippur through the ages",
@@ -3869,7 +3891,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "hal-40",
+    "id": "hal-41",
     "program": "Halacha",
     "type": "audio",
     "title": "Yom Kippur's over - now what?",
@@ -3880,7 +3902,7 @@
     "cat_lc": "yomim tovim elul/tishrei"
   },
   {
-    "id": "hal-41",
+    "id": "hal-42",
     "program": "Halacha",
     "type": "audio",
     "title": "The importance of the Aravos",
@@ -3891,7 +3913,7 @@
     "cat_lc": "yomim tovim sukkos"
   },
   {
-    "id": "hal-42",
+    "id": "hal-43",
     "program": "Halacha",
     "type": "youtube",
     "title": "Sukkah heals our wounds",
@@ -3902,7 +3924,7 @@
     "cat_lc": "yomim tovim sukkos"
   },
   {
-    "id": "hal-43",
+    "id": "hal-44",
     "program": "Halacha",
     "type": "audio",
     "title": "What to do if rains first night of Sukkos",
@@ -3913,7 +3935,7 @@
     "cat_lc": "yomim tovim sukkos"
   },
   {
-    "id": "hal-44",
+    "id": "hal-45",
     "program": "Halacha",
     "type": "audio",
     "title": "8 lesser known answers to the famous question of the Beis Yosef",
@@ -3924,7 +3946,7 @@
     "cat_lc": "yomim tovim chanukah"
   },
   {
-    "id": "hal-45",
+    "id": "hal-46",
     "program": "Halacha",
     "type": "youtube",
     "title": "A little at a time",
@@ -3935,7 +3957,7 @@
     "cat_lc": "yomim tovim chanukah"
   },
   {
-    "id": "hal-46",
+    "id": "hal-47",
     "program": "Halacha",
     "type": "youtube",
     "title": "Chanukah thought",
@@ -3946,7 +3968,7 @@
     "cat_lc": "yomim tovim chanukah"
   },
   {
-    "id": "hal-47",
+    "id": "hal-48",
     "program": "Halacha",
     "type": "audio",
     "title": "Eating before Megilah",
@@ -3957,7 +3979,7 @@
     "cat_lc": "yomim tovim purim"
   },
   {
-    "id": "hal-48",
+    "id": "hal-49",
     "program": "Halacha",
     "type": "audio",
     "title": "Three lesser discussed halachos regarding Purim",
@@ -3968,7 +3990,7 @@
     "cat_lc": "yomim tovim purim"
   },
   {
-    "id": "hal-49",
+    "id": "hal-50",
     "program": "Halacha",
     "type": "youtube",
     "title": "Purim thoughts",
@@ -3979,7 +4001,7 @@
     "cat_lc": "yomim tovim purim"
   },
   {
-    "id": "hal-50",
+    "id": "hal-51",
     "program": "Halacha",
     "type": "audio",
     "title": "Why are we obsessed with Zecher L'Yetzias Mitzrayim?",
@@ -3990,7 +4012,7 @@
     "cat_lc": "yomim tovim sefirah"
   },
   {
-    "id": "hal-51",
+    "id": "hal-52",
     "program": "Halacha",
     "type": "audio",
     "title": "Bedikas Chomtz with a flashlight",
@@ -4001,7 +4023,7 @@
     "cat_lc": "yomim tovim pesach"
   },
   {
-    "id": "hal-52",
+    "id": "hal-53",
     "program": "Halacha",
     "type": "audio",
     "title": "Reframing the Pesach Seder",
@@ -4012,7 +4034,7 @@
     "cat_lc": "yomim tovim pesach"
   },
   {
-    "id": "hal-53",
+    "id": "hal-54",
     "program": "Halacha",
     "type": "audio",
     "title": "An alternate look at the 10 makkos",
@@ -4023,7 +4045,7 @@
     "cat_lc": "yomim tovim pesach"
   },
   {
-    "id": "hal-54",
+    "id": "hal-55",
     "program": "Halacha",
     "type": "audio",
     "title": "Korban Pesach today",
@@ -4034,7 +4056,7 @@
     "cat_lc": "yomim tovim pesach"
   },
   {
-    "id": "hal-55",
+    "id": "hal-56",
     "program": "Halacha",
     "type": "audio",
     "title": "Let my people go",
@@ -4045,7 +4067,7 @@
     "cat_lc": "yomim tovim pesach"
   },
   {
-    "id": "hal-56",
+    "id": "hal-57",
     "program": "Halacha",
     "type": "audio",
     "title": "Historical Perspective on the Five Sages in the Haggadah",
@@ -4056,7 +4078,7 @@
     "cat_lc": "yomim tovim pesach"
   },
   {
-    "id": "hal-57",
+    "id": "hal-58",
     "program": "Halacha",
     "type": "youtube",
     "title": "The perfect child",
@@ -4067,7 +4089,7 @@
     "cat_lc": "yomim tovim pesach"
   },
   {
-    "id": "hal-58",
+    "id": "hal-59",
     "program": "Halacha",
     "type": "audio",
     "title": "Evolution of the days of Sefirah",
@@ -4078,7 +4100,7 @@
     "cat_lc": "yomim tovim sefirah"
   },
   {
-    "id": "hal-59",
+    "id": "hal-60",
     "program": "Halacha",
     "type": "audio",
     "title": "A Lesson from Lag Baomer",
@@ -4089,7 +4111,7 @@
     "cat_lc": "yomim tovim sefirah"
   },
   {
-    "id": "hal-60",
+    "id": "hal-61",
     "program": "Halacha",
     "type": "audio",
     "title": "Customs of Lag Baomer",
@@ -4100,7 +4122,7 @@
     "cat_lc": "yomim tovim sefirah"
   },
   {
-    "id": "hal-61",
+    "id": "hal-62",
     "program": "Halacha",
     "type": "audio",
     "title": "Staying awake all Shavuos night",
@@ -4111,7 +4133,7 @@
     "cat_lc": "yomim tovim shavuos"
   },
   {
-    "id": "hal-62",
+    "id": "hal-63",
     "program": "Halacha",
     "type": "audio",
     "title": "How Loud Should Torah Learning Be?",
@@ -4122,7 +4144,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-63",
+    "id": "hal-64",
     "program": "Halacha",
     "type": "audio",
     "title": "Leaving a sefer open",
@@ -4133,7 +4155,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-64",
+    "id": "hal-65",
     "program": "Halacha",
     "type": "audio",
     "title": "History of Kollel",
@@ -4144,7 +4166,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-65",
+    "id": "hal-66",
     "program": "Halacha",
     "type": "audio",
     "title": "Various aspects of talmud torah",
@@ -4155,7 +4177,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-66",
+    "id": "hal-67",
     "program": "Halacha",
     "type": "audio",
     "title": "אלו ואלו דברי אלקים חיים",
@@ -4166,7 +4188,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-67",
+    "id": "hal-68",
     "program": "Halacha",
     "type": "audio",
     "title": "Learning the written and oral Torah",
@@ -4177,7 +4199,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-68",
+    "id": "hal-69",
     "program": "Halacha",
     "type": "audio",
     "title": "Defining Torah Shebaal Peh",
@@ -4188,7 +4210,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-69",
+    "id": "hal-70",
     "program": "Halacha",
     "type": "audio",
     "title": "Making a Siyum",
@@ -4199,7 +4221,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-70",
+    "id": "hal-71",
     "program": "Halacha",
     "type": "audio",
     "title": "The 6 stages of Torah-toil",
@@ -4210,7 +4232,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-71",
+    "id": "hal-72",
     "program": "Halacha",
     "type": "audio",
     "title": "The Septuagint - PART 2",
@@ -4221,7 +4243,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-72",
+    "id": "hal-73",
     "program": "Halacha",
     "type": "audio",
     "title": "Introduction to the Septuagint",
@@ -4232,7 +4254,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-73",
+    "id": "hal-74",
     "program": "Halacha",
     "type": "audio",
     "title": "Reconnecting our inner flame.  A Jew's internal connection to Talmud Torah",
@@ -4243,7 +4265,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-74",
+    "id": "hal-75",
     "program": "Halacha",
     "type": "audio",
     "title": "The Transmission of the Torah from Sinai until the Mishna - PART 2",
@@ -4254,7 +4276,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-75",
+    "id": "hal-76",
     "program": "Halacha",
     "type": "audio",
     "title": "The Transmission of the Torah from Sinai until the Mishna",
@@ -4265,7 +4287,7 @@
     "cat_lc": "talmud torah"
   },
   {
-    "id": "hal-76",
+    "id": "hal-77",
     "program": "Halacha",
     "type": "audio",
     "title": "The \"Handle it\" fallacy",
@@ -4276,7 +4298,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "hal-77",
+    "id": "hal-78",
     "program": "Halacha",
     "type": "audio",
     "title": "3 lessons Lzehcer Harav Avrohom Nesanel ben Shlomo on his first Yahrtzeit",
@@ -4287,7 +4309,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "hal-78",
+    "id": "hal-79",
     "program": "Halacha",
     "type": "audio",
     "title": "Segulos",
@@ -4298,7 +4320,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "hal-79",
+    "id": "hal-80",
     "program": "Halacha",
     "type": "audio",
     "title": "Should the death of an evil person be celebrated?",
@@ -4309,7 +4331,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "hal-80",
+    "id": "hal-81",
     "program": "Halacha",
     "type": "audio",
     "title": "שויתי ה׳ לנגדי תמיד",
@@ -4320,7 +4342,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "hal-81",
+    "id": "hal-82",
     "program": "Halacha",
     "type": "audio",
     "title": "The Torah's perspective on earthquakes",
@@ -4331,7 +4353,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "hal-82",
+    "id": "hal-83",
     "program": "Halacha",
     "type": "audio",
     "title": "When leaders fail",
@@ -4342,7 +4364,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "hal-83",
+    "id": "hal-84",
     "program": "Halacha",
     "type": "audio",
     "title": "Yissachar Zevulun",
@@ -4353,7 +4375,7 @@
     "cat_lc": "tzedakah"
   },
   {
-    "id": "hal-84",
+    "id": "hal-85",
     "program": "Halacha",
     "type": "audio",
     "title": "Unverified collectors",
@@ -4364,7 +4386,7 @@
     "cat_lc": "tzedakah"
   },
   {
-    "id": "hal-85",
+    "id": "hal-86",
     "program": "Halacha",
     "type": "audio",
     "title": "The obligation to give",
@@ -4375,7 +4397,7 @@
     "cat_lc": "tzedakah"
   },
   {
-    "id": "hal-86",
+    "id": "hal-87",
     "program": "Halacha",
     "type": "audio",
     "title": "Machatzis Hashekel in halacha",
@@ -4386,7 +4408,7 @@
     "cat_lc": "tzedakah"
   },
   {
-    "id": "hal-87",
+    "id": "hal-88",
     "program": "Halacha",
     "type": "audio",
     "title": "From Moshe to Moshe, what happened to the name Moshe?",
@@ -4397,7 +4419,7 @@
     "cat_lc": "jewish timeline"
   },
   {
-    "id": "hal-88",
+    "id": "hal-89",
     "program": "Halacha",
     "type": "audio",
     "title": "Third time's the charm in Jewish history",
@@ -4408,7 +4430,7 @@
     "cat_lc": "jewish timeline"
   },
   {
-    "id": "hal-89",
+    "id": "hal-90",
     "program": "Halacha",
     "type": "audio",
     "title": "The avos as a blueprint for Jewish history",
@@ -4419,7 +4441,7 @@
     "cat_lc": "jewish timeline"
   },
   {
-    "id": "hal-90",
+    "id": "hal-91",
     "program": "Halacha",
     "type": "audio",
     "title": "Ten lost tribes",
@@ -4430,7 +4452,7 @@
     "cat_lc": "jewish timeline"
   },
   {
-    "id": "hal-91",
+    "id": "hal-92",
     "program": "Halacha",
     "type": "audio",
     "title": "Rambam's view on Techias Hameisim",
@@ -4441,7 +4463,7 @@
     "cat_lc": "jewish timeline"
   },
   {
-    "id": "hal-92",
+    "id": "hal-93",
     "program": "Halacha",
     "type": "audio",
     "title": "Awaiting Moshiach",
@@ -4452,7 +4474,7 @@
     "cat_lc": "jewish timeline"
   },
   {
-    "id": "hal-93",
+    "id": "hal-94",
     "program": "Halacha",
     "type": "audio",
     "title": "Is visiting Israel a mitzvah?",
@@ -4463,7 +4485,7 @@
     "cat_lc": "israel"
   },
   {
-    "id": "hal-94",
+    "id": "hal-95",
     "program": "Halacha",
     "type": "audio",
     "title": "Do we all have to move to Israel?",
@@ -4474,7 +4496,7 @@
     "cat_lc": "israel"
   },
   {
-    "id": "hal-95",
+    "id": "hal-96",
     "program": "Halacha",
     "type": "audio",
     "title": "Halachic status of the Kotel plaza",
@@ -4485,7 +4507,7 @@
     "cat_lc": "israel"
   },
   {
-    "id": "hal-96",
+    "id": "hal-97",
     "program": "Halacha",
     "type": "audio",
     "title": "Shehechiyanu on being drafted by the IDF",
@@ -4496,7 +4518,7 @@
     "cat_lc": "israel"
   },
   {
-    "id": "hal-97",
+    "id": "hal-98",
     "program": "Halacha",
     "type": "audio",
     "title": "My Rebbis's view on Yom Yerushalayim",
@@ -4507,7 +4529,7 @@
     "cat_lc": "israel"
   },
   {
-    "id": "hal-98",
+    "id": "hal-99",
     "program": "Halacha",
     "type": "audio",
     "title": "The risk of NOT saying Hallel on Yom Haatzmaut",
@@ -4518,7 +4540,7 @@
     "cat_lc": "israel"
   },
   {
-    "id": "hal-99",
+    "id": "hal-100",
     "program": "Halacha",
     "type": "audio",
     "title": "The Israeli flag in halacha",
@@ -4529,7 +4551,7 @@
     "cat_lc": "israel"
   },
   {
-    "id": "hal-100",
+    "id": "hal-101",
     "program": "Halacha",
     "type": "audio",
     "title": "Tearing Kriyah at the Kotel",
@@ -4540,7 +4562,7 @@
     "cat_lc": "israel"
   },
   {
-    "id": "hal-101",
+    "id": "hal-102",
     "program": "Halacha",
     "type": "audio",
     "title": "Religious Zionism",
@@ -4551,7 +4573,7 @@
     "cat_lc": "israel"
   },
   {
-    "id": "hal-102",
+    "id": "hal-103",
     "program": "Halacha",
     "type": "audio",
     "title": "One curse: The Chofetz Chaim and Acher",
@@ -4562,7 +4584,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "hal-103",
+    "id": "hal-104",
     "program": "Halacha",
     "type": "audio",
     "title": "Standing up for a chosson",
@@ -4573,7 +4595,7 @@
     "cat_lc": "halacha"
   },
   {
-    "id": "hal-104",
+    "id": "hal-105",
     "program": "Halacha",
     "type": "audio",
     "title": "Knock before entering",
@@ -4584,7 +4606,7 @@
     "cat_lc": "middos"
   },
   {
-    "id": "hal-105",
+    "id": "hal-106",
     "program": "Halacha",
     "type": "audio",
     "title": "Jews with tattoos",
@@ -4595,7 +4617,7 @@
     "cat_lc": "halacha"
   },
   {
-    "id": "hal-106",
+    "id": "hal-107",
     "program": "Halacha",
     "type": "audio",
     "title": "Can I tell my wife Lashon Harah?",
@@ -4606,7 +4628,7 @@
     "cat_lc": "halacha"
   },
   {
-    "id": "hal-107",
+    "id": "hal-108",
     "program": "Halacha",
     "type": "audio",
     "title": "Is Iced Coffee the answer?",
@@ -4617,7 +4639,7 @@
     "cat_lc": "halacha"
   },
   {
-    "id": "hal-108",
+    "id": "hal-109",
     "program": "Halacha",
     "type": "audio",
     "title": "Asking two Rabbis the same Halachic question",
@@ -4628,7 +4650,7 @@
     "cat_lc": "hashkafa"
   },
   {
-    "id": "hal-109",
+    "id": "hal-110",
     "program": "Halacha",
     "type": "audio",
     "title": "A misconception regarding tevilas keilim",
@@ -4639,7 +4661,7 @@
     "cat_lc": "halacha"
   },
   {
-    "id": "hal-110",
+    "id": "hal-111",
     "program": "Halacha",
     "type": "audio",
     "title": "Counting Jews",
@@ -4650,7 +4672,7 @@
     "cat_lc": "halacha"
   },
   {
-    "id": "hal-111",
+    "id": "hal-112",
     "program": "Halacha",
     "type": "audio",
     "title": "Nittel Nacht",
@@ -4661,7 +4683,7 @@
     "cat_lc": "yomim tovim"
   },
   {
-    "id": "hal-112",
+    "id": "hal-113",
     "program": "Halacha",
     "type": "audio",
     "title": "Kol Isha",
@@ -4672,7 +4694,7 @@
     "cat_lc": "halacha"
   },
   {
-    "id": "hal-113",
+    "id": "hal-114",
     "program": "Halacha",
     "type": "note",
     "title": "Halacha",
@@ -4682,7 +4704,7 @@
     "title_lc": "halacha"
   },
   {
-    "id": "hal-114",
+    "id": "hal-115",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "NOACH - How petty theft sealed the fate of the dor hamabul",
@@ -4693,7 +4715,7 @@
     "cat_lc": "parsha noach"
   },
   {
-    "id": "hal-115",
+    "id": "hal-116",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "NOACH - Rebelling Against the Government",
@@ -4704,7 +4726,7 @@
     "cat_lc": "parsha noach"
   },
   {
-    "id": "hal-116",
+    "id": "hal-117",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VAYEIRA - Divrei Chizuk for RCCS",
@@ -4715,7 +4737,7 @@
     "cat_lc": "parsha vayeira"
   },
   {
-    "id": "hal-117",
+    "id": "hal-118",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VAYEIRA - Angels and Prophesy",
@@ -4726,7 +4748,7 @@
     "cat_lc": "parsha vayeira"
   },
   {
-    "id": "hal-118",
+    "id": "hal-119",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VAYEITZEI - הפעם אודה את ה",
@@ -4737,7 +4759,7 @@
     "cat_lc": "parsha vayeitzei"
   },
   {
-    "id": "hal-119",
+    "id": "hal-120",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VAYEITZEI - Jacob's ladder as a paradigm for prayer",
@@ -4748,7 +4770,7 @@
     "cat_lc": "parsha vayeitzei"
   },
   {
-    "id": "hal-120",
+    "id": "hal-121",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VAYISHLACH - When preparing to battle Eisav, what was Yaakov so scared of and why?",
@@ -4759,7 +4781,7 @@
     "cat_lc": "parsha vayishlach"
   },
   {
-    "id": "hal-121",
+    "id": "hal-122",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VAYEISHEV - Yosef's multifaceted personality",
@@ -4770,7 +4792,7 @@
     "cat_lc": "parsha vayeishev"
   },
   {
-    "id": "hal-122",
+    "id": "hal-123",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VAYIGASH - Why didn't Yosef contact Yaakov?",
@@ -4781,7 +4803,7 @@
     "cat_lc": "parsha vayigash"
   },
   {
-    "id": "hal-123",
+    "id": "hal-124",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "SHEMOS - Where was Moshe?",
@@ -4792,7 +4814,7 @@
     "cat_lc": "parsha shemos"
   },
   {
-    "id": "hal-124",
+    "id": "hal-125",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VAEIRA - Appreciating Hashem's kindness",
@@ -4803,7 +4825,7 @@
     "cat_lc": "parsha vaeira"
   },
   {
-    "id": "hal-125",
+    "id": "hal-126",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "YISRO - Serving Hashem before and after the Eigel",
@@ -4814,7 +4836,7 @@
     "cat_lc": "parsha yisro"
   },
   {
-    "id": "hal-126",
+    "id": "hal-127",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VAYAKHEL - Some famous Rashi's from the parsha",
@@ -4825,7 +4847,7 @@
     "cat_lc": "parsha vayakhel"
   },
   {
-    "id": "hal-127",
+    "id": "hal-128",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VAYIKRA - Brief Intro to Sefer Vayikra",
@@ -4836,7 +4858,7 @@
     "cat_lc": "parsha vayikra"
   },
   {
-    "id": "hal-128",
+    "id": "hal-129",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VAYIKRA - Detailed Intro to Vayikrah",
@@ -4847,7 +4869,7 @@
     "cat_lc": "parsha vayikra"
   },
   {
-    "id": "hal-129",
+    "id": "hal-130",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "SHEMINI - יום השמיני - a busy day",
@@ -4858,7 +4880,7 @@
     "cat_lc": "parsha shemini"
   },
   {
-    "id": "hal-130",
+    "id": "hal-131",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "ACHREI MOS - Parshas Achrei Mos",
@@ -4869,7 +4891,7 @@
     "cat_lc": "parsha achrei mos"
   },
   {
-    "id": "hal-131",
+    "id": "hal-132",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "BEHAR - Aliyas Regalim today",
@@ -4880,7 +4902,7 @@
     "cat_lc": "parsha behar"
   },
   {
-    "id": "hal-132",
+    "id": "hal-133",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "SHELACH - A lesson from the parsha of the Meraglim",
@@ -4891,7 +4913,7 @@
     "cat_lc": "parsha shelach"
   },
   {
-    "id": "hal-133",
+    "id": "hal-134",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "SHELACH - Lessons from the terrible sin of the spies",
@@ -4902,7 +4924,7 @@
     "cat_lc": "parsha shelach"
   },
   {
-    "id": "hal-134",
+    "id": "hal-135",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VAESCHANAN - My rebbis legacy - always pushing for greatness",
@@ -4913,7 +4935,7 @@
     "cat_lc": "parsha vaeschanan"
   },
   {
-    "id": "hal-135",
+    "id": "hal-136",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "DEVARIM - Intro to Devarim: Beginning of Torah Shebal Peh?",
@@ -4924,7 +4946,7 @@
     "cat_lc": "parsha devarim"
   },
   {
-    "id": "hal-136",
+    "id": "hal-137",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "SHOFTIM - Selective observance",
@@ -4935,7 +4957,7 @@
     "cat_lc": "parsha shoftim"
   },
   {
-    "id": "hal-137",
+    "id": "hal-138",
     "program": "Halacha",
     "type": "parsha-audio",
     "title": "VZOS HABRACHA - Moshe's tears: It's up to us",
