@@ -237,12 +237,14 @@ function wire(root){root.querySelectorAll('.pl').forEach(b=>b.onclick=()=>{const
  root.querySelectorAll('[data-go]').forEach(t=>t.onclick=()=>{const[c,s]=t.dataset.go.split('|');go(c,s)})}
 function newest(){const nw=ITEMS.filter(i=>i.d&&!i.ov).sort((a,b)=>b.d<a.d?-1:b.d>a.d?1:0).slice(0,6);$('newest').innerHTML=nw.map(i=>row(i,1)).join('')||'<div class="empty">Nothing yet.</div>';wire($('newest'))}
 // this week
+let WRITE={};fetch('/data/parsha-writeups.json',{cache:'no-store'}).then(r=>r.ok?r.json():{}).then(j=>{WRITE=j||{};weekCard()}).catch(()=>{});
 function weekCard(){if(!wp||!booted)return;const its=ITEMS.filter(i=>i.c==='Parsha'&&wps.includes(i.s)),ov=its.find(i=>i.ov),vids=its.filter(i=>i.vid).sort((a,b)=>b.d<a.d?-1:1),om=its.filter(i=>i.om);
  const url='/parsha.html?parsha='+encodeURIComponent(wp);const w=$('week');w.hidden=false;
  w.innerHTML=`<div><small>This week's parsha</small><h3>Parshas ${wps.map(esc).join(' &amp; ')}</h3><p>Videos, audio shiurim, an overview and visual Divrei Torah — all in one place.</p><div class="btns"><a class="btn" href="${url}">Open the parsha →</a><a class="btn ghost" href="#Parsha/${encodeURIComponent(bookOf(wp))}/${encodeURIComponent(wp)}">Browse everything on it</a></div></div>
  <div class="wk-side">${ov?`<div class="row">🎧<div style="flex:1"><b>Parsha overview</b><audio controls preload="none" src="${esc(ov.u)}"></audio></div><button class="sh" data-share="${esc(shareUrl(ov))}" title="Copy share link" aria-label="Share the overview">${SHARE_IC}</button></div>`:''}
  ${vids[0]?`<div class="row">▶️<div><b>${vids.length} video${vids.length>1?'s':''}</b><br><span>latest: ${esc(vids[0].t)}</span></div></div>`:''}
- ${om.length?`<div class="row">⏱️<div><b>${om.length} one-minute clip${om.length>1?'s':''}</b><br><span>on this parsha</span></div></div>`:''}</div>`;wire(w)}
+ ${om.length?`<div class="row">⏱️<div><b>${om.length} one-minute clip${om.length>1?'s':''}</b><br><span>on this parsha</span></div></div>`:''}
+ ${WRITE[wp]?`<div class="row">📄<div><a href="/parsha.html?parsha=${encodeURIComponent(wp)}&tab=read" style="color:inherit"><b>Divrei Torah to read or print</b></a><br><span>${WRITE[wp].pages} pages for Shabbos</span></div></div>`:''}</div>`;wire(w)}
 function hebcal(){
  const t=new Date(),td=t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0');
  const names=title=>{const t=String(title).replace(/^Parashat\s+/i,'');const w=bestParsha(t);if(w&&(PAL[nk(t)]||lev(nk(t),nk(w))<=1))return[w];const parts=t.split(/\s*[-–\/]\s*/).map(x=>bestParsha(x)).filter(Boolean);return parts.length>1?[...new Set(parts)]:(w?[w]:[])};

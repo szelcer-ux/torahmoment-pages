@@ -212,6 +212,22 @@ code{
 
 #audioEmpty{ margin-bottom:14px; }
 
+/* ===== Read (weekly write-up) tab ===== */
+.readCard{ display:flex; gap:22px; background:#fff; border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow); padding:18px; max-width:760px; }
+.readCover{ flex:0 0 210px; }
+.readCover img{ display:block; width:100%; height:auto; border:1px solid var(--border-strong); border-radius:4px; }
+.readBody h2{ margin:0 0 4px; font-size:20px; line-height:1.25; }
+.readBody p{ margin:0 0 10px; color:var(--muted); font-size:14px; }
+.readBody ul{ margin:0 0 16px; padding-left:18px; font-size:15px; line-height:1.55; }
+.readBtns{ display:flex; gap:8px; flex-wrap:wrap; }
+.readBtns a,.readBtns button{ font-family:inherit; font-size:14px; font-weight:600; line-height:1; padding:11px 16px; border-radius:999px; border:1px solid var(--border-strong); background:#fff; color:var(--text); text-decoration:none; }
+.readBtns a{ background:var(--accent-ink); border-color:var(--accent-ink); color:#fff; }
+@media (max-width:620px){
+  .readCard{ flex-direction:column; gap:14px; }
+  .readCover{ flex:none; width:150px; }
+  .tmTab{ padding:10px 7px; font-size:14px; gap:5px; }
+}
+
 /* ===== Visual (infographics) tab ===== */
 .vgrid{
   display:grid;
@@ -1361,6 +1377,7 @@ button{
   <button id="tabVideo" class="tmTab active" type="button" role="tab" aria-selected="true" aria-controls="panelVideo">▶ Videos <span class="n" id="tabVideoN"></span></button>
   <button id="tabAudio" class="tmTab" type="button" role="tab" aria-selected="false" aria-controls="panelAudio">🎧 Audio <span class="n" id="tabAudioN"></span></button>
   <button id="tabVisual" class="tmTab" type="button" role="tab" aria-selected="false" aria-controls="panelVisual">📊 Visual <span class="n" id="tabVisualN"></span></button>
+  <button id="tabRead" class="tmTab" type="button" role="tab" aria-selected="false" aria-controls="panelRead">📄 Read <span class="n" id="tabReadN"></span></button>
 </div>
 
 <div id="panelVideo" role="tabpanel" aria-labelledby="tabVideo">
@@ -1452,6 +1469,11 @@ button{
   <div id="visualGrid" class="vgrid"></div>
   <div class="vAll"><a href="/infographics.html">See all Visual Divrei Torah &rarr;</a></div>
 </div><!-- /panelVisual -->
+
+<div id="panelRead" role="tabpanel" aria-labelledby="tabRead" hidden>
+  <div id="readEmpty" class="empty" style="display:none;"></div>
+  <div id="readBox"></div>
+</div><!-- /panelRead -->
 
 </main>
 <script src="/data/site-counts.js"></script>
@@ -1877,6 +1899,7 @@ function renderPdfList(containerId, items){
 	
 function renderParshaExtras(parsha) {
   try { renderVisual(parsha); } catch (e) {}
+  try { renderRead(parsha); } catch (e) {}
   // No selection => hide everything
   if (!parsha) {
     setSectionVisible("secAudioOverview", false);
@@ -2249,9 +2272,9 @@ function setPageTitle() {
 
 // ===== Video / Audio tabs (display only) =====
 function setTab(tab, opts) {
-  if (tab !== "audio" && tab !== "visual") tab = "video";
-  const panels = { video: "panelVideo", audio: "panelAudio", visual: "panelVisual" };
-  const btns   = { video: "tabVideo",   audio: "tabAudio",   visual: "tabVisual" };
+  if (tab !== "audio" && tab !== "visual" && tab !== "read") tab = "video";
+  const panels = { video: "panelVideo", audio: "panelAudio", visual: "panelVisual", read: "panelRead" };
+  const btns   = { video: "tabVideo",   audio: "tabAudio",   visual: "tabVisual", read: "tabRead" };
   if (!Object.values(panels).every(id => document.getElementById(id))) return;
   for (const k of Object.keys(panels)) {
     document.getElementById(panels[k]).hidden = (k !== tab);
@@ -2270,6 +2293,54 @@ function setTab(tab, opts) {
 document.getElementById("tabVideo")?.addEventListener("click", () => setTab("video"));
 document.getElementById("tabAudio")?.addEventListener("click", () => setTab("audio"));
 document.getElementById("tabVisual")?.addEventListener("click", () => setTab("visual"));
+document.getElementById("tabRead")?.addEventListener("click", () => setTab("read"));
+
+// Weekly write-up (PDF) for the selected parsha. Data: /data/parsha-writeups.json
+let WRITEUPS = {};
+async function loadWriteups() {
+  try {
+    const res = await fetch("/data/parsha-writeups.json", { cache: "no-store" });
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    WRITEUPS = await res.json();
+  } catch (err) {
+    console.warn("Could not load write-ups:", err);
+    WRITEUPS = {};
+  }
+}
+function renderRead(parsha) {
+  const box = document.getElementById("readBox");
+  const em = document.getElementById("readEmpty");
+  const n = document.getElementById("tabReadN");
+  if (!box || !em) return;
+  const sel = (parsha && parsha !== "__ALL__") ? normalizeParshaName(parsha) : "";
+  const hit = sel ? Object.entries(WRITEUPS || {}).find(([k, w]) => w && w.pdf && normalizeParshaName(k) === sel) : null;
+  if (n) n.textContent = hit ? "1" : "";
+  em.style.display = hit ? "none" : "block";
+  if (!hit) {
+    box.innerHTML = "";
+    em.textContent = sel ? "No write-up for " + parsha + " yet." : "Pick a parsha above to see its write-up.";
+    return;
+  }
+  const w = hit[1];
+  box.innerHTML = `<div class="readCard">
+    ${w.cover ? `<a class="readCover" href="${escapeHtml(w.pdf)}" target="_blank" rel="noopener"><img src="${escapeHtml(w.cover)}" alt="Front page of ${escapeHtml(w.title)}" /></a>` : ""}
+    <div class="readBody">
+      <h2>${escapeHtml(w.title)}</h2>
+      <p>The recorded Torah on this parsha, written up to read or print for Shabbos. ${w.pages ? escapeHtml(String(w.pages)) + " pages." : ""}</p>
+      <ul>${(w.topics || []).map(t => `<li>${escapeHtml(t)}</li>`).join("")}</ul>
+      <div class="readBtns">
+        <a href="${escapeHtml(w.pdf)}" target="_blank" rel="noopener" id="readOpen">Open to read or print</a>
+        <button type="button" id="readShare">Copy link to share</button>
+      </div>
+    </div>
+  </div>`;
+  document.getElementById("readOpen").onclick = () => { if (typeof gtag === "function") gtag("event", "open_writeup", { parsha: hit[0] }); };
+  document.getElementById("readShare").onclick = async () => {
+    const link = location.origin + "/parsha.html?parsha=" + encodeURIComponent(parsha) + "&tab=read";
+    try { await navigator.clipboard.writeText(link); tmToast("Link copied"); }
+    catch (err) { window.prompt("Copy this link:", link); }
+  };
+}
 
 // Infographics for the selected parsha (display only; reads INFOGRAPHICS)
 function renderVisual(parsha) {
@@ -3015,7 +3086,7 @@ parshaSel.addEventListener("change", () => {
 
 
  (async () => {
-  await Promise.all([loadInfographics(), loadOverviews(), loadOneMinute()]);
+  await Promise.all([loadInfographics(), loadOverviews(), loadOneMinute(), loadWriteups()]);
   await setDefaultParshaOnEntry();
   try { updateParshaCounts(); } catch {}
 
