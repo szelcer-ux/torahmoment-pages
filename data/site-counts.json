@@ -1,6 +1,6 @@
 {
   "allShiurim": {
-    "total": 884,
+    "total": 885,
     "breakdown": {
       "parsha": {
         "audio": 47,
@@ -13,7 +13,7 @@
         "totalAll": 111
       },
       "oneMinute": {
-        "audio": 313
+        "audio": 314
       },
       "mishna": {
         "audio": 137
@@ -30,6 +30,13 @@
       "date": "2026-12-30T00:00:00.000Z",
       "category": "Shabbos",
       "categoryDetail": null
+    },
+    {
+      "type": "audio",
+      "program": "One-Minute",
+      "title": "A truly great leader",
+      "url": "https://2mishnasaday.com/wp-content/uploads/audio-5cf32457.mp3",
+      "date": "2026-12-30T00:00:00.000Z"
     },
     {
       "type": "audio",
@@ -51,18 +58,17 @@
       "title": "You should notice",
       "url": "https://2mishnasaday.com/wp-content/uploads/audio-2c514765.mp3",
       "date": "2026-12-28T00:00:00.000Z"
-    },
-    {
-      "type": "video",
-      "program": "Parsha",
-      "title": "Your story isn't finished",
-      "url": "https://www.youtube.com/watch?v=IhS42hT_mL0",
-      "date": "2026-12-25T03:06:54Z",
-      "parsha": "Vayichi"
     }
   ],
   "recentByProgram": {
     "oneMinute": [
+      {
+        "type": "audio",
+        "program": "One-Minute",
+        "title": "A truly great leader",
+        "url": "https://2mishnasaday.com/wp-content/uploads/audio-5cf32457.mp3",
+        "date": "2026-12-30T00:00:00.000Z"
+      },
       {
         "type": "audio",
         "program": "One-Minute",
@@ -125,13 +131,6 @@
         "title": "When the candles go out",
         "url": "https://2mishnasaday.com/wp-content/uploads/2-audio-a35adf1c.mp3",
         "date": "2026-12-11T00:00:00.000Z"
-      },
-      {
-        "type": "audio",
-        "program": "One-Minute",
-        "title": "Another person's flame",
-        "url": "https://2mishnasaday.com/wp-content/uploads/1-audio-46d7df10.mp3",
-        "date": "2026-12-10T00:00:00.000Z"
       }
     ],
     "halacha": [
