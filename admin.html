@@ -68,6 +68,16 @@
     #status.err { background: #fef2f2; border: 1px solid #fecaca; color: #b42318; }
     #status.loading { background: #eff6ff; border: 1px solid #bfdbfe; color: #1e40af; }
     .trk{background:#fff;border:1px solid var(--border);border-radius:var(--radius);padding:14px 16px;margin-bottom:14px}.trk .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}.trk b{font-size:14px}.trk .n{font-size:13px;color:var(--muted);font-weight:600}.trk .bar{height:10px;border-radius:99px;background:#e2e8f0;overflow:hidden;margin-top:8px}.trk .bar i{display:block;height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#0d9488,#14b8a6);transition:width .8s ease}.trk small{display:block;margin-top:6px;font-size:12px;color:var(--muted)}
+  /* infographic drop zone */
+    #ig-drop{margin-top:10px;border:2px dashed #94a3b8;border-radius:12px;padding:18px 14px;text-align:center;background:#f8fafc;cursor:pointer;color:#334155;font-size:14px}
+    #ig-drop:hover,#ig-drop:focus-visible,#ig-drop.over{border-color:#0d9488;background:#f0fdfa;outline:none}
+    #ig-drop.over{border-style:solid}
+    #ig-drop strong{display:block;font-size:15px;margin-bottom:2px}
+    #ig-drop small{color:#64748b}
+    #ig-staged{display:none;margin-top:10px;gap:12px;align-items:center;padding:10px;border:1px solid #e2e8f0;border-radius:12px;background:#fff}
+    #ig-staged img{width:96px;height:96px;object-fit:cover;border-radius:8px;border:1px solid #e2e8f0;flex:none}
+    #ig-staged .meta{font-size:13px;color:#334155;line-height:1.5;min-width:0;overflow-wrap:anywhere}
+    #ig-staged button{margin-top:6px;font:inherit;font-size:12px;border:1px solid #cbd5e1;background:#fff;border-radius:999px;padding:4px 12px;cursor:pointer}
   </style>
 </head>
 <body>
@@ -169,6 +179,12 @@
       </div>
       <div class="f"><label>Description</label><input type="text" id="ig-desc" placeholder="e.g. The ripple effect of personal integrity." /></div>
       <div class="f"><label>Image file name</label><input type="text" id="ig-image" placeholder="e.g. filename.png" /><div style="font-size:12px;color:#666;margin-top:4px;">Saved as /images/infographics/parsha/&lt;file name&gt;</div></div>
+      <div id="ig-drop" tabindex="0" role="button" aria-label="Drop an infographic image here, or press Enter to choose one">
+        <strong id="ig-drop-t">Drag the infographic image here</strong>
+        <small>or click to choose a file &middot; PNG, JPG, WebP or GIF &middot; it is uploaded to images/infographics/parsha when you click Save</small>
+        <input type="file" id="ig-file" accept="image/png,image/jpeg,image/webp,image/gif" hidden />
+      </div>
+      <div id="ig-staged"><img id="ig-thumb" alt="" /><div class="meta"><b id="ig-sname"></b><br><span id="ig-ssize"></span><br><span>Will be saved to <code id="ig-spath"></code></span><br><button type="button" id="ig-sclear">Remove</button></div></div>
     </div>
 
     <div id="preview"><h3>Preview</h3><pre id="previewPre"></pre></div>
@@ -428,6 +444,78 @@ function igImagePath(v) {
   return '/images/infographics/parsha/' + v;
 }
 
+// ── Infographic drop zone: stage the image now, upload it when Save is clicked ──
+var IG_DIR = 'images/infographics/parsha/';
+var igStaged = null; // { b64, name (as uploaded), size, uploadedName }
+function igCleanName(n) {
+  n = String(n || '').replace(/^.*[\\\/]/, '').trim().replace(/\s+/g, '_').replace(/[^A-Za-z0-9._-]/g, '');
+  return n;
+}
+function igSetStaged(file) {
+  if (!file) return;
+  if (!/^image\/(png|jpeg|webp|gif)$/.test(file.type)) { showStatus('That file is not a PNG, JPG, WebP or GIF image.', 'err'); return; }
+  if (file.size > 25 * 1024 * 1024) { showStatus('That image is over 25 MB. Please shrink it first.', 'err'); return; }
+  var name = igCleanName(file.name);
+  if (!name || !/\.(png|jpe?g|webp|gif)$/i.test(name)) { showStatus('Could not read a usable file name from that image.', 'err'); return; }
+  var fr = new FileReader();
+  fr.onload = function() {
+    var url = String(fr.result);
+    igStaged = { b64: url.slice(url.indexOf(',') + 1), size: file.size, uploadedName: '' };
+    document.getElementById('ig-image').value = name;
+    document.getElementById('ig-thumb').src = url;
+    document.getElementById('ig-sname').textContent = name;
+    document.getElementById('ig-ssize').textContent = (file.size / 1024 / 1024 >= 1 ? (file.size / 1024 / 1024).toFixed(1) + ' MB' : Math.round(file.size / 1024) + ' KB');
+    document.getElementById('ig-spath').textContent = '/' + IG_DIR + name;
+    document.getElementById('ig-staged').style.display = 'flex';
+    document.getElementById('ig-drop-t').textContent = 'Image ready. Drag a different one here to replace it';
+    document.getElementById('status').style.display = 'none';
+  };
+  fr.readAsDataURL(file);
+}
+function igClearStaged() {
+  igStaged = null;
+  document.getElementById('ig-staged').style.display = 'none';
+  document.getElementById('ig-file').value = '';
+  document.getElementById('ig-drop-t').textContent = 'Drag the infographic image here';
+}
+(function() {
+  var z = document.getElementById('ig-drop'), inp = document.getElementById('ig-file');
+  z.addEventListener('click', function() { inp.click(); });
+  z.addEventListener('keydown', function(e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); inp.click(); } });
+  inp.addEventListener('change', function() { igSetStaged(inp.files[0]); });
+  ['dragenter', 'dragover'].forEach(function(ev) { z.addEventListener(ev, function(e) { e.preventDefault(); z.classList.add('over'); }); });
+  ['dragleave', 'drop'].forEach(function(ev) { z.addEventListener(ev, function(e) { e.preventDefault(); z.classList.remove('over'); }); });
+  z.addEventListener('drop', function(e) { igSetStaged(e.dataTransfer && e.dataTransfer.files[0]); });
+  document.getElementById('ig-sclear').addEventListener('click', function() { igClearStaged(); document.getElementById('ig-image').value = ''; });
+  // a file dropped outside the box must not navigate away from the page and lose the form
+  ['dragover', 'drop'].forEach(function(ev) { window.addEventListener(ev, function(e) { if (!z.contains(e.target) && e.dataTransfer && Array.prototype.indexOf.call(e.dataTransfer.types || [], 'Files') > -1) e.preventDefault(); }); });
+})();
+// Upload the staged image (if any) to images/infographics/parsha/<name in the file-name box>
+function igUploadStaged(token) {
+  if (currentTab !== 'infographics' || !igStaged) return Promise.resolve();
+  var path = igImagePath(document.getElementById('ig-image').value.trim());
+  if (path.indexOf('/' + IG_DIR) !== 0) return Promise.reject(new Error('Clear the image file name box (or use just a file name) so the dropped image can be saved to ' + IG_DIR));
+  var rel = path.slice(1);
+  if (igStaged.uploadedName === rel) return Promise.resolve();
+  var hdr = { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' };
+  var api = 'https://api.github.com/repos/' + REPO + '/contents/' + rel.split('/').map(encodeURIComponent).join('/');
+  showStatus('Uploading image…', 'loading');
+  return fetch(api + '?ref=' + BRANCH, { headers: hdr }).then(function(r) {
+    if (r.status === 401) { askForToken(true); throw new Error('GitHub rejected the saved token (401). Paste a new token in the box at the top and click Save.'); }
+    if (r.status === 404) return null;
+    if (!r.ok) throw new Error('GitHub API error ' + r.status + ' while checking for an existing image.');
+    return r.json();
+  }).then(function(existing) {
+    if (existing && !window.confirm('An image named "' + rel.split('/').pop() + '" already exists. Replace it with the one you dropped?')) throw new Error('Cancelled. Nothing was saved.');
+    var body = { message: 'Add infographic image: ' + rel.split('/').pop(), content: igStaged.b64, branch: BRANCH };
+    if (existing && existing.sha) body.sha = existing.sha;
+    return fetch(api, { method: 'PUT', headers: Object.assign({ 'Content-Type': 'application/json' }, hdr), body: JSON.stringify(body) });
+  }).then(function(r) {
+    if (!r.ok) return r.text().then(function(t) { throw new Error('Image upload failed: ' + t); });
+    igStaged.uploadedName = rel;
+  });
+}
+
 // ── Overview title: auto-fills when a parsha is picked, stays editable ──
 var ovLastAuto = '';
 document.getElementById('ov-parsha').addEventListener('change', function() {
@@ -534,8 +622,11 @@ document.getElementById('commitBtn').addEventListener('click', function() {
   var paths = { halacha: 'data/halacha.json', oneMinute: 'data.json', infographics: 'data/infographics.json', overviews: 'data/parsha-overviews.json' };
   var path = paths[currentTab];
 
-  fetch('https://api.github.com/repos/' + REPO + '/contents/' + path + '?ref=' + BRANCH, {
-    headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' }
+  igUploadStaged(token).then(function() {
+    showStatus('Fetching file from GitHub…', 'loading');
+    return fetch('https://api.github.com/repos/' + REPO + '/contents/' + path + '?ref=' + BRANCH, {
+      headers: { Authorization: 'Bearer ' + token, Accept: 'application/vnd.github+json' }
+    });
   })
   .then(function(r) {
     if (r.status === 401) { askForToken(true); throw new Error('GitHub rejected the saved token (401). Paste a new token in the box at the top and click Save.'); }
@@ -639,6 +730,7 @@ function clearForm() {
     document.getElementById('ig-parsha').value = '';
     document.getElementById('ig-desc').value = '';
     document.getElementById('ig-image').value = '';
+    igClearStaged();
     document.getElementById('ig-featured').value = 'no';
   }
   document.getElementById('preview').style.display = 'none';
