@@ -2336,7 +2336,7 @@ function renderRead(parsha) {
   </div>`;
   document.getElementById("readOpen").onclick = () => { if (typeof gtag === "function") gtag("event", "open_writeup", { parsha: hit[0] }); };
   document.getElementById("readShare").onclick = async () => {
-    const link = location.origin + "/parsha.html?parsha=" + encodeURIComponent(parsha) + "&tab=read";
+    const link = new URL(w.pdf, location.origin).href;
     try { await navigator.clipboard.writeText(link); tmToast("Link copied"); }
     catch (err) { window.prompt("Copy this link:", link); }
   };
