@@ -340,8 +340,7 @@
     "parsha": "Mekeitz",
     "image": "/images/infographics/parsha/Mekeitz_Listening_Before_Explaining_Infographic.png",
     "youtube": "https://www.youtube.com/watch?v=LiRvFQYPgFo",
-    "description": "Listening before explaining",
-    "featured": true
+    "description": "Listening before explaining"
   },
   "IhS42hT_mL0": {
     "title": "Your story isn't finished",
@@ -349,5 +348,13 @@
     "image": "/images/infographics/parsha/Vayechi_Rewriting_Your_Story_Infographic.png",
     "youtube": "https://www.youtube.com/watch?v=IhS42hT_mL0",
     "description": "Rewriting your story"
+  },
+  "-pzMQOYfmu8&t": {
+    "title": "Taking the hit",
+    "parsha": "Shemos",
+    "image": "/images/infographics/parsha/Shemos_True_Leadership_Under_Pressure.png",
+    "youtube": "https://www.youtube.com/watch?v=-pzMQOYfmu8&t",
+    "description": "True leadership under pressure",
+    "featured": true
   }
 }
